@@ -19,7 +19,13 @@ export const SEO_BATCH_9_GUIDE_CONTENT: Record<string, GuideArticle> = {
         title: '目線は目線タグ・顔の向き・構図で決まる',
         content: `「目線 プロンプト」「視線 プロンプト」「カメラ目線 プロンプト」で最初に分けるのは、三つの層です。目がどこを見ているか、顔がどちらを向いているか、カメラがどこにあるか。三つを一つの語で済ませると、目だけがカメラを向いて首がねじれるか、顔は正面なのに目がどこも見ていない絵になります。
 
-目線の語は、顔の向きが決まってから足します。人数は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、コート、スーツのように閉じた日常着を一つ。このページは成人の肖像だけです。目の形・色・ハイライトは [目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、ショットの大きさは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) に渡します。レンズや、カメラを引く距離、動画のパンやドリーは [カメラのプロンプト](/guides/camera-lens-prompt-guide) です。カメラ目線は、このページのままです。
+目線の語は、顔の向きが決まってから足します。
+
+**顔の向きと目線の違い**
+
+顔の向きは、正面、斜め、横顔、後ろ姿です。目線は、その顔の上で黒目がどこを見ているかです。向きの一覧は [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide) の、顔の向きの節です。カメラの高さは、向きとも目線とも別です。
+
+人数は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、コート、スーツのように閉じた日常着を一つ。このページは成人の肖像だけです。目の形・色・ハイライトは [目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、ショットの大きさは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) に渡します。レンズや、カメラを引く距離、動画のパンやドリーは [カメラのプロンプト](/guides/camera-lens-prompt-guide) です。カメラ目線は、このページのままです。
 
 比較するときは、髪と服と背景を固定して、目線の語だけを差し替えます。表情まで同時に動かすと、目が合ったのか口が動いたのかが残りません。モデルによって効きが弱いことがあります。そのときは目線の語を人数の近くへ戻し、背景の名詞を一つ減らしてください。
 
@@ -1534,7 +1540,7 @@ cropped
 | 自然な肌 | \`natural skin texture\` |
 | 成人の世代 | adult woman in her 30s（自然な英語） |
 
-詳しくは [表情プロンプト](/guides/stable-diffusion-expression-prompt)、[目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、[肌の質感プロンプト](/guides/skin-texture-prompt-guide)、[年齢プロンプト](/guides/age-prompt-guide) です。
+詳しくは [表情プロンプト](/guides/stable-diffusion-expression-prompt)、[キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide)、[目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、[肌の質感プロンプト](/guides/skin-texture-prompt-guide)、[年齢プロンプト](/guides/age-prompt-guide) です。
 
 \`\`\`
 1 adult woman, adult, portrait, smile, looking at viewer,
@@ -1564,7 +1570,7 @@ ${NEGATIVE_SKIN}
 | 前髪 | \`blunt bangs\` |
 | 黒髪 | \`black hair\` |
 
-詳しくは [髪型プロンプト](/guides/hairstyle-prompt-guide)、[男性の髪型プロンプト](/guides/male-hairstyle-prompt-guide)、[ロングヘア](/guides/long-hair-prompt-guide)、[ストレートヘアのプロンプト](/guides/straight-hair-prompt-guide)、[ショートヘアのプロンプト](/guides/short-hair-prompt-guide)、[ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、[ツインテール](/guides/twintail-prompt-guide)、[編み込み](/guides/braid-prompt-guide)、[前髪](/guides/bangs-prompt-guide)、[髪色](/guides/hair-color-prompt-guide)、[メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide)、[黒髪のプロンプト](/guides/black-hair-prompt-guide)、[金髪のプロンプト](/guides/blonde-hair-prompt-guide)、[ハーフアップ](/guides/half-up-hair-prompt-guide)、[パーソナルカラーと髪色](/guides/personal-color-hair-color) です。
+詳しくは [髪型プロンプト](/guides/hairstyle-prompt-guide)、[髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、[男性の髪型プロンプト](/guides/male-hairstyle-prompt-guide)、[ロングヘア](/guides/long-hair-prompt-guide)、[ストレートヘアのプロンプト](/guides/straight-hair-prompt-guide)、[ショートヘアのプロンプト](/guides/short-hair-prompt-guide)、[ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、[ツインテール](/guides/twintail-prompt-guide)、[編み込み](/guides/braid-prompt-guide)、[前髪](/guides/bangs-prompt-guide)、[髪色](/guides/hair-color-prompt-guide)、[メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide)、[黒髪のプロンプト](/guides/black-hair-prompt-guide)、[金髪のプロンプト](/guides/blonde-hair-prompt-guide)、[ハーフアップ](/guides/half-up-hair-prompt-guide)、[パーソナルカラーと髪色](/guides/personal-color-hair-color) です。
 
 \`\`\`
 1 adult woman, adult, black hair, long hair, blunt bangs,
@@ -1620,7 +1626,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | メイド | \`maid outfit\`, long dress |
 | 鎧 | \`armor\` |
 
-詳しくは [服装プロンプト一覧](/guides/clothing-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[メイド服](/guides/maid-outfit-prompt-guide)、[スーツ・白衣](/guides/suit-lab-coat-prompt-guide)、[ナース服のプロンプト](/guides/nurse-uniform-prompt-guide)、[巫女のプロンプト](/guides/miko-prompt-guide)、[着物](/guides/kimono-prompt-guide)、[ドレス](/guides/dress-prompt-guide)、[ウェディングのプロンプト](/guides/wedding-prompt-guide)、[ファンタジー衣装](/guides/fantasy-outfit-prompt-guide)、[鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、[アクセサリー](/guides/accessory-prompt-guide)、[ネックレスのプロンプト](/guides/necklace-prompt-guide)、[眼鏡・メガネ](/guides/glasses-prompt-guide)、[花のプロンプト](/guides/flower-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide) です。
+詳しくは [服装プロンプト一覧](/guides/clothing-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[メイド服](/guides/maid-outfit-prompt-guide)、[スーツ・白衣](/guides/suit-lab-coat-prompt-guide)、[ナース服のプロンプト](/guides/nurse-uniform-prompt-guide)、[巫女のプロンプト](/guides/miko-prompt-guide)、[着物](/guides/kimono-prompt-guide)、[ドレス](/guides/dress-prompt-guide)、[ウェディングのプロンプト](/guides/wedding-prompt-guide)、[ファンタジー衣装](/guides/fantasy-outfit-prompt-guide)、[ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、[鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、[アクセサリー](/guides/accessory-prompt-guide)、[ネックレスのプロンプト](/guides/necklace-prompt-guide)、[眼鏡・メガネ](/guides/glasses-prompt-guide)、[花のプロンプト](/guides/flower-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide) です。
 
 \`\`\`
 1 adult woman, adult, white blouse, cardigan, long skirt,

@@ -14,7 +14,7 @@ export const SEO_BATCH_5_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: 'メイド服プロンプトの基本',
-        content: `「メイド服 プロンプト」「メイド プロンプト」で必要なのは、成人のスタッフとして、ドレス・エプロン・カチューシャを分けて書くことです。\`maid\` は職業と衣装の両方に付くタグです。これだけだとエプロンが消えることがあるので、\`maid apron\` か \`apron\`、\`maid headdress\` を足します。
+        content: `「メイド服 プロンプト」「メイド プロンプト」で必要なのは、成人のスタッフとして、ドレス・エプロン・カチューシャを分けて書くことです。\`maid\` は職業と衣装の両方に付くタグです。これだけだとエプロンが消えることがあるので、\`maid apron\` か \`apron\`、\`maid headdress\` を足します。カチューシャとヘッドドレスの種類は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。
 
 \`maid uniform\`、\`maid dress\` は、衣装だと伝えたいときの自然な英語です。公式タグとしてこのページでは断定しません。土台は \`maid\` と、エプロンと、カチューシャです。
 
@@ -958,7 +958,9 @@ school uniform, short skirt, extra fingers, missing fingers
       },
       {
         title: '髪飾り、ティアラ、ブローチ',
-        content: `髪と胸元は、ネックレスとは別の部位です。同時に全部を主題にすると、どれも小さくなります。
+        content: `種類、花、かんざし、消すときの負向は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。この節は、首飾りと並べるときの短い一覧です。
+
+髪と胸元は、ネックレスとは別の部位です。同時に全部を主題にすると、どれも小さくなります。
 
 | 種類 | 英語 | 注記 |
 |---|---|---|

@@ -28,12 +28,31 @@ export const SEO_BATCH_GUIDE_CONTENT: Record<string, GuideArticle> = {
   'stable-diffusion-expression-prompt': {
     sections: [
       {
+        title: '表情の早見',
+        content: `「表情 プロンプト」で先に欲しいのは、顔のどこが動くかです。表情は、眉、目、口の三つで決まります。感情の名前だけだと、口は動いて眉が残ることがあります。名前を一つ選び、見える変化を一つ足してください。
+
+このページは、成人の日常の表情です。人は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、シャツ、コートのように閉じた服です。誘う表情や、顔を崩す表情は扱いません。
+
+| やりたい顔 | まず置く語 | 見える変化 |
+|---|---|---|
+| 笑顔 | \`smile\` | 口角。閉じるなら \`closed mouth\` |
+| 照れ | \`embarrassed, blush\` | 頬の赤みと、眉が下がること |
+| 驚き | \`surprised\` | 眉が上がり、目と口が開く |
+| 怒り | \`frown, furrowed brow\` | 眉が寄る。\`angry\` は強くなりやすい |
+| 無表情 | \`expressionless\` | 口を閉じたまま |
+| 実写の微笑 | subtle smile | 自然な英語。口角だけ |
+
+同じ顔の三面図は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide)、黒目の向きは [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide)、目の色と虹彩は [目・瞳のプロンプト一覧](/guides/eye-prompt-guide) です。役割は一行で分けます。目線のページは黒目の方向、目のページは色と形の作り、このページは表情です。
+
+語は、よく使われる書き方です。公式タグとしては断定しません。モデルによって効き方が違います。2026年11月時点の書き方です。仕様は変わることがあります。`,
+      },
+      {
         title: 'Stable Diffusion の表情プロンプトで何を決めるか',
         content: `「stable diffusion 表情 プロンプト」で探しているのは、笑顔や怒りを英語タグで指定し、顔が別の感情にすり替わらない書き方です。表情は画風より後ろ、人物の直後に置くと反映されやすくなります。
 
 このページは日常で使う表情だけを扱います。性的な表情タグは載せていません。結果はモデルとシードで変わるので、ここにあるタグは「よく使われる書き方」であり、特定の作例の再現レシピではありません。
 
-先に全体の書き方を見るなら [Stable Diffusion プロンプトの書き方](/guides/stable-diffusion-prompt-guide)、アニメ寄りの顔なら [アニメプロンプトガイド](/guides/anime-prompt-guide) をあわせて読んでください。実在の作例は [無表情から微笑み](/prompt/expression-neutral-to-subtle-smile)、[痛みの表情](/prompt/slender-tall-woman-pain-expression)、[怒りの立ち姿](/prompt/angry-tall-slender-illustration-pose) にあります。顔の範囲だけに表情を書き直すときは [ADetailerの使い方](/guides/adetailer-face-fix-guide) です。`,
+先に全体の書き方を見るなら [Stable Diffusion プロンプトの書き方](/guides/stable-diffusion-prompt-guide)、アニメ寄りの顔なら [アニメプロンプトガイド](/guides/anime-prompt-guide) をあわせて読んでください。同じ顔を資料に並べるときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。実在の作例は [無表情から微笑み](/prompt/expression-neutral-to-subtle-smile)、[痛みの表情](/prompt/slender-tall-woman-pain-expression)、[怒りの立ち姿](/prompt/angry-tall-slender-illustration-pose) にあります。顔の範囲だけに表情を書き直すときは [ADetailerの使い方](/guides/adetailer-face-fix-guide) です。`,
       },
       {
         title: '笑顔・喜び',
@@ -101,6 +120,65 @@ export const SEO_BATCH_GUIDE_CONTENT: Record<string, GuideArticle> = {
 切ない表情の公開プロンプト: [痛みの表情](/prompt/slender-tall-woman-pain-expression)、[悲劇的な表情](/prompt/slim-pain-expression-glamor-tragic)。`,
       },
       {
+        title: '目の形',
+        content: `目の表情は、開き方です。色とハイライトの作りは [目・瞳のプロンプト一覧](/guides/eye-prompt-guide) に残します。この節は、まぶたの開きです。
+
+| 日本語 | 英語 | 一行 |
+|---|---|---|
+| 見開く | \`wide-eyed\` | 驚きと一緒にしやすい |
+| 細める | \`narrowed eyes\` | 笑いと、睨みの両方に寄ることがある |
+| 半目 | \`half-closed eyes\` | 眠い、力が抜けた目。誘う顔にはしない |
+| 閉じる | \`closed eyes\` | 安心や、目を閉じた笑い |
+| ハイライト | \`sparkling eyes\` | 瞳の中の光が増えやすい |
+| つり目 | tsurime | 自然な英語。目尻が上がる。公式タグとしては断定しない |
+| たれ目 | tareme | 自然な英語。目尻が下がる。公式タグとしては断定しない |
+
+つり目とたれ目を同じ強さにすると、目尻が平均になります。一つにしてください。半目と見開きも同時に強くしません。モデルによって効き方は違います。`,
+      },
+      {
+        title: '口の形',
+        content: `口は、開くか閉じるかが先です。感情の名前より、口の輪郭の方が残りやすいことがあります。
+
+| 日本語 | 英語 | 一行 |
+|---|---|---|
+| 閉じる | \`closed mouth\` | 微笑みを静かにしたいとき |
+| 少し開く | \`parted lips\` | 中くらいの笑い。自然な英語として使われる |
+| 開く | \`open mouth\` | 驚きや、声を出す笑い |
+| 口角を上げる | \`smile\` | 最初の笑顔 |
+| 口角を下げる | \`frown\` | 不満、悲しみと紙一重 |
+| 大きく開く | \`:d\` | アニメ寄りの開いた笑い |
+
+\`parted lips\` は自然な英語です。公式タグとしては断定しません。\`:d\` と \`closed mouth\` を同じ強さにすると、口が中間で割れます。遊びで舌を出す \`tongue out\` は、このあとの照れの表に残してあります。性的な顔には使いません。`,
+      },
+      {
+        title: '眉の形',
+        content: `眉は、感情の方向を先に見せます。両方を上げるのか、片方だけなのか、寄せるのか、を一つに決めてください。
+
+| 日本語 | 英語 | 一行 |
+|---|---|---|
+| 両方を上げる | \`raised eyebrows\` | 驚き、問いかけ |
+| 片方を上げる | raised eyebrow | 自然な英語。片方。両方の語と同時に強くしない |
+| 寄せる | \`furrowed brow\` | 眉間。考え込みや、静かな怒り |
+| 怒り眉 | \`v-shaped eyebrows\` | 眉が吊り上がる |
+| 力を抜く | relaxed eyebrows | 自然な英語。安心や、弱い笑顔 |
+
+\`raised eyebrows\` は両方、raised eyebrow は片方、としてよく書かれます。公式タグとしては断定しません。モデルによって、両方が上がることがあります。片方だけが要る日は、両方の語を消してから raised eyebrow を一つにしてください。
+
+**片方の眉。疑問**
+
+\`\`\`
+1 adult woman, adult, raised eyebrow, closed mouth,
+looking at viewer, portrait, white blouse, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+smile, angry
+\`\`\``,
+      },
+      {
         title: '照れ・驚き・無表情・考え中',
         content: `照れは赤面タグを足すだけでも伝わります。赤が服や背景に乗るときは、赤面の重みを 1.1 前後に落とすか、服の色を別に指定します。
 
@@ -134,6 +212,140 @@ export const SEO_BATCH_GUIDE_CONTENT: Record<string, GuideArticle> = {
 無表情から微笑みへの変化は [expression-neutral-to-subtle-smile](/prompt/expression-neutral-to-subtle-smile) がそのまま使えます。`,
       },
       {
+        title: '照れ',
+        content: `照れは、気持ちの語と、見える変化をセットにします。\`embarrassed\` は恥ずかしさ、\`blush\` は頬の赤みです。\`embarrassed, blush\` のように近い二つは重ねられます。赤が服まで広がるときは、\`blush\` の重みを 1.1 前後に落とすか、服の色を白や紺で具体的に書きます。
+
+弱いは、口を閉じた薄い笑いです。中は、赤みが分かって、目線を少し外します。強い赤面は \`full-face blush\` ですが、顔がのべっとしやすいので、最初は \`blush\` だけにしてください。
+
+**照れ。弱**
+
+\`\`\`
+1 adult woman, adult, shy, light smile, blush, closed mouth,
+looking away, upper body, white blouse, warm indoor light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+angry, crying
+\`\`\`
+
+**照れ。中**
+
+\`\`\`
+1 adult man, adult, embarrassed, blush, closed mouth,
+looking away, portrait, white shirt, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+laughing, angry
+\`\`\``,
+      },
+      {
+        title: '驚き',
+        content: `驚きは、眉と目と口が同時に動きます。\`surprised\` を一つ置き、\`raised eyebrows\`、\`wide-eyed\`、\`open mouth\` から、足りない箇所だけを足します。四つを最初から強くすると、目だけが大きくなって顔の輪郭が変わります。
+
+ショックの \`shocked\` は、\`surprised\` より強く寄ることがあります。最初の驚きは \`surprised\` です。口を丸く小さくしたいときは、\`open mouth\` を外して \`parted lips\` を自然な英語で一つにします。公式タグとしては断定しません。
+
+**驚き。眉と目と口**
+
+\`\`\`
+1 adult woman, adult, surprised, raised eyebrows, wide-eyed, open mouth,
+looking at viewer, portrait, white blouse, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+smile, closed eyes
+\`\`\``,
+      },
+      {
+        title: '表情の強弱',
+        content: `同じ感情でも、弱、中、強で口の開きが違います。モデルが段階を数値で測る機能ではありません。語の目安です。モデルによって効き方は違います。
+
+| 強さ | 笑顔の目安 | 見え方 |
+|---|---|---|
+| 弱 | \`light smile, closed mouth\` | 口角だけ |
+| 中 | \`smile, parted lips\` | 口が少し開く |
+| 強 | \`laughing, :d\` | 口が大きく開く。歯が崩れやすい |
+
+強の枚は、顔を \`portrait\` にして、歯のネガティブを残します。弱に戻すときは、\`laughing\` と \`:d\` を消して \`light smile\` だけにします。両方を残すと、中間の口になります。
+
+**笑顔。強**
+
+\`\`\`
+1 adult woman, adult, laughing, :d, closed eyes,
+upper body, white blouse, soft daylight, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+expressionless, frown
+\`\`\``,
+      },
+      {
+        title: 'リアル・実写の表情',
+        content: `実写は、感情の名前を大きく書くより、眉と口の小さな変化で書きます。\`photorealistic\` は写真に寄せる自然な英語です。公式タグとしては断定しません。アニメの語が残っていると、肌の半分だけがイラストになります。実写の日は、\`anime style\` を消してから生成してください。
+
+美化、小顔、目を大きく、しわを消す、は書きません。成人の肖像として、閉じた服のまま書きます。肌の質感は [肌の質感プロンプト](/guides/skin-texture-prompt-guide) です。この節では、表情が自然かだけを見ます。
+
+**実写。弱い微笑**
+
+\`\`\`
+1 adult woman, adult, photorealistic, subtle smile, closed mouth,
+relaxed eyebrows, looking at viewer, portrait,
+white blouse, natural skin texture, soft window light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+anime, illustration, laughing
+\`\`\`
+
+**実写。小さな驚き**
+
+\`\`\`
+1 adult man, adult, photorealistic, mild surprise,
+slightly raised eyebrows, eyes a little wider, lips parted,
+portrait, white shirt, natural skin texture, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_FACE}, ${NEGATIVE_AGE},
+anime, laughing, angry
+\`\`\`
+
+\`subtle smile\`、\`mild surprise\`、\`relaxed eyebrows\` は自然な英語です。公式タグとしては断定しません。効きが弱いときは、\`smile\` か \`surprised\` の短い語に戻し、実写の光の語は残します。`,
+      },
+      {
+        title: '表情差分',
+        content: `表情差分は、同じキャラクターの表情だけを変える頼み方です。ChatGPT と Gemini では、参照画像を添付し、変えないものを先に書きます。2026年11月時点で、OpenAI のヘルプは画像機能を ChatGPT Images と呼び、Google は Gemini の画像生成を Nano Banana とも呼んでいます。仕様は変わることがあります。ボタン名は版で違います。
+
+変えないものは、顔の輪郭、目の大きさと形、髪型、服、配色、塗り、顔の向き、です。変えてよいのは、眉と口と、頬の赤みだけ、と書きます。三面図の作り方は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。差分の枚は、シートが決まってからにしてください。
+
+**参照画像で、表情だけ**
+
+\`\`\`
+添付したオリジナルキャラクターの表情だけを変えてください。成人のままです。
+眉を少し下げ、目を細め、口角を上げ、口は閉じたままにしてください。
+顔の輪郭、目の大きさ、髪型、服、配色、塗り、向きは変えないでください。
+\`\`\`
+
+目の大きさが変わるときは、追記で「まぶたの開きだけを変え、目の輪郭の大きさは元のまま」と書きます。服が変わるときは、服の文を同じ追記にもう一度貼ります。表情を二つ同時に頼まないでください。笑顔の枚と、驚きの枚は、会話を分けるか、文を二つに分けます。`,
+      },
+      {
         title: '視線と、表情が映える構図',
         content: `表情を見せるなら顔が画面の十分な面積を占める構図にします。全身のまま微表情だけを指定すると、顔が小さくてタグが負けます。
 
@@ -151,7 +363,7 @@ export const SEO_BATCH_GUIDE_CONTENT: Record<string, GuideArticle> = {
 | from side | 横顔。表情は半分しか見えない |
 | upper body | 表情と姿勢の両方 |
 
-アングル自体は [下からのアングルプロンプト](/guides/low-angle-prompt-guide) にまとめてあります。顔のアップとローアングルを同時に強くすると、あごが不自然に伸びることがあります。どちらかを主、もう一方を弱くします。目の形・瞳の色は [目・瞳のプロンプト一覧](/guides/eye-prompt-guide) です。`,
+アングル自体は [下からのアングルプロンプト](/guides/low-angle-prompt-guide) にまとめてあります。顔のアップとローアングルを同時に強くすると、あごが不自然に伸びることがあります。どちらかを主、もう一方を弱くします。目の形・瞳の色は [目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、黒目の方向は [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。`,
       },
       {
         title: 'コピペ例',
@@ -192,7 +404,7 @@ upper body, warm indoor light
         content: `表情用のネガティブは、顔の欠陥と「別の感情」の両方を入れます。笑顔が欲しいのに真顔になるときは、ネガティブに \`expressionless, serious, frown\` を足すと切り替わりやすくなります。逆に真剣顔が笑顔になるときは \`smile, grin, laughing\` をネガティブへ回します。
 
 \`\`\`
-${NEGATIVE_FACE}, extra face, multiple heads
+${NEGATIVE_FACE}, ${NEGATIVE_AGE}, extra face, multiple heads
 \`\`\`
 
 うまく出ないときの順番は次のとおりです。
@@ -212,6 +424,7 @@ ${NEGATIVE_FACE}, extra face, multiple heads
       { q: '赤面が服まで赤くなります', a: '`full-face blush` を `blush` に弱めるか、服の色を `white shirt` のように具体的に書き、blush の重みを 1.1 以下にします。' },
       { q: 'NovelAI と Stable Diffusion でタグは同じですか？', a: 'Danbooru 由来のタグ（smile、crying、blush、jitome）は両方で使われます。NovelAI は括弧の重み付けに慣れている一方、SDXL 系の実写モデルは `gentle smile` のような英語句の方が素直なことがあります。' },
       { q: '複数の表情を混ぜてよいですか？', a: '`light smile, blush` のように近い感情は混ぜられます。`laughing, crying, angry` を同時に強くすると顔が崩れます。一つを主、もう一つを補助にしてください。' },
+      { q: '同じキャラの表情だけを変えられますか？', a: '参照画像を添付し、顔の輪郭、髪型、服、塗り、向きを変えない、と書いてから、眉と口だけを指定します。三面図の作り方は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。' },
     ],
   },
 
