@@ -18,7 +18,7 @@ export const SEO_BATCH_17_GUIDE_CONTENT: Record<string, GuideArticle> = {
         title: '花は主題か、飾りか、背景かを分ける',
         content: `「花 プロンプト」「背景 花 プロンプト」「髪飾り 花 プロンプト」で探しているのは、花そのものを描く語と、うしろに置く語と、大人の髪や手元に一点だけ乗せる語です。検索では、髪飾りの花、藤、頭に花、背景の花、一輪、梅、たくさんの花、蓮が一緒に出ます。花束、花畑、接写、舞う花びら、花のアーチ、水彩、押し花、植物図、写真のように撮った花も、同じ依頼の中に入ります。
 
-このページは、花が主題のときと、花が髪や手元のアクセントのときを担当します。山や海や街が主役の景色は [風景のプロンプト](/guides/landscape-prompt-guide) です。人物のうしろに場所を短く置くときは [背景プロンプト](/guides/background-prompt-guide) です。役割は一行で分けます。景色のページは地形、背景のページは人物のうしろ、このページは花です。髪の長さと結びは [髪型プロンプト](/guides/hairstyle-prompt-guide)、ネックレスや簪の素材は [アクセサリープロンプト](/guides/accessory-prompt-guide)、塗りの媒体の全体は [画風プロンプト](/guides/art-style-prompt-guide)、着物の袖と帯は [着物プロンプト](/guides/kimono-prompt-guide) です。花を水彩にする媒体の細目は [水彩のプロンプト](/guides/watercolor-prompt-guide) です。このページは、花の種類を担当します。
+このページは、花が主題のときと、花が髪や手元のアクセントのときを担当します。山や海や街が主役の景色は [風景のプロンプト](/guides/landscape-prompt-guide) です。人物のうしろに場所を短く置くときは [背景プロンプト](/guides/background-prompt-guide) です。髪に一点だけ乗せる花の種類は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。役割は一行で分けます。景色のページは地形、背景のページは人物のうしろ、このページは花です。髪の長さと結びは [髪型プロンプト](/guides/hairstyle-prompt-guide)、ネックレスや簪の素材は [アクセサリープロンプト](/guides/accessory-prompt-guide)、塗りの媒体の全体は [画風プロンプト](/guides/art-style-prompt-guide)、着物の袖と帯は [着物プロンプト](/guides/kimono-prompt-guide) です。花を水彩にする媒体の細目は [水彩のプロンプト](/guides/watercolor-prompt-guide) です。このページは、花の種類を担当します。
 
 花だけの枚には人数を書きません。人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、シャツ、ロングスカート、着物のように、閉じて丈のある日常着です。実在の人物、作品名、作者名は書きません。
 

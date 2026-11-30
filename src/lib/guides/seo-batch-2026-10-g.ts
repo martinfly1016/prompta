@@ -27,7 +27,7 @@ export const SEO_BATCH_7_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 登場人物は大人だけです。人数は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。作品名、スタジオ名、実在の人物名は書きません。中世ヨーロッパ風のRPG、と場所の雰囲気で足ります。特定作品の衣装を要素に分ける考え方は [コスプレプロンプト](/guides/cosplay-prompt-guide) です。
 
-アニメ塗りと写真の切り替えは [画風プロンプト](/guides/art-style-prompt-guide)、全身で見せる角度は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、立ち方は [ポーズプロンプト](/guides/stable-diffusion-pose-prompt) です。作例の並びは [服装プロンプト集](/prompts/clothing)、タグは [ファンタジー衣装](/tag/ファンタジー衣装) です。現代の私服やコートのタグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。現代の長いコートや、肩に掛ける外着は [コートのプロンプト](/guides/coat-prompt-guide) です。このページのマントは、職業の衣装の部品です。ローブの上に乗せる詠唱、属性、魔法陣、杖の使い分けは [魔法のプロンプト](/guides/magic-prompt-guide) です。このページは、職業の衣装を担当します。人型や巨大なロボットの装甲と関節は [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。このページは布と鎧の衣装です。
+アニメ塗りと写真の切り替えは [画風プロンプト](/guides/art-style-prompt-guide)、全身で見せる角度は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、立ち方は [ポーズプロンプト](/guides/stable-diffusion-pose-prompt) です。作例の並びは [服装プロンプト集](/prompts/clothing)、タグは [ファンタジー衣装](/tag/ファンタジー衣装) です。現代の私服やコートのタグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。現代の長いコートや、肩に掛ける外着は [コートのプロンプト](/guides/coat-prompt-guide) です。このページのマントは、職業の衣装の部品です。ローブ、マント、ケープ、クロークの違いとフードは [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。ローブの上に乗せる詠唱、属性、魔法陣、杖の使い分けは [魔法のプロンプト](/guides/magic-prompt-guide) です。このページは、職業の衣装を担当します。人型や巨大なロボットの装甲と関節は [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。このページは布と鎧の衣装です。
 
 **職業から背景までの型**
 
@@ -318,7 +318,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, revealing clothes, modern clothes, 
 
 順番は、ショット、高さ、向き、視線です。\`full body\` を後ろに置くと、\`close-up\` に負けて足が切れます。高さの \`from above\` と \`from below\` は同時に使いません。
 
-登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。下から見上げる調整は [下からのアングル](/guides/low-angle-prompt-guide)、上から見下ろす調整は [見下ろす構図・俯瞰](/guides/high-angle-prompt-guide) に分けてあります。距離、レンズ、動画のカメラワークは [カメラのプロンプト](/guides/camera-lens-prompt-guide) です。このページは、正面・斜め・全身を含む組み合わせの一覧です。
+登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。下から見上げる調整は [下からのアングル](/guides/low-angle-prompt-guide)、上から見下ろす調整は [見下ろす構図・俯瞰](/guides/high-angle-prompt-guide) に分けてあります。距離、レンズ、動画のカメラワークは [カメラのプロンプト](/guides/camera-lens-prompt-guide) です。三面図のように向きを一枚に並べる資料は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。このページは、一枚の中の一つの向きです。
 
 立ち方そのものは [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、二人の位置は [二人構図](/guides/two-person-composition-prompt-guide) です。作例の並びは [カメラプロンプト集](/prompts/camera)、タグは [カメラアングル](/tag/カメラアングル) と [全身](/tag/全身) です。光・影の付け方は [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。
 
@@ -381,8 +381,10 @@ wide shot と full body は同時に残して構いません。close-up と full
 \`from above\` と \`from below\` を同時に書くと、高さはほぼ正面に戻ります。主にする方を一つにしてください。正面・斜め・全身など、高さ以外の軸は次の節からです。`,
       },
       {
-        title: '体の向き',
-        content: `向きは、体の正面をカメラに向けるか、横か、後ろかです。視線と一緒にすると、振り返りになります。
+        title: '顔の向き（正面・斜め・横顔・後ろ姿・振り返り）',
+        content: `顔の向きは、正面、斜め、横顔、後ろ姿、振り返りです。肩の向きと、黒目の向きは別の層です。黒目は [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。
+
+向きは、体の正面をカメラに向けるか、横か、後ろかです。視線と一緒にすると、振り返りになります。
 
 向きを変えるときは、ショットの大きさを固定します。全身のまま斜めにする、上半身のまま横顔にする、のように、変える軸は一つです。three-quarter view は自然な英語です。斜め45度、と文で書いても近いです。横顔の profile では、両目が揃うことを期待しないでください。奥の目は隠れます。後ろ姿で表情も欲しいときは、from behind だけでは足りず、looking back を足します。振り返りでも、体の正面をカメラに向ける facing viewer は外します。両方を残すと、肩の向きが平均になって、斜め後ろでも斜め前でもない形になります。髪が長いときは、後ろ姿の方が髪の長さを確認しやすいです。
 
@@ -1000,7 +1002,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, text, letters, extra person, school
         title: 'ドレスプロンプトの基本',
         content: `「ドレス プロンプト」で必要なのは、種類を一つ決めてから、丈、袖と襟元、素材、色、装飾の順に足すことです。\`dress\` だけだと、普段着のワンピースと夜の長いドレスのあいだで平均になります。
 
-順番を守ると、失敗したときに戻す場所が決まります。形が違うなら種類、裾の位置が違うなら丈、肩が違うなら袖、光沢が違うなら素材、です。全部を一度に書き換えません。Stable Diffusion と NovelAI では、種類のタグを人物の直後に置きます。ChatGPT や Gemini では、同じ順を一文にします。Midjourney は括弧の重みを外し、全身なら 2:3 を指定します。色を先に書く癖があると、白い画面に赤い布が乗っただけで、袖の長さが初期値のままになります。色は、種類と丈が決まってから足してください。成人であることは、タグでも文でも adult として残します。人数を書かないと、鏡の中や背景にもう一着のドレスを着た人が足されることがあります。
+順番を守ると、失敗したときに戻す場所が決まります。形が違うなら種類、裾の位置が違うなら丈、肩が違うなら袖、光沢が違うなら素材、です。全部を一度に書き換えません。ティアラの置き方は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。Stable Diffusion と NovelAI では、種類のタグを人物の直後に置きます。ChatGPT や Gemini では、同じ順を一文にします。Midjourney は括弧の重みを外し、全身なら 2:3 を指定します。色を先に書く癖があると、白い画面に赤い布が乗っただけで、袖の長さが初期値のままになります。色は、種類と丈が決まってから足してください。成人であることは、タグでも文でも adult として残します。人数を書かないと、鏡の中や背景にもう一着のドレスを着た人が足されることがあります。
 
 一枚保存するたびに、種類と丈の語をファイル名の代わりにメモします。メモが無いと、次に色だけを変えたつもりが、種類まで別のドレスになります。
 
@@ -1457,7 +1459,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, short dress
 
 目の語は、髪の色のあと、表情の前です。後ろに長く続くと、服の色に負けて、いつもの茶に戻ります。最初の一手は、色を一つ、形を一つです。
 
-登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。顔が小さいと目の指定は全部負けます。確認するときは \`portrait\` か \`close-up\` にします。構図の軸は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、感情は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。
+登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。顔が小さいと目の指定は全部負けます。確認するときは \`portrait\` か \`close-up\` にします。構図の軸は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、眉と口と表情差分は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。
 
 **色から視線まで**
 

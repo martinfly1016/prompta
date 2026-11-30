@@ -31,6 +31,7 @@ import { SEO_BATCH_23_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-o'
 import { SEO_BATCH_24_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-p'
 import { SEO_BATCH_25_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-q'
 import { SEO_BATCH_26_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-r'
+import { SEO_BATCH_27_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-s'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { CodeBlock } from '@/components/ui/CodeBlock'
@@ -101,6 +102,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_24_GUIDE_CONTENT,
   ...SEO_BATCH_25_GUIDE_CONTENT,
   ...SEO_BATCH_26_GUIDE_CONTENT,
+  ...SEO_BATCH_27_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1209,7 +1211,9 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
       },
       {
         title: '髪飾り・ヘアアクセサリーでキャラの個性を際立たせる',
-        content: `髪飾りはキャラクターの個性を一瞬で伝えるアクセント。ジャンル別に定番をまとめます：
+        content: `種類ごとの英語と、髪型への合わせ方は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。
+
+髪飾りはキャラクターの個性を一瞬で伝えるアクセント。ジャンル別に定番をまとめます：
 
 **日常系**:
 \`hair ribbon, red\` / \`hair clip, star-shaped\` / \`scrunchie\` / \`headband\`
@@ -1275,7 +1279,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 この 4 要素を組み合わせた基本テンプレート：
 \`1 adult woman, long silver hair, blue eyes, white blouse, navy skirt, standing on a city street, sunset, anime style, masterpiece, best quality\`
 
-最後に品質タグ（\`masterpiece, best quality, ultra detailed\`）を追加し、ネガティブに \`(worst quality, low quality:1.4), bad anatomy, bad hands\` を入れるのが定石です。`,
+最後に品質タグ（\`masterpiece, best quality, ultra detailed\`）を追加し、ネガティブに \`(worst quality, low quality:1.4), bad anatomy, bad hands\` を入れるのが定石です。同じ顔を三面図にまとめるときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。`,
       },
       {
         title: '画風・年代指定 — レトロからモダンまで',
@@ -1432,7 +1436,7 @@ Stable Diffusion や NovelAI では、上のテンプレートの英語タグに
 
 **2. 衣装要素分解** — 例: \`twin teal hair, school uniform, black tie, detached sleeves\`。キャラ名を出さずに構成要素で描写する方式です。公開・販売する作品には圧倒的にこちらを推奨します。
 
-どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
+どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。魔法使いのローブとマントの部品は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。
 
 **本ガイドで扱う 5 つの定番ジャンル + 8 種のサブジャンル**:
 
@@ -2964,7 +2968,7 @@ AIモデルは数ヶ月ごとに新バージョンが出ます（GPT-4 → GPT-4
       },
       {
         title: '画像生成プロンプト集（Nano Banana 用）— 10 例文',
-        content: `Gemini 2.5 Flash Image（Nano Banana）の画像生成・編集プロンプトは、ChatGPT 画像生成と異なり**英語の自然文**で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。
+        content: `Gemini 2.5 Flash Image（Nano Banana）の画像生成・編集プロンプトは、ChatGPT 画像生成と異なり**英語の自然文**で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。同じオリジナルキャラの設定画を文章で頼むときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
 
 **人物・キャラ系**:
 

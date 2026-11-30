@@ -790,8 +790,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'stable-diffusion-expression-prompt',
-    title: 'Stable Diffusion表情プロンプト【コピペOK】',
-    description: 'Stable Diffusion で表情を指定する英語タグ集。笑顔、怒り、悲しみ、照れ、驚きを表にまとめ、重み付けとネガティブプロンプトも解説します。',
+    title: '表情プロンプト一覧｜目・口・眉と照れ・驚きの英語【コピペOK】',
+    description: '表情プロンプトを、目・口・眉の英語と、照れ・驚き・強弱、実写の肖像、同じ顔の表情差分までコピペ。ChatGPTとGeminiで表情だけ変えるときの残す項目も解説します。',
     targetKeyword: 'stable diffusion 表情 プロンプト',
     monthlySearchVolume: 2400,
   },
@@ -993,8 +993,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'composition-angle-prompt-guide',
-    title: '構図・アングルのプロンプト一覧｜正面・斜め・全身【コピペOK】',
-    description: '構図・カメラアングルのAIプロンプトを英語でコピペ。全身・上半身・アップのショットサイズ、正面・斜め・横顔・後ろ姿の向き、目線、上から/下からの高さを一覧化し、組み合わせテンプレと「全身にならない・見切れる」直し方を Stable Diffusion・NovelAI・Midjourney 向けに解説。',
+    title: '構図・アングル・顔の向きプロンプト｜横顔・斜め45度【コピペOK】',
+    description: '構図とアングルのプロンプトを、顔の向き（正面・斜め・横顔・後ろ姿）と斜め45度までコピペ。全身・上半身・カメラの高さの英語と、見切れるときの直し方を解説します。',
     targetKeyword: '構図 プロンプト 一覧',
     monthlySearchVolume: 0,
   },
@@ -1056,8 +1056,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'gaze-direction-prompt-guide',
-    title: '目線・視線のプロンプト一覧｜カメラ目線【コピペOK】',
-    description: '目線・視線のAIプロンプトを英語でコピペ。カメラ目線（looking at viewer）、目をそらす、上目遣い、見下ろす、横目、相手を見るなどの指定例と、カメラ目線にならない・しすぎるときの直し方を Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: 'カメラ目線・目線のプロンプト｜上目遣い・横目の英語【コピペOK】',
+    description: 'カメラ目線の英語プロンプトを、looking at viewer から上目遣い・横目までコピペ。カメラ目線にしないときの外し方と、顔の向きとの違いも解説します。',
     targetKeyword: '目線 プロンプト',
     monthlySearchVolume: 880,
   },
@@ -1606,6 +1606,27 @@ export const GUIDES: Guide[] = [
     title: '男性の髪型プロンプト一覧｜前髪・ウルフ・短髪',
     description: '男性の髪型プロンプトを、短髪、前髪、ウルフ、ツーブロック、オールバック、センター分けまで、成人男性の英語として解説します。伸びるときと、前髪が消えるときの直し方つき。',
     targetKeyword: '男性 髪型 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'character-sheet-prompt-guide',
+    title: 'キャラクターシートのプロンプト｜三面図・表情差分【コピペOK】',
+    description: 'キャラクターシートのプロンプトを、三面図・表情差分・ポーズ・色見本までコピペ。ChatGPTとGeminiの自然文、Stable DiffusionとNovelAIのタグ、同じキャラを出し続ける書き方を解説します。版権キャラの再現は扱いません。',
+    targetKeyword: 'キャラクターシート プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'robe-cape-prompt-guide',
+    title: 'ローブとマントのプロンプト｜フード・魔法使い【コピペOK】',
+    description: 'ローブとマントのプロンプトを、ケープ・クローク・ポンチョの違い、フード、色と縁取り、留め具、魔法使いから騎士までコピペ。なびく布と、ドレスに寄るときの直し方つき。',
+    targetKeyword: 'マント プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'hair-accessory-prompt-guide',
+    title: '髪飾りのプロンプト｜リボン・花・かんざし【コピペOK】',
+    description: '髪飾りのプロンプトを、リボン・カチューシャ・花・かんざし・ティアラまで種類別にコピペ。髪型との合わせ方、色と位置、消したいときのネガティブを解説します。',
+    targetKeyword: '髪飾り プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2167,6 +2188,18 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'male-hairstyle-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['hairstyle', 'color'],
+  },
+  'character-sheet-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['anime', 'camera'],
+  },
+  'robe-cape-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['costume', 'cosplay', 'clothing'],
+  },
+  'hair-accessory-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['hairstyle', 'clothing'],
   },
 }
 

@@ -451,5 +451,8 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "stable-diffusion-commercial-use-guide": [null, null, null, null, null, null, null, null, null],
   "prompt-symbols-guide": [null, null, null, null, null, null, null, null],
   "img2img-guide": [null, null, null, null, null, null, null, null, null],
-  "stable-diffusion-sampler-guide": [null, null, null, null, null, null, null, null, null]
+  "stable-diffusion-sampler-guide": [null, null, null, null, null, null, null, null, null],
+  "character-sheet-prompt-guide": [null, null, null, null, null, null, null, null],
+  "robe-cape-prompt-guide": [null, null, null, null, null, null, null, null],
+  "hair-accessory-prompt-guide": [null, null, null, null, null, null, null, null]
 }

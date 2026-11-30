@@ -578,7 +578,7 @@ Do not change the person's age. Avoid: ${NEGATIVE_AGE}
     sections: [
       {
         title: '編み込みプロンプトの基本',
-        content: `「編み込み プロンプト」「三つ編み プロンプト」で \`braid\` だけを書くと、一本のときと二本のときが毎回変わります。本数と、頭のどこにあるかを一緒に指定してください。
+        content: `「編み込み プロンプト」「三つ編み プロンプト」で \`braid\` だけを書くと、一本のときと二本のときが毎回変わります。本数と、頭のどこにあるかを一緒に指定してください。編み目に通すビーズやリボンは [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。
 
 基本は \`braid\` です。一本なら \`single braid\`、二本なら \`twin braids\` に置き換えます。\`braid\` と \`twin braids\` を同じ強さで残すと、結びが二重になります。
 
@@ -1067,7 +1067,7 @@ school uniform, short skirt, hair over eyes, ponytail
         title: '着物プロンプトの基本',
         content: `「着物 プロンプト」は、\`kimono\` だけでは帯も履物も平均的な一枚絵になります。種類、帯、柄、履物の順に足してください。\`kimono\` は服の位置、つまり人数の直後です。
 
-登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。子どもの行事の着物は扱いません。着崩した状態では書きません。衿の左右は、最後の節で確認する項目にしています。
+登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。子どもの行事の着物は扱いません。着崩した状態では書きません。衿の左右は、最後の節で確認する項目にしています。かんざしと組紐の書き方は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。
 
 和服のコスプレ全般のうち、巫女は [コスプレプロンプト](/guides/cosplay-prompt-guide) に任せ、このページでは着物の種類を分けます。洋装のドレスは [ドレスプロンプト](/guides/dress-prompt-guide) です。白無垢や色打掛を式の場面、角隠し、綿帽子、新郎の並びまで書くときは [ウェディングのプロンプト](/guides/wedding-prompt-guide) です。このページは、着物の種類そのものを担当します。
 
