@@ -47,7 +47,14 @@ export const SEO_BATCH_3_GUIDE_CONTENT: Record<string, GuideArticle> = {
 | 水色 | aqua hair | \`light blue hair\` でも近い |
 | 紫 | purple hair | |
 | 緑 | green hair | |
-| ベージュ / ミルクティー | light brown hair | \`beige hair\` はタグとして弱く、肌や服に散りやすい |
+| ベージュ | beige hair | 自然な英語。弱いモデルでは肌や服に散る。安定しやすい言い換えは \`light brown hair\` |
+| ミルクティー | milk tea beige hair | 自然な英語。紅茶に乳を足したような明るい茶。モデルによって効き方が違う |
+| アッシュ | ash brown hair | 青みのある茶。金に足すなら \`ash blonde hair\`。金の詳細は [金髪のプロンプト](/guides/blonde-hair-prompt-guide) |
+| グレージュ | greige hair | 灰とベージュのあいだ。自然な英語。灰髪そのものとは分ける |
+| ブルージュ | brown hair with soft blonde tones | 茶と金のあいだ。bronde hair も使われるが、和名と一対一ではない |
+| ピンクブラウン | pink brown hair | 茶に赤み。\`pink hair\` と同じ強さにしない |
+| ラベンダー | lavender hair | 薄い紫。\`purple hair\` より淡い |
+| 明るい茶 | light brown hair | ミルクティーが散るときの戻り先 |
 
 公開タグのページ: [金髪](/tag/金髪)、[黒髪](/tag/黒髪)、[赤髪](/tag/赤髪)。
 
@@ -69,6 +76,73 @@ looking at viewer, upper body, cream knit, indoor light
 
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
+\`\`\`
+
+トレンド寄りの名前は、色名を \`hair\` まで書いてはじめて髪に縛られます。\`greige\` だけ、\`lavender\` だけ、では背景までその色になります。効きはモデルで違います。三枚見て散るなら、\`light brown hair\` か \`brown hair\` に戻してから、色味の語を一つだけ足し直してください。
+
+**ミルクティーベージュ**
+
+\`\`\`
+1 adult woman, adult, milk tea beige hair, long hair,
+white blouse, upper body, looking at viewer, simple background
+\`\`\`
+
+**アッシュブラウン**
+
+\`\`\`
+1 adult woman, adult, ash brown hair, shoulder-length hair,
+cream knit, upper body, looking at viewer, soft daylight
+\`\`\`
+
+**グレージュ**
+
+\`\`\`
+1 adult man, adult, greige hair, short hair,
+navy shirt, portrait, looking at viewer, plain background
+\`\`\`
+
+**ラベンダー**
+
+\`\`\`
+1 adult woman, adult, lavender hair, long hair,
+white blouse, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ（単色の追加例）:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+multicolored hair
+\`\`\``,
+      },
+      {
+        title: 'トーンの修飾',
+        content: `同じ色名でも、明るさと彩度で別の髪になります。修飾は色名の前に一つです。\`light\` と \`dark\` と \`pastel\` を同時に強くすると、平均の色に戻ります。
+
+| 修飾 | 英語 | 見え方 |
+|---|---|---|
+| 明るい | \`light\` | 色を一段上げる。白飛びするときは外す |
+| 暗い | \`dark\` | 色を一段下げる |
+| 薄い | \`pale\` | 白に近い。金では \`pale blonde hair\` |
+| 淡い彩度 | \`pastel\` | 鮮やかさを落とす。パステルの紫は \`pastel lavender hair\` |
+| 鮮やか | \`vivid\` | 彩度を上げる。服へ移りやすい |
+| くすみ | \`muted\` | 彩度を落とす。\`pastel\` と同時に強くしない |
+| 灰み | \`ash\` | 青みや灰。\`ash brown hair\` のように色とセット |
+
+\`ash\` は色そのものではなく、灰みの方向です。単独で置くと、画面全体が灰色になることがあります。必ず hair まで書いてください。
+
+**くすんだピンクブラウン**
+
+\`\`\`
+1 adult woman, adult, muted pink brown hair, long hair,
+white blouse, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+vivid pink hair
 \`\`\``,
       },
       {
@@ -116,7 +190,7 @@ blonde hair, yellow hair, elderly, wrinkles
 
 <a href="/guides/mesh-inner-color-hair-prompt-guide" class="text-sky-600 hover:underline">詳しくはメッシュ・インナーカラーのプロンプト</a>
 
-このページは単色の入口のままです。\`streaked hair\` は筋、\`colored inner hair\` は内側、\`colored tips\` は毛先、の短い語として使われることがあります。公式タグとしては断定しません。地を先に書き、アクセントは一つです。
+筋、内側、前髪だけの色の詳細は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。グラデーションと左右の2色は、このページの次の節です。\`streaked hair\` は筋、\`colored inner hair\` は内側、\`colored tips\` は毛先、の短い語として使われることがあります。公式タグとしては断定しません。地を先に書き、アクセントは一つです。
 
 | 日本語 | 短い語 | 詳しいページ |
 |---|---|---|
@@ -127,7 +201,11 @@ blonde hair, yellow hair, elderly, wrinkles
       },
       {
         title: 'グラデーション・ツートン・マルチカラー',
-        content: `グラデーションは境目がにじみ、ツートンは境目が分かれ、マルチカラーは三色以上です。方向を一文で書いてください。\`black hair with blue tips\` のように、英語の短文でも通ります。
+        content: `グラデーションは境目がにじみ、ツートンは境目が分かれ、マルチカラーは三色以上です。方向を一文で書いてください。方向が無い \`gradient hair\` は、モデルが好きな向きへ色を流します。
+
+\`gradient hair\` は、境目がにじむことの短い語です。向きは別に書きます。\`ombre hair\` は、根元が暗く毛先が明るい方向で使われることが多い自然な英語です。\`two-tone hair\` は二色あることだけで、境目の鋭さはモデルによります。\`split-color hair\` は左右か前後で分かれるときに使います。\`colored tips\` は毛先の帯だけで、根元から流れるグラデーションではありません。公式タグとしては断定しません。モデルによって効き方が違います。
+
+方向は五つです。根元から毛先、毛先だけ、左右、前後、内側、です。内側の詳細は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) へ渡し、このページでは一文だけ置きます。
 
 | 英語タグ | 意味 |
 |---|---|
@@ -162,7 +240,131 @@ She wears a plain white shirt. Soft daylight, upper body, looking at the camera.
 No other bright colors.
 \`\`\`
 
-Midjourney では同じ文のうしろに画角のパラメータを足せます。Illustrious のタグ順は [Illustrious プロンプト](/guides/illustrious-prompt-guide) です。`,
+Midjourney では同じ文のうしろに画角のパラメータを足せます。Illustrious のタグ順は [Illustrious プロンプト](/guides/illustrious-prompt-guide) です。
+
+次の対は、地の色を先、変化を後、です。二つの色名を同じ強さで並べると、一色に混ざります。
+
+**根元が暗い茶、毛先がミルクティー**
+
+\`\`\`
+1 adult woman, adult, ombre hair,
+dark brown roots fading to milk tea beige tips, long hair,
+white blouse, upper body, simple background
+\`\`\`
+
+**黒から銀へ、境目はにじむ**
+
+\`\`\`
+1 adult woman, adult, gradient hair, black hair fading to silver tips,
+long hair, upper body, white shirt, simple background
+\`\`\`
+
+**左右で黒と金**
+
+\`\`\`
+1 adult woman, adult, split-color hair,
+black hair on the left side, blonde hair on the right side,
+portrait, white blouse, simple background
+\`\`\`
+
+**前後。前髪側が暗く、後ろが明るい**
+
+\`\`\`
+1 adult woman, adult, two-tone hair,
+darker hair in front, lighter brown hair in back, long hair,
+upper body, white blouse, simple background
+\`\`\`
+
+**毛先の帯だけ**
+
+\`\`\`
+1 adult woman, adult, black hair, colored tips, blue tips,
+long hair, upper body, white shirt, simple background
+\`\`\`
+
+**茶に金のトーン。ブルージュ寄り**
+
+\`\`\`
+1 adult man, adult, brown hair with soft blonde tones, short hair,
+navy shirt, portrait, simple background, soft daylight
+\`\`\`
+
+**グレージュからピンクブラウン**
+
+\`\`\`
+1 adult woman, adult, gradient hair,
+greige hair at the roots, pink brown hair at the tips,
+long hair, cream knit, upper body, simple background
+\`\`\`
+
+**内側だけラベンダー。表は黒**
+
+\`\`\`
+1 adult woman, adult, black hair, colored inner hair, lavender inner hair,
+long hair, white blouse, upper body, simple background
+\`\`\`
+
+ネガティブ（2色の例）:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+rainbow hair, extra colors
+\`\`\`
+
+**自然文。根元から毛先**
+
+\`\`\`
+An adult woman with long hair that is dark brown at the roots and fades to milk tea beige at the tips.
+She wears a plain white blouse. Upper body, soft daylight, plain background.
+Keep the two colors on the hair only.
+Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
+\`\`\`
+
+**自然文。左右の2色**
+
+\`\`\`
+An adult woman with split-color hair, black on one side and blonde on the other.
+Plain white blouse, portrait, soft daylight. Do not blend the two colors into one.
+Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
+\`\`\``,
+      },
+      {
+        title: '特殊な色と、根元のプリン',
+        content: `特殊な色は、地の色が決まってから一つです。\`iridescent hair\` は見る角度で色が変わる髪、\`holographic hair\` はホログラムのような光沢、\`galaxy hair\` は暗い地に星のようなまだら、です。自然な英語で、公式タグとしては断定しません。三つを同時に強くすると、髪が背景のエフェクトになります。今日は一つです。
+
+筋の \`streaked hair\` は、特殊色とは別です。細い別色を足す日は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) へ移り、この節の光沢の語は消します。
+
+根元だけ暗い「プリン」に見える状態は、\`dark roots\` か grown-out roots と自然な英語です。毛先の色を先に書き、根元を後にします。根元を強くしすぎると、頭全体が暗く戻ります。
+
+**角度で色が変わる**
+
+\`\`\`
+1 adult woman, adult, iridescent hair, long hair,
+white blouse, upper body, simple background, soft daylight
+\`\`\`
+
+**星のようなまだら**
+
+\`\`\`
+1 adult woman, adult, galaxy hair, long hair,
+black blouse, upper body, simple background
+\`\`\`
+
+**明るい毛先と、暗い根元**
+
+\`\`\`
+1 adult woman, adult, milk tea beige hair, dark roots,
+long hair, white blouse, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+rainbow hair
+\`\`\`
+
+光沢が服へ移るときは、次の節の BREAK に戻ります。特殊色を服の色と同じ強さで残さないでください。`,
       },
       {
         title: '色が服・目・背景に移るとき',
@@ -199,7 +401,20 @@ silver clothes, silver background, silver eyes
 - img2img: 元の絵を入力にし、プロンプトの髪色だけを変える。顔や服のタグは元のまま残します。
 - inpaint: 髪の範囲をマスクし、その中だけを新しい色で描き直す。
 
-強さの数値やソフト名ごとの手順は、モデルと画面で違うのでここでは決めません。マスクが顔や服にはみ出すと、色がそこにも移ります。髪の外側をマスクに入れない、が先です。`,
+強さの数値やソフト名ごとの手順は、モデルと画面で違うのでここでは決めません。マスクが顔や服にはみ出すと、色がそこにも移ります。髪の外側をマスクに入れない、が先です。
+
+ChatGPT と Gemini で自分の写真の髪色を変えるときは、顔を残す文を先に書きます。2026年12月時点で、OpenAI のヘルプは画像を作る機能を ChatGPT Images と呼んでいます。Google は Gemini の画像生成・編集を Nano Banana とも呼んでいます。ボタン名と枚数は画面と公式の説明で確認してください。仕様は変わることがあります。
+
+自分の写真か、使う許可のある写真だけです。似合う色の考え方は [パーソナルカラーと髪色](/guides/personal-color-hair-color)、写真から試す診断は [似合う髪色診断](/tools/hair-color-diagnosis) です。このページの文は、生成の指示です。診断の結果そのものは書きません。
+
+**自分の写真の髪色だけを変える**
+
+\`\`\`
+添付した成人（adult）の本人の写真を編集してください。
+顔の形、年齢、髪型の長さ、服、背景は変えないでください。
+髪の色だけを、ミルクティーベージュに変えてください。
+肌と服には、その色を移さないでください。
+\`\`\``,
       },
       {
         title: '配色の組み合わせ例',
@@ -258,6 +473,14 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
       {
         q: '髪色が服に移ります',
         a: '服の色を別に書き、`BREAK` で髪と服を分けます。ネガティブに、髪の色が乗った服（例: `silver clothes`）を入れてください。色の固定そのものは色プロンプト一覧の CutOff の節です。',
+      },
+      {
+        q: 'グラデーションが出ません',
+        a: 'gradient hair だけだと向きが決まりません。根元の色と毛先の色を一文で書き、ombre hair と dark roots から明るい毛先、のように方向を足します。二つの色名を同じ強さで並べると、一色に混ざります。',
+      },
+      {
+        q: '2色が混ざって1色になります',
+        a: 'split-color hair か two-tone hair を一つにし、左右か前後かを一文で書きます。gradient hair が残っていると境目がにじんで一色に見えます。にじませたい日以外は gradient を外してください。',
       },
     ],
   },

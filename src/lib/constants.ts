@@ -860,8 +860,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hair-color-prompt-guide',
-    title: '髪色プロンプト一覧｜金髪・黒髪・メッシュ【コピペOK】',
-    description: '髪色の AI プロンプトを英語タグでコピペ。金髪・黒髪・銀髪・赤髪・茶髪などの単色から、メッシュ・インナーカラー・グラデーション・ツートンの書き方、髪の色が服や目に移る色滲みの防ぎ方まで Stable Diffusion・NovelAI 向けに解説。',
+    title: '髪色プロンプト一覧｜グラデーション・2色・メッシュ【コピペOK】',
+    description: '髪色プロンプトの一覧。ベージュ、ミルクティー、アッシュ、グレージュの英語から、グラデーション、2色、メッシュ、インナーカラー、色が目や服に移るときの分け方までコピペで解説。',
     targetKeyword: '髪色 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1126,8 +1126,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'clothing-prompt-guide',
-    title: '服装プロンプト一覧｜英語の服・衣装の呪文【コピペOK】',
-    description: '服装の AI プロンプトを英語タグで一覧化。トップス・アウター・ボトムス・ワンピース・靴・帽子の呼び方から、素材・柄・色の指定、私服・オフィス・フォーマルのコーデ例、色が混ざる・服が変わるときの直し方まで Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: '服装プロンプト一覧｜女性・男性の服と服だけ変える方法',
+    description: '服装プロンプトの一覧。色・素材・柄・形・服名の組み立て、成人の女性と男性の服、顔と髪型を残して服だけ変える方法、重ね着と二人の服の割り当てをコピペで解説。',
     targetKeyword: 'stable diffusion 服装',
     monthlySearchVolume: 1900,
   },
@@ -1337,8 +1337,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hat-prompt-guide',
-    title: '帽子のプロンプト一覧｜種類・かぶり方・魔女帽子【英語】',
-    description: '帽子のプロンプトを、ベレーやキャップや魔女帽子などの種類、傾けてかぶる・後ろ向き・手に持つ、素材と色、髪との境目、消えるときの重みと範囲の再描画まで解説。大人の着衣の例と自然文つき。',
+    title: '帽子のプロンプト一覧｜種類別の英語名・かぶり方【コピペOK】',
+    description: '帽子のプロンプトを種類別に整理。キャップ、ハット、ハンチング、キャスケット、麦わらの英語、色と飾り、かぶり方、髪との境目、二つ出るときの直し方をコピペで解説。',
     targetKeyword: '帽子 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1627,6 +1627,20 @@ export const GUIDES: Guide[] = [
     title: '髪飾りのプロンプト｜リボン・花・かんざし【コピペOK】',
     description: '髪飾りのプロンプトを、リボン・カチューシャ・花・かんざし・ティアラまで種類別にコピペ。髪型との合わせ方、色と位置、消したいときのネガティブを解説します。',
     targetKeyword: '髪飾り プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'mole-freckles-prompt-guide',
+    title: 'ほくろ・そばかすのプロンプト｜泣きぼくろ・口元の英語【コピペOK】',
+    description: 'ほくろとそばかすのプロンプト。泣きぼくろ、口元、頬、首の英語、密度、アニメ塗りと実写の違い、同じ顔に残す書き方、消すときのネガティブと部分修正をコピペで解説。診断は医療機関で。',
+    targetKeyword: 'ほくろ プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'night-view-illumination-prompt-guide',
+    title: '夜景・イルミネーションのプロンプト｜ネオン・夜の街【コピペOK】',
+    description: '夜景とイルミネーションのプロンプト。夜にならないときの書き方、高台の街、水辺の反射、電飾、ネオン、光のにじみと反射、大人の人物と背景だけまでコピペで解説。実在の催し名は書きません。',
+    targetKeyword: 'イルミネーション プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2200,6 +2214,14 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'hair-accessory-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['hairstyle', 'clothing'],
+  },
+  'mole-freckles-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['photo-edit', 'camera'],
+  },
+  'night-view-illumination-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera', 'color'],
   },
 }
 

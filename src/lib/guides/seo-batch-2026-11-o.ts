@@ -322,7 +322,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, twintails, hair bun
         title: '宇宙は、場所を一つに決める',
         content: `「宇宙 プロンプト」「宇宙船 プロンプト」「宇宙空間 プロンプト」「宇宙ステーション プロンプト」「宇宙飛行士 プロンプト」「宇宙背景 プロンプト」で探しているのは、星の背景か、船の外側か、船の中か、軌道の施設か、服を着た飛行士か、です。検索では、宇宙人や、宇宙を背景にした猫も一緒に出ます。欲しい場所を一つに決めてから、ほかは足しません。
 
-このページは、宇宙の場面を担当します。人物のうしろに星空を短く置くだけなら [背景プロンプト](/guides/background-prompt-guide) の入口のままです。役割は一行で分けます。背景のページは場所を一つ足す表、このページは船と空間と飛行士です。人型の機械は [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide)、光の筋や粒子は [エフェクトのプロンプト](/guides/effect-prompt-guide)、詠唱の魔法は [魔法のプロンプト](/guides/magic-prompt-guide) です。
+このページは、宇宙の場面を担当します。人物のうしろに星空を短く置くだけなら [背景プロンプト](/guides/background-prompt-guide) の入口のままです。地上の夜景と星を同じ空に置くときは [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。役割は一行で分けます。背景のページは場所を一つ足す表、このページは船と空間と飛行士です。人型の機械は [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide)、光の筋や粒子は [エフェクトのプロンプト](/guides/effect-prompt-guide)、詠唱の魔法は [魔法のプロンプト](/guides/magic-prompt-guide) です。
 
 人がいる枚は大人だけです。\`1 adult\` から書き、\`adult\` を残します。飛行士は閉じた宇宙服です。実在の人物、実在の機関の印、作品の船の名前は書きません。船の外側だけの枚と、星雲だけの枚には人数を書きません。
 
@@ -921,7 +921,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, standing
         title: '雨は、降り方を一つ',
         content: `「雨 プロンプト」「雨の日 プロンプト」「天気 雨 プロンプト」で探しているのは、空から降る雨と、傘と、雨のあとの地面です。検索では、街、窓、水たまり、虹、梅雨の花、が一緒に出ます。欲しいのは、服を着た大人か、人のいない景色です。人の服や体を濡らす書き方は使わない。\`wet\` は、濡れた路面の wet pavement、濡れた地面の wet ground、ガラスの雨粒、に限って使います。
 
-このページは、雨の場面を担当します。山や海の広い景色は [風景のプロンプト](/guides/landscape-prompt-guide)、通りの種類は [街のプロンプト](/guides/city-town-prompt-guide)、雪は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。役割は一行で分けます。街のページは建物の並び、このページは雨です。光の向きは [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。
+このページは、雨の場面を担当します。山や海の広い景色は [風景のプロンプト](/guides/landscape-prompt-guide)、通りの種類は [街のプロンプト](/guides/city-town-prompt-guide)、雪は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。夜の濡れた路面に街の光を映す書き方は [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。役割は一行で分けます。街のページは建物の並び、このページは雨です。光の向きは [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。
 
 人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\`、または \`2 adults\` から書き、\`adult\` を残します。服はレインコート、トレンチコート、長いズボン、ブーツのように、閉じて丈のある布です。人のいない街や空には人数を書きません。実在の店の名前は書きません。
 
