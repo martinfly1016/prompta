@@ -1335,7 +1335,7 @@ Denoising strength: 0.35
 
 バージョンによって表示名や仕様が違うことがあります。最新の手順は公式ドキュメント・README を確認してください。数字は目安で、モデルの配布ページに推奨値があればそれを優先します。
 
-<a href="https://github.com/Bing-su/adetailer" rel="nofollow noopener" target="_blank" class="text-sky-600 hover:underline">ADetailer の README</a> は、顔や手や人物を検出してマスクを作り、その範囲を inpaint する拡張だと説明しています。`,
+<a href="https://github.com/Bing-su/adetailer" rel="nofollow noopener" target="_blank" class="text-sky-600 hover:underline">ADetailer の README</a> は、顔や手や人物を検出してマスクを作り、その範囲を inpaint する拡張だと説明しています。生成済みの顔から点を一つ消すときの語は [ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。`,
       },
       {
         title: 'まずプロンプトで直す',

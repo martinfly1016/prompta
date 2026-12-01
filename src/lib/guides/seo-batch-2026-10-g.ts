@@ -1459,7 +1459,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, short dress
 
 目の語は、髪の色のあと、表情の前です。後ろに長く続くと、服の色に負けて、いつもの茶に戻ります。最初の一手は、色を一つ、形を一つです。
 
-登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。顔が小さいと目の指定は全部負けます。確認するときは \`portrait\` か \`close-up\` にします。構図の軸は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、眉と口と表情差分は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。
+登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。顔が小さいと目の指定は全部負けます。確認するときは \`portrait\` か \`close-up\` にします。構図の軸は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、眉と口と表情差分は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。目の下の点は目の色ではなく、[ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。
 
 **色から視線まで**
 

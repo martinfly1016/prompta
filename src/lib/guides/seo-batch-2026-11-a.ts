@@ -799,7 +799,7 @@ ${NEGATIVE_SKIN}
 | \`dewy skin\` | うるおいのある顔 | 顔のみ。強くしない |
 | \`subsurface scattering\` | 皮膚の下で光がにじむ | 自然な英語。逆光や窓光と一緒に |
 
-そばかすとほくろは、欠点の採点ではなく、その人の顔の描写です。消す指示と、足す指示を同じプロンプトに置かないでください。`,
+そばかすとほくろは、欠点の採点ではなく、その人の顔の描写です。消す指示と、足す指示を同じプロンプトに置かないでください。位置、密度、泣きぼくろと口元の英語は [ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。`,
       },
       {
         title: 'のっぺり肌とCG感を直す',
@@ -1540,7 +1540,7 @@ cropped
 | 自然な肌 | \`natural skin texture\` |
 | 成人の世代 | adult woman in her 30s（自然な英語） |
 
-詳しくは [表情プロンプト](/guides/stable-diffusion-expression-prompt)、[キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide)、[目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、[肌の質感プロンプト](/guides/skin-texture-prompt-guide)、[年齢プロンプト](/guides/age-prompt-guide) です。
+詳しくは [表情プロンプト](/guides/stable-diffusion-expression-prompt)、[キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide)、[目・瞳のプロンプト一覧](/guides/eye-prompt-guide)、[肌の質感プロンプト](/guides/skin-texture-prompt-guide)、[年齢プロンプト](/guides/age-prompt-guide)、[ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。
 
 \`\`\`
 1 adult woman, adult, portrait, smile, looking at viewer,
@@ -1682,7 +1682,7 @@ extra people
 | スタジオ | \`studio lighting\` |
 | 逆光 | \`backlighting\` |
 
-詳しくは [背景プロンプト](/guides/background-prompt-guide)、[逆光・順光のプロンプト](/guides/backlight-prompt-guide)、[宇宙のプロンプト](/guides/space-prompt-guide)、[雨のプロンプト](/guides/rain-prompt-guide)、[神社のプロンプト](/guides/shrine-prompt-guide)、[風景のプロンプト](/guides/landscape-prompt-guide)、[モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide)、[暗い部屋](/guides/dark-room-prompt-guide)、[光・照明](/guides/lighting-prompt-guide)、[エフェクトのプロンプト](/guides/effect-prompt-guide)、[雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、[クリスマス](/guides/christmas-prompt-guide)、[年賀状](/guides/new-year-card-ai-prompt-guide)、[証明写真](/guides/id-photo-ai-prompt-guide)、[フィギュア化](/guides/figure-ai-prompt-guide)、[ぬいぐるみのプロンプト](/guides/plush-toy-prompt-guide)、[塗り絵](/guides/ai-coloring-page-prompt)、[画像から動画](/guides/image-to-video-ai-prompt-guide) です。花を主題やアクセントにするときは [花のプロンプト](/guides/flower-prompt-guide)、毛のある動物やペットは [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide)、名前と印は [ロゴ作成のAIプロンプト](/guides/logo-prompt-guide)、SNSやアプリの枠は [アイコンのAIプロンプト](/guides/icon-prompt-guide) です。部屋の種類は [部屋のプロンプト](/guides/room-prompt-guide)、通りや街は [街のプロンプト](/guides/city-town-prompt-guide)、皿の料理は [料理・食べ物のプロンプト](/guides/food-prompt-guide) です。人型や巨大なロボットは [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。森の種類は [森のプロンプト](/guides/forest-prompt-guide)、詠唱と属性の魔法は [魔法のプロンプト](/guides/magic-prompt-guide)、車や電車は [車のプロンプト](/guides/car-vehicle-prompt-guide) です。建物の屋上は [屋上のプロンプト](/guides/rooftop-prompt-guide) です。黒板とチョークは [黒板のプロンプト](/guides/blackboard-prompt-guide) です。男性のキャラ全体は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide)、Gemini の文例は [Geminiプロンプト集](/guides/gemini-prompt-collection) です。この入口自身は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。
+詳しくは [背景プロンプト](/guides/background-prompt-guide)、[夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide)、[逆光・順光のプロンプト](/guides/backlight-prompt-guide)、[宇宙のプロンプト](/guides/space-prompt-guide)、[雨のプロンプト](/guides/rain-prompt-guide)、[神社のプロンプト](/guides/shrine-prompt-guide)、[風景のプロンプト](/guides/landscape-prompt-guide)、[モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide)、[暗い部屋](/guides/dark-room-prompt-guide)、[光・照明](/guides/lighting-prompt-guide)、[エフェクトのプロンプト](/guides/effect-prompt-guide)、[雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、[クリスマス](/guides/christmas-prompt-guide)、[年賀状](/guides/new-year-card-ai-prompt-guide)、[証明写真](/guides/id-photo-ai-prompt-guide)、[フィギュア化](/guides/figure-ai-prompt-guide)、[ぬいぐるみのプロンプト](/guides/plush-toy-prompt-guide)、[塗り絵](/guides/ai-coloring-page-prompt)、[画像から動画](/guides/image-to-video-ai-prompt-guide) です。花を主題やアクセントにするときは [花のプロンプト](/guides/flower-prompt-guide)、毛のある動物やペットは [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide)、名前と印は [ロゴ作成のAIプロンプト](/guides/logo-prompt-guide)、SNSやアプリの枠は [アイコンのAIプロンプト](/guides/icon-prompt-guide) です。部屋の種類は [部屋のプロンプト](/guides/room-prompt-guide)、通りや街は [街のプロンプト](/guides/city-town-prompt-guide)、皿の料理は [料理・食べ物のプロンプト](/guides/food-prompt-guide) です。人型や巨大なロボットは [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。森の種類は [森のプロンプト](/guides/forest-prompt-guide)、詠唱と属性の魔法は [魔法のプロンプト](/guides/magic-prompt-guide)、車や電車は [車のプロンプト](/guides/car-vehicle-prompt-guide) です。建物の屋上は [屋上のプロンプト](/guides/rooftop-prompt-guide) です。黒板とチョークは [黒板のプロンプト](/guides/blackboard-prompt-guide) です。男性のキャラ全体は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide)、Gemini の文例は [Geminiプロンプト集](/guides/gemini-prompt-collection) です。この入口自身は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。
 
 \`\`\`
 1 adult woman, adult, white blouse, upper body,

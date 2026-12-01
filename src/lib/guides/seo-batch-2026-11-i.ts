@@ -341,11 +341,11 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, person, people, extra flowers, text
         title: '帽子は種類を一つ、かぶり方を一つ',
         content: `「帽子 プロンプト」「帽子 プロンプト 種類」で探しているのは、形の名前と、かぶり方と、髪との境目です。検索では、種類、サンタ帽、魔法使いの帽子、三角帽子、小さい帽子、海賊の帽子、つばの広い帽子、AI で帽子を描く、が一緒に出ます。ベレー、キャップ、ニット、手に持つ、後ろ向き、目深、も同じ依頼の中に入ります。
 
-このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
+このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ティアラと花冠は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、フード付きの布は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
 
 人は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、シャツ、コート、ロングスカートのように閉じた日常着です。園や学びの場のかぶりもの、記章の付いた制式の帽は書きません。実在の組織の印、作品名、作者名も書きません。
 
-2026年11月時点の書き方です。長い句は自然な英語で、公式タグとしては断定しません。モデルの配布ページに推奨があれば、それを優先してください。バージョンによって表示名や仕様が違うことがあります。
+2026年12月時点の書き方です。長い句は自然な英語で、公式タグとしては断定しません。モデルの配布ページに推奨があれば、それを優先してください。バージョンによって表示名や仕様が違うことがあります。
 
 重みは目安です。\`(beret:1.2)\` のように 1.1 から 1.3 で一つだけ上げます。文字として残すときは \`\\(beret:1.2\\)\` です。NovelAI は \`{beret}\` と \`[beret]\` です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。横長は文末の \`--ar\` を置けるツールだけです。
 
@@ -353,29 +353,67 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, person, people, extra flowers, text
       },
       {
         title: '種類の表',
-        content: `形は、つばがどこにあるかで分けます。色は、輪郭が三枚同じに見えてから一つ足します。色を先に強くすると、赤い塊だけが残って、つばの向きが分からなくなります。
+        content: `形は、つばがどこにあるかでグループに分けます。色は、輪郭が三枚同じに見えてから、形の名前とセットで一つ足します。色だけを先に書くと、赤い塊だけが残って、つばの向きが分からなくなります。\`navy hat\` ではなく、\`navy baseball cap\` のように形まで書いてください。
 
-| 帽子 | 書き方 | 見え方 |
+検索の「三角帽子」は、二つの形に分かれます。つばを三方へ折った18世紀の帽は \`tricorne\` です。海賊の衣装で見かける折り帽も、こちらの形です。先の尖った円錐は、魔女なら \`witch hat\`、魔法使いなら \`wizard hat\`、祝いの小さな円錐なら \`party hat\` です。\`tricorne\` と \`witch hat\` を同じ強さにすると、先が折れた中間の形になります。旗や骨の印は書きません。
+
+記章の付いた制帽は書きません。つば付きの帽が欲しいときは plain peaked cap, no badge です。実在の組織の名前と印は、正向にも負向の説明にも入れません。柔らかい折り帽や飛行帽も、印の無い \`garrison cap\` と \`flight cap\` までにします。
+
+| キャップ系 | 書き方 | 見え方 |
 |---|---|---|
-| 帽子の総称 | \`hat\` | 最初の一手。形は平均になりやすい |
-| ベレー | \`beret\` | つばが無く、柔らかい円 |
-| キャップ | \`baseball cap\` | 前にだけつば |
-| バケットハット | \`bucket hat\` | 下向きのつばが一周 |
-| ニット帽 | \`knit beanie\` | 頭に沿う。冬のページと相性が良い |
-| つば広 | \`wide brim hat\` | 顔の上に影が出やすい |
-| 麦わら | \`straw hat\` | 夏の屋外。素材は後の節 |
-| 日よけ | \`sun hat\` | つば広と役割が近い。同時に強くしない |
+| ベースボール | \`baseball cap\` | 前にだけつば |
+| スナップバック | snapback cap | 自然な英語。平らなつばと、後ろの留め |
+| トラッカー | trucker cap | 自然な英語。前が固く、後ろが網 |
+| サンバイザー | \`sun visor\` | つばだけで、頭の全部は覆わない |
+| 記章の無い帽 | plain peaked cap, no badge | 印は描かせない |
+| 折り帽 | garrison cap, no badge | 自然な英語。印は書かない |
+| 飛行帽 | flight cap, no badge | 自然な英語。印は書かない |
+
+| ハット系 | 書き方 | 見え方 |
+|---|---|---|
 | 中折れ | \`fedora\` | 山を一つ押さえた形 |
-| シルクハット | \`top hat\` | 高い筒。小さい帽子とは別 |
+| つば広 | \`wide brim hat\` | 顔の上に影が出やすい |
 | テンガロン | \`cowboy hat\` | つばの両端が反りやすい |
-| 魔女帽 | \`witch hat\` | 尖った先と、広いつば |
-| 魔法使いの帽 | \`wizard hat\` | 柔らかい円錐。魔女帽と同時に強くしない |
+| 高い筒 | \`top hat\` | 小さい帽子とは別 |
+| 山高 | \`bowler hat\` | 丸い山と、狭いつば |
+| 魔女の円錐 | \`witch hat\` | 尖った先と、広いつば |
+| 魔法使いの円錐 | \`wizard hat\` | 柔らかい円錐。魔女帽と同時に強くしない |
+| 祝いの円錐 | \`party hat\` | 小さな円錐。tricorne とは別 |
+
+| つばが無い、または短い | 書き方 | 見え方 |
+|---|---|---|
+| ベレー | \`beret\` | 柔らかい円 |
+| ニット | \`knit beanie\` | 頭に沿う |
+| ポンポン | pom-pom beanie | 自然な英語。頂に一つ |
+| クロッシェ | \`cloche hat\` | 鐘に近い形 |
+| ボンネット | \`bonnet\` | 顔の横を布が囲む。成人の肖像で使う |
+| ナイトキャップ | \`nightcap\` | 柔らかい室内用。ベッドの場面にはしない |
+| 小さい帽子 | \`mini hat\` | 髪飾りと混ざりやすい |
+
+| 麦わら・日よけ | 書き方 | 見え方 |
+|---|---|---|
+| 麦わら | \`straw hat\` | 夏の屋外 |
+| カンカン帽 | \`boater hat\` | 平らな山と、平らなつば。麦わら |
+| パナマ | \`panama hat\` | 軽い麦わら。山の折りはモデルによる |
+| 日よけ | \`sun hat\` | つば広と役割が近い。同時に強くしない |
+| バケット | \`bucket hat\` | 下向きのつばが一周 |
+
+| キャスケットとハンチング | 書き方 | 見え方 |
+|---|---|---|
+| キャスケット | \`newsboy cap\` | 丸い山と、短いつば。呼び方は店でずれる |
+| ハンチング | \`flat cap\` | 平たい山と、短いつば |
+
+| その他 | 書き方 | 見え方 |
+|---|---|---|
+| 耳付きニット | knit hat with ear flaps | 自然な英語。耳当てが二つ |
+| 毛皮の帽 | \`fur hat\` | 毛の塊。ニットと同時に強くしない |
+| コック帽 | \`chef hat\` | 厨房の成人。印は書かない |
+| 動物の耳の帽 | animal ear hat | 自然な英語。頭そのものの耳ではない |
+| 海賊の折り帽 | \`tricorne\` | 円錐ではない。印は書かない |
 | サンタ帽 | \`santa hat\` | 衣装の全体はクリスマスのページ |
-| 三角帽子 | \`tricorne\` | つばが三方に折れる。記章は書かない |
-| クロッシェ | \`cloche hat\` | 鐘に近い形。自然な英語 |
-| 記章の無い帽 | plain peaked cap, no badge | 自然な英語。印は描かせない |
-| 小さい帽子 | \`mini hat\` | 自然な英語。髪飾りと混ざりやすい |
+| ティアラ・王冠 | tiara, crown | 種類は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) |
 | フード | \`hood\` | コートの一部。帽子と同時に強くしない |
+| 総称 | \`hat\` | 最初の一手。形は平均になりやすい |
 
 フードは、コートに付いた布です。帽子は、別の物体です。両方を同じ強さにすると、頭の上に布が二枚乗って、顔が隠れます。フードの枚では帽子の名詞を消し、帽子の枚では \`hood\` を消します。
 
@@ -407,6 +445,90 @@ simple background, soft daylight, looking at viewer
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 extra hats, text, watermark
+\`\`\`
+
+**平らなつばのキャップ**
+
+\`\`\`
+1 adult man, adult, snapback cap, shirt, cardigan,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, text
+\`\`\`
+
+**丸い山のキャスケット**
+
+\`\`\`
+1 adult woman, adult, newsboy cap, coat,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+baseball cap, extra hats, text
+\`\`\`
+
+**平たいハンチング**
+
+\`\`\`
+1 adult man, adult, flat cap, wool coat,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+newsboy cap, extra hats, text
+\`\`\`
+
+**カンカン帽**
+
+\`\`\`
+1 adult woman, adult, boater hat, white blouse, long skirt,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+knit beanie, extra hats, text
+\`\`\`
+
+**ポンポン付きのニット**
+
+\`\`\`
+1 adult woman, adult, pom-pom beanie, coat, scarf,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, extra pom-poms, text
+\`\`\`
+
+**折ったつば。円錐ではない**
+
+\`\`\`
+1 adult man, adult, tricorne, coat,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+witch hat, party hat, extra hats, text
 \`\`\`
 
 バケットハットが容器になるときは、\`bucket hat\` が容器の名詞として読まれています。帽子の語を人数の直後へ移し、ネガティブに bucket, pail を残します。容器を消す語を正向に書かないでください。小さい帽子が髪飾りに溶けるときは、\`mini hat\` を外して、普通の大きさの種類に一度戻します。小ささは、種類が安定してからもう一度だけ足します。`,
@@ -472,8 +594,11 @@ extra hands, extra hats, wearing a hat, text
 | 麦わら | \`straw hat\` | 毛糸 |
 | 毛糸 | \`knit beanie\` | 麦わら |
 | フェルト | felt hat | 自然な英語。光沢の布 |
-| 一色 | one color hat | 自然な英語。柄は次の枚 |
+| 一色 | navy baseball cap | 色は形とセット。\`navy hat\` だけにしない |
 | リボン | hat ribbon | 自然な英語。一つだけ |
+| 花 | hat flower | 自然な英語。リボンと同時に強くしない |
+| 羽 | hat feather | 自然な英語。一つだけ |
+| 格子 | plaid flat cap | 形が無い格子は、服の柄になる |
 
 **麦わら。服の色は分ける**
 
@@ -629,6 +754,59 @@ hat over eyes, extra hats, text
 つばが目を消す枚は、目深にしたときです。目を残すなら hat over eyes を入れず、\`looking at viewer\` を残します。逆に影が要る枚では、目の色を書かず、口の表情を一つにします。小さなシルクハットを普通の \`top hat\` と同時に書くと、高さが平均になります。小さい枚は \`mini hat\` だけ、高い枚は \`top hat\` だけにしてください。`,
       },
       {
+        title: 'メンズとレディースの組み合わせ',
+        content: `成人の男性と成人の女性で、帽子の名詞は同じでも、服の行を変えます。\`1 adult man\` と \`1 adult woman\` を同じ文に残すと、一人の絵に服が二組出ます。今日の人数は一つです。
+
+男性の例は、ハンチングとウールのコート、キャップとシャツ、中折れとスーツ、です。女性の例は、クロッシェとコート、麦わらとブラウス、ベレーとカーディガン、です。どちらも閉じた服で、\`adult\` を残します。
+
+**男性。中折れとスーツ**
+
+\`\`\`
+1 adult man, adult, fedora, suit, necktie,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, text
+\`\`\`
+
+**女性。クロッシェとコート**
+
+\`\`\`
+1 adult woman, adult, cloche hat, wool coat,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, bonnet, text
+\`\`\`
+
+色と飾りは、形のうしろに一つです。リボンの日は hat ribbon、花の日は hat flower、羽の日は hat feather です。三つを同時に書くと、つばが飾りで埋まります。
+
+**麦わらに、リボンを一つ**
+
+\`\`\`
+1 adult woman, adult, straw hat, hat ribbon,
+white blouse, long skirt, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hat flower, hat feather, extra hats, text
+\`\`\`
+
+ティアラや王冠に進む日は、帽子の名詞を消してから [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) を開きます。ローブのフードと一緒にする日は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。現代の服の並びへ戻るときは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。`,
+      },
+      {
         title: '自然文と、種類のファイル',
         content: `文で頼むときは、種類、かぶり方、色、髪を出すかどうかを、一つずつ書きます。タグの列をそのまま貼ると、かぶり方が平均に戻ります。
 
@@ -684,6 +862,14 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, extra hats, text
       {
         q: 'つばで目が消えます',
         a: '目を残す枚では hat over eyes を入れず、looking at viewer を残します。目を隠すと決めた枚だけ、目の色を書かずに口の表情で顔を作ります。',
+      },
+      {
+        q: '帽子が髪に溶けます',
+        a: '種類を一つに減らし、毛先を出すのか隠すのかを決めます。色だけの navy hat は形が平均になるので、navy baseball cap のように形とセットにしてください。つばのまわりだけを描き直す手順は、ADetailer と img2img のページです。',
+      },
+      {
+        q: '帽子が二つ出ます',
+        a: '近い種類が二つ残っています。キャップとベレー、魔女帽と円錐の祝い帽、帽子とフード、の片方を消します。ネガティブに extra hats を残し、かぶり方は一つにしてください。',
       },
     ],
   },

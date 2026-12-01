@@ -390,7 +390,7 @@ Gemini に写真を渡す回と、文章だけで新規に描く回は、プロ�
     sections: [
       {
         title: '証明写真でできることとできないこと',
-        content: `「証明写真 プロンプト」「chatgpt 証明写真 プロンプト」で必要なのは、自分の写真を証明写真風に整える指示と、提出できない場面の区別です。このページは、成人の本人の写真だけを対象にします。他人の写真は使いません。ペットの顔を無地の背景で整える文は [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide) です。公的な書類の写真は人の撮影の話で、このページのままです。
+        content: `「証明写真 プロンプト」「chatgpt 証明写真 プロンプト」で必要なのは、自分の写真を証明写真風に整える指示と、提出できない場面の区別です。このページは、成人の本人の写真だけを対象にします。他人の写真は使いません。顔の点を残すか消すかの英語は [ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。公的書類の写真を加工して点を消す手順は、このページでは書きません。ペットの顔を無地の背景で整える文は [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide) です。公的な書類の写真は人の撮影の話で、このページのままです。
 
 パスポート、マイナンバーカード、運転免許証などの公的書類には、AIで生成したり加工したりした写真を使わず、規格に沿って撮影した写真を使ってください。外務省や都道府県の案内では、パスポート写真について、画像処理ソフトなどで加工した写真（美白、顔や背景の修正、左右の反転など）は不可とされています。必ず提出先の最新の規定を確認してください。
 
@@ -1015,7 +1015,7 @@ Stable Diffusion に戻すときは、\`1 adult woman, v, hand on own hip, upper
 
 登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、服を着た状態にします。寝室の場面は使いません。肌を光らせる書き方もしません。
 
-暗い室内の一点だけを強くする手順は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) に残します。このページは、向きと影の一覧です。筆の跡を残す厚塗りそのもののタグは [厚塗りのプロンプト](/guides/thick-paint-prompt-guide) です。粒子や魔法陣や効果線は [エフェクトのプロンプト](/guides/effect-prompt-guide) です。場所そのものは [背景プロンプト](/guides/background-prompt-guide)、カメラの距離は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。風景そのものを主題にしたときの光は [風景のプロンプト](/guides/landscape-prompt-guide) です。作例の並びは [カメラプロンプト集](/prompts/camera)、タグは [逆光](/tag/逆光) です。
+暗い室内の一点だけを強くする手順は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) に残します。このページは、向きと影の一覧です。筆の跡を残す厚塗りそのもののタグは [厚塗りのプロンプト](/guides/thick-paint-prompt-guide) です。粒子や魔法陣や効果線は [エフェクトのプロンプト](/guides/effect-prompt-guide) です。場所そのものは [背景プロンプト](/guides/background-prompt-guide)、カメラの距離は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。風景そのものを主題にしたときの光は [風景のプロンプト](/guides/landscape-prompt-guide) です。夜の街の光、電飾、反射は [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。作例の並びは [カメラプロンプト集](/prompts/camera)、タグは [逆光](/tag/逆光) です。
 
 **向きを一つ、質を一つ**
 
@@ -1488,7 +1488,7 @@ school uniform, short skirt, revealing clothes, bedroom
         title: '背景と部屋',
         content: `背景は一つを主にします。ツリーと雪の街を同じ強さにすると、室内と屋外が平均になります。
 
-\`christmas tree\` はツリー、\`christmas ornaments\` は飾り、\`christmas lights\` は電飾です。暖炉は \`fireplace\` です。部屋は居間か、ツリーの前の床にしてください。寝室にはしません。リースは wreath と自然な英語です。公式タグとしては断定しません。
+\`christmas tree\` はツリー、\`christmas ornaments\` は飾り、\`christmas lights\` は電飾です。並木道の電飾、光のアーチ、港の反射、ネオンの夜は [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。このページはクリスマスの小物、向こうは夜の光の種類です。暖炉は \`fireplace\` です。部屋は居間か、ツリーの前の床にしてください。寝室にはしません。リースは wreath と自然な英語です。公式タグとしては断定しません。
 
 雪の街は \`snow\` と \`snowing\` です。夜の電球の連なりは \`string lights\` で、光の向きは [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。ヨーロッパ風の市は christmas market と自然な英語です。公式タグとしては断定しません。屋台の看板に文字を書かせないでください。文字はあとから乗せます。
 

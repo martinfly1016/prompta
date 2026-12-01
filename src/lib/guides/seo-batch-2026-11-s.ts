@@ -22,7 +22,7 @@ export const SEO_BATCH_27_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 載せる欄は五つです。三面図、表情差分、ポーズ、小物、色見本。五つを同じ強さで一枚に詰めると、顔が小さくなって別人になります。最初の一枚は三面図だけにしてください。表情とポーズは、顔と服が三枚そろってから別のシートにします。
 
-人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、長いスカート、コート、ローブのように、閉じた服です。アニメ寄りの塗りは [アニメプロンプト](/guides/anime-prompt-guide)、一枚の中の向きは [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide)、表情の単語は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。役割は一行で分けます。表情のページは顔の中、構図のページは一枚の向き、このページは資料の並べ方です。
+人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、長いスカート、コート、ローブのように、閉じた服です。アニメ寄りの塗りは [アニメプロンプト](/guides/anime-prompt-guide)、一枚の中の向きは [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide)、表情の単語は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。役割は一行で分けます。表情のページは顔の中、構図のページは一枚の向き、このページは資料の並べ方です。顔の固定にほくろやそばかすを一行で残す書き方は [ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。
 
 2026年11月時点の書き方です。モデルによって、同じ語の効き方は違います。仕様は変わることがあります。
 
@@ -297,7 +297,7 @@ text, label, merged bodies, extra person
     sections: [
       {
         title: 'マント、ケープ、クローク、ローブ、ポンチョ',
-        content: `「マント プロンプト」「ローブ プロンプト」は、肩に掛かる布の名前が先に要ります。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide) です。
+        content: `「マント プロンプト」「ローブ プロンプト」は、肩に掛かる布の名前が先に要ります。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、服の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
 
 人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。ローブもマントも、裾は長く、胴と腕と脚を布か鎧で覆います。作品名、作者名、実在の人物名は書きません。
 
@@ -611,7 +611,7 @@ dress, gown, coat
     sections: [
       {
         title: '髪飾りの種類',
-        content: `「髪飾り プロンプト」は、髪に付くものだけを一つ書くページです。ネックレスや指輪の全体は [アクセサリープロンプト](/guides/accessory-prompt-guide)、長さと結びの入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) です。役割は一行で分けます。髪型のページは結び、アクセサリーのページは首と耳と指、このページは髪の上です。
+        content: `「髪飾り プロンプト」は、髪に付くものだけを一つ書くページです。ネックレスや指輪の全体は [アクセサリープロンプト](/guides/accessory-prompt-guide)、長さと結びの入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) です。役割は一行で分けます。髪型のページは結び、アクセサリーのページは首と耳と指、このページは髪の上です。頭に乗る帽子は [帽子のプロンプト](/guides/hat-prompt-guide) です。ティアラは髪飾りのまま、このページです。
 
 人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、長いスカート、着物のように閉じた服です。作品名と作者名は書きません。
 

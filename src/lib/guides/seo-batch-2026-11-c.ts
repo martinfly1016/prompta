@@ -16,7 +16,19 @@ export const SEO_BATCH_11_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '服装プロンプトの基本の書き方',
-        content: `「stable diffusion 服装」で必要なのは、服の名前を部位ごとに分け、閉じた日常着として書くことです。順番は、人物、トップス、ボトムス、靴、小物、シーンです。\`dress\` や \`suit\` を一語だけ置くと、袖の長さも丈も平均の服に戻ります。
+        content: `「stable diffusion 服装」「服装 プロンプト 女性」「服装 プロンプト 男性」で必要なのは、服の名前を部位ごとに分け、閉じた日常着として書くことです。順番は、人物、トップス、ボトムス、靴、小物、シーンです。\`dress\` や \`suit\` を一語だけ置くと、袖の長さも丈も平均の服に戻ります。
+
+組み立ては、色、素材、柄、形、服名の順です。一例は navy wool long coat です。色だけ、柄だけ、を先に置くと、布の名前が平均になります。一枚につき柄は一つ、素材は一つ、服名は一つです。
+
+| 層 | 例 | 置き方 |
+|---|---|---|
+| 色 | navy | 服名の直前 |
+| 素材 | wool | 服名の直前。素材は一つ |
+| 柄 | plaid | 無地が三枚そろってから |
+| 形 | long | 丈や幅。膝より下を起点 |
+| 服名 | coat | 色と素材のうしろ |
+
+種類の入口は、[ドレスプロンプト](/guides/dress-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、[着物プロンプト](/guides/kimono-prompt-guide)、[ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、[ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、[メイド服プロンプト](/guides/maid-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[アクセサリープロンプト](/guides/accessory-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
 
 人物は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。動物や静物だけを描くときは人数を書きません。このページは成人の、着た服だけです。丈は膝より下を起点にします。\`long skirt\`、\`pleated long skirt\`、\`wide-leg pants\` のように、どこまで布があるかを書きます。
 
@@ -558,6 +570,199 @@ revealing clothes, extra clothes, extra sleeves
 
 直したあとに戻す語は、一つだけです。ネガティブへ \`revealing clothes\` を足した日は、正向の服を同時に三語増やしません。露出が減ったように見えても、丈が別のスカートへ変わっていることがあります。比較は、ネガティブを足す前の枚と、足したあとの枚を、同じ seed で並べます。二枚の服の名前が同じなら、そのネガティブは形を壊していません。名前が変わっていたら、正向の服を人物の直後へ戻してから、もう一度だけ生成します。表に無い服を足したくなったときは、近い行の英語を一つ借り、メモに「自然な英語」と書いてください。借りた語が三枚効かないなら、表の短いタグへ戻します。戻さずに重みだけを上げると、効かない語が色面として残ります。色面が残った枚は、比較の基準に使いません。`,
       },
+      {
+        title: '女性の服装プロンプト一覧',
+        content: `ここは成人の女性の、閉じた服です。\`1 adult woman, adult\` から書きます。カジュアル、オフィス、フォーマル、アウトドア、冬、のどれか一つを選んでください。学びの場の服は書きません。
+
+重ね着は、肌に近い布を先、羽織る布を後です。ブラウスの次にカーディガン、です。アウターを三枚同時に強くすると、袖が三重になります。一枚の上に羽織るのは一つまでです。
+
+**カジュアル。ニットとワイドパンツ**
+
+\`\`\`
+1 adult woman, adult, burgundy knit sweater, wide-leg pants, loafers,
+full body, standing, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes, extra clothes
+\`\`\`
+
+**オフィス。ブレザーとブラウス**
+
+\`\`\`
+1 adult woman, adult, charcoal blazer, cream blouse, wide-leg pants, ballet flats,
+full body, standing, office, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**フォーマル。長いドレス**
+
+\`\`\`
+1 adult woman, adult, formal wear, evening gown, long dress,
+full body, standing, simple background, soft spotlight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**アウトドア**
+
+\`\`\`
+1 adult woman, adult, olive parka, cargo pants, hiking boots,
+full body, standing, forest path, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**冬。コートとマフラー**
+
+\`\`\`
+1 adult woman, adult, camel wool coat, turtleneck, long skirt, ankle boots, scarf,
+full body, standing, winter street, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+丈の種類は [ドレスプロンプト](/guides/dress-prompt-guide)、コートの形は [コートのプロンプト](/guides/coat-prompt-guide)、普段着の組み合わせは [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。`,
+      },
+      {
+        title: '男性の服装プロンプト一覧',
+        content: `成人の男性は \`1 adult man, adult\` です。女性の服の語を消してから、男性の行を書きます。両方を残すと、襟と丈が平均になります。髪と体型は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) から一つだけ足します。
+
+**カジュアル。ポロとチノ**
+
+\`\`\`
+1 adult man, adult, navy polo shirt, chinos, loafers,
+full body, standing, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**フォーマル。スーツ**
+
+\`\`\`
+1 adult man, adult, gray suit, white dress shirt, necktie, dress shoes,
+full body, standing, office, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**休日。シャツとデニム**
+
+\`\`\`
+1 adult man, adult, flannel shirt, denim jacket, jeans, sneakers,
+full body, standing, city street, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**冬。オーバーコート**
+
+\`\`\`
+1 adult man, adult, charcoal overcoat, turtleneck, wool trousers, leather shoes,
+full body, standing, winter street, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+仕事着の部品は [スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、フード付きのスウェットは [パーカーのプロンプト](/guides/hoodie-prompt-guide) です。`,
+      },
+      {
+        title: '服装だけ変える方法（顔・髪型はそのまま）',
+        content: `服だけを変えるときは、顔と髪とポーズの行を固定し、服の行だけを差し替えます。固定の塊は、人数、\`adult\`、髪、背景、です。着ていた服の語を残したまま新しい服を足すと、二枚が重なります。
+
+\`\`\`
+残す: 1 adult woman, adult, black hair, hair bun, full body, simple background
+替える: cream knit sweater, long skirt, loafers
+\`\`\`
+
+**差し替えた正向**
+
+\`\`\`
+1 adult woman, adult, black hair, hair bun,
+cream knit sweater, long skirt, loafers,
+full body, standing, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes, extra clothes
+\`\`\`
+
+元の画像があるときは、服の領域だけをマスクして inpaint します。画像全体の Denoising strength は、色だけなら 0.30 から 0.50 を目安にします。形ごと替えるために全体を 0.70 以上へ上げると、顔が動きます。マスクの中の強さは 0.50 から 0.70 を目安にし、顔と髪はマスクの外に残します。数値はモデルで違います。表の全体は [img2imgの使い方](/guides/img2img-guide)、姿勢を画像で固定するときは [ControlNetの使い方](/guides/controlnet-guide)、同じ顔の固定文は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
+
+ChatGPT と Gemini では、残すものを先に書きます。2026年12月時点の呼び方は、ChatGPT Images と、Gemini の画像編集です。仕様は変わることがあります。自分の写真か、自分で生成した画像だけを渡します。
+
+\`\`\`
+顔、髪型、ポーズ、背景は変えず、服だけを紺のロングコートと白いブラウスと長いスカートにしてください。
+成人（adult）のまま、顔の形と年齢は変えないでください。
+\`\`\`
+
+二人の服は、一人ずつ割り当てます。\`2 adults, 1 adult woman, 1 adult man\` と書き、女性の服と男性の服を文で分けます。同じ \`coat\` だけだと、二人に同じコートがコピーされます。並びは [二人の構図プロンプト](/guides/two-person-composition-prompt-guide) です。
+
+**二人。服を割り当てる**
+
+\`\`\`
+2 adults, 1 adult woman, 1 adult man, adult,
+the woman wears a camel wool coat and a long skirt,
+the man wears a navy overcoat and trousers,
+standing side by side, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes, extra people
+\`\`\`
+
+重ね着が溶けるときは、内側を一つ、外側を一つ、に戻します。色が髪や背景へ移るときは、服の色を一つに減らし、[色プロンプト](/guides/color-prompt-guide) の BREAK で髪と服を分けます。`,
+      },
     ],
     faq: [
       {
@@ -583,6 +788,14 @@ revealing clothes, extra clothes, extra sleeves
       {
         q: '男性の服も同じタグですか',
         a: 'シャツ、ジャケット、トラウザーズ、革靴は共通です。髪と体型は男性キャラのガイドで一つずつ足してください。人数は 1 adult man です。',
+      },
+      {
+        q: '服装だけ変えたいのに顔が変わります',
+        a: '画像全体の Denoising strength を上げず、服の領域だけをマスクします。色だけなら 0.30 から 0.50、マスクの中は 0.50 から 0.70 を目安にし、顔と髪はマスクの外に残します。数値はモデルで違います。',
+      },
+      {
+        q: '服の色が髪や背景に移ります',
+        a: '服の色を一つに減らし、髪の色を別に書きます。大文字の BREAK で髪と服を分けるか、色プロンプトの CutOff に戻してください。柄と特殊な髪色を同じ枚で足さないでください。',
       },
     ],
   },
