@@ -1212,7 +1212,7 @@ LoRA の \`<lora:>\` や ControlNet の参照画像は、NovelAI のプロンプ
 
 基本の語は \`half updo\` です。人物は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。長さは \`long hair\` か \`medium hair\` を先に置き、その直後に \`half updo\` を置きます。長さが後ろだと、結ぶ位置が肩で止まります。服はブラウス、カーディガン、ブレザー、着物のように閉じた服を一つ。このページは成人だけです。
 
-サイドに残す毛は \`sidelocks\` です。後ろ姿で結びを見せるときは \`from behind\` を構図に足します。色は [髪色プロンプト](/guides/hair-color-prompt-guide)、長さの全体は [ロングヘアプロンプト](/guides/long-hair-prompt-guide)、髪型の入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) です。
+サイドに残す毛は \`sidelocks\` です。後ろ姿で結びを見せるときは \`from behind\` を構図に足します。左右に二つ、上だけを結ぶ形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide) で、\`half updo\` とは同時に強くしません。色は [髪色プロンプト](/guides/hair-color-prompt-guide)、長さの全体は [ロングヘアプロンプト](/guides/long-hair-prompt-guide)、髪型の入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) です。
 
 **基本**
 

@@ -903,7 +903,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'twintail-prompt-guide',
     title: 'ツインテールプロンプト一覧｜位置・種類・長さ【コピペOK】',
-    description: 'ツインテールのプロンプトを位置、種類、長さでコピペ。ロー、ハイ、サイド、ハーフ、三つ編みの早見と、髪色の組み合わせ、一本にまとまるときの直し方を成人の服で解説します。',
+    description: 'ツインテールのプロンプトを位置、種類、長さでコピペ。ロー、ハイ、サイド、三つ編みの早見と、髪色の組み合わせ、一本にまとまるときの直し方を成人の服で解説します。上だけ結ぶ形は別ガイドです。',
     targetKeyword: 'ツインテール プロンプト',
     monthlySearchVolume: 0,
   },
@@ -916,8 +916,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'maid-outfit-prompt-guide',
-    title: 'メイド服のプロンプト一覧｜種類・パーツ・ポーズ',
-    description: 'メイド服とメイドのプロンプト。種類、パーツ、給仕のポーズ、髪型、靴、帽子を、長い丈の成人スタッフとして英語で解説します。',
+    title: 'メイド服のプロンプト一覧｜パーツ名称・英語・クラシカル',
+    description: 'メイド服のプロンプトを、パーツ名称と英語でコピペ。クラシカルな長い丈の成人スタッフとして、給仕のポーズ、髪型、靴、帽子を解説します。',
     targetKeyword: 'メイド服 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -944,8 +944,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'suit-lab-coat-prompt-guide',
-    title: 'スーツ・白衣プロンプト｜仕事服の英語呪文【コピペOK】',
-    description: '白衣のプロンプトとスーツの書き方。医師・研究者の白衣、ビジネススーツ、スリーピース、パンツスーツ、スクラブと、ネクタイや襟が崩れるときの直し方を解説します。',
+    title: '白衣・スーツのプロンプト｜医師・研究者の英語【コピペOK】',
+    description: '白衣のプロンプトを、医師と研究者の英語でコピペ。スーツ、スリーピース、パンツスーツと、ネクタイや襟が崩れるときの直し方もまとめます。成人の仕事着だけです。',
     targetKeyword: '白衣 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1035,8 +1035,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hand-finger-prompt-guide',
-    title: '手・指のプロンプト一覧｜崩れ対策とポーズ【コピペOK】',
-    description: '手・指のAIプロンプトを英語でコピペ。指が多い・溶けるなどの崩れを防ぐネガティブと構図のコツ、腰に手・頬杖・ポケット・手を振る・ピース・指さし・物を持つなどの手のポーズを一覧化し、Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: '手のプロンプト一覧｜手の位置・手を振る・崩れ対策【コピペ】',
+    description: '手のプロンプトを、手の位置、手を振る、手を伸ばす、指の崩れ対策まで英語でコピペ。腰、頬杖、ポケット、ピースと、指が増えるときや腕が短く見えるときの直し方を解説します。',
     targetKeyword: '手 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1414,8 +1414,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'shoes-prompt-guide',
-    title: '靴のプロンプト一覧｜種類・厚底・ブーツ【英語】',
-    description: '靴のプロンプトを、スニーカーやローファー、パンプス、ブーツ、厚底、下駄や草履まで種類別に解説。全身で横から見せる書き方、印のない商品写真、服との合わせ、街や仕事や雨の大人の例と、左右が揃わないときの直し方つき。',
+    title: '靴のプロンプト一覧｜ローファー・ブーツ・厚底の英語【コピペ】',
+    description: '靴のプロンプトを種類別に英語でコピペ。ローファー、パンプス、スニーカー、ブーツ、厚底まで、全身で見せる書き方と、左右が揃わないときの直し方を解説します。',
     targetKeyword: '靴 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1540,8 +1540,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'ponytail-prompt-guide',
-    title: 'ポニーテールのプロンプト｜種類・位置・長さ',
-    description: 'ポニーテールのプロンプトを、高い結びと低い結び、横の結び、短い束と長い束、リボン、前髪と色、成人の男性の束と髷まで解説。正面で束が消えるときと、左右に分かれるときの直し方つき。',
+    title: 'ポニーテールのプロンプト一覧｜高い・低い・英語【コピペOK】',
+    description: 'ポニーテールのプロンプトを英語でコピペ。高い結び、低い結び、横の結び、短い束と長い束、リボンまで、成人の髪として解説します。正面で束が消えるときと、左右に分かれるときの直し方つき。',
     targetKeyword: 'ポニーテール プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1603,8 +1603,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'male-hairstyle-prompt-guide',
-    title: '男性の髪型プロンプト一覧｜前髪・ウルフ・短髪',
-    description: '男性の髪型プロンプトを、短髪、前髪、ウルフ、ツーブロック、オールバック、センター分けまで、成人男性の英語として解説します。伸びるときと、前髪が消えるときの直し方つき。',
+    title: '男性の髪型プロンプト一覧｜ChatGPTで似合う髪型を試す',
+    description: '男性の髪型プロンプト一覧。短髪、ツーブロック、センターパート、前髪まで英語でまとめ、ChatGPTとGeminiで自分の写真の似合う髪型をイメージ確認する文も解説します。',
     targetKeyword: '男性 髪型 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1641,6 +1641,20 @@ export const GUIDES: Guide[] = [
     title: '夜景・イルミネーションのプロンプト｜ネオン・夜の街【コピペOK】',
     description: '夜景とイルミネーションのプロンプト。夜にならないときの書き方、高台の街、水辺の反射、電飾、ネオン、光のにじみと反射、大人の人物と背景だけまでコピペで解説。実在の催し名は書きません。',
     targetKeyword: 'イルミネーション プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'wall-pose-prompt-guide',
+    title: '壁に手をつく・もたれるプロンプト｜壁のポーズ英語【コピペOK】',
+    description: '壁に手をつく、壁にもたれる、背中をつけるプロンプトを英語でコピペ。片手、両手、肩、靴の裏、壁際に座るまで、触れる場所を一つに決める書き方と、手が壁に溶けるときの直し方を解説します。',
+    targetKeyword: '壁に手をつく プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'two-side-up-prompt-guide',
+    title: 'ツーサイドアップのプロンプト｜英語・ツインテールとの違い',
+    description: 'ツーサイドアップのプロンプトを英語でコピペ。two side up とツインテール、ハーフツイン、ハーフアップの違い、結びの高さと残す髪、ツインテールに寄るときの直し方を成人の髪で解説します。',
+    targetKeyword: 'ツーサイドアップ プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2222,6 +2236,14 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'night-view-illumination-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['camera', 'color'],
+  },
+  'wall-pose-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera', 'body-type'],
+  },
+  'two-side-up-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['hairstyle', 'color'],
   },
 }
 

@@ -603,7 +603,7 @@ bad anatomy, extra legs, distorted face, long neck, huge chin
 | fighting stance | 構える | 格闘。武器は別タグ |
 | yoga pose | ヨガの姿勢 | 具体名を足すと安定 |
 
-椅子、床、正座、あぐら、斜めに座る、膝を抱える座り方の細目は [座り方のプロンプト](/guides/sitting-pose-prompt-guide) です。このページは立つ・座る・歩くの入口で、足の形を一つに絞るときは先のページを開きます。
+椅子、床、正座、あぐら、斜めに座る、膝を抱える座り方の細目は [座り方のプロンプト](/guides/sitting-pose-prompt-guide) です。壁に手をつく、背中をつける、壁を背にする一人のポーズは [壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide) です。この表の leaning against wall は入口で、触れる部位は先のページで一つにします。このページは立つ・座る・歩くの入口で、足の形を一つに絞るときは先のページを開きます。
 
 公開作例: [岩の上に座る](/prompt/sitting-pose-rocky-ledge-relaxed)、[短縮法の座り](/prompt/foreshortening-sitting-pose-technique)、[自信のある立ち姿](/prompt/slender-shirt-confident-pose)、[戦士の後ろ姿](/prompt/full-body-warrior-stance-rear-view)、[正面を向いた姿勢の修正](/prompt/pose-correct-face-forward)。`,
       },
@@ -704,7 +704,7 @@ long neck, twisted neck, extra knees
     sections: [
       {
         title: '背景プロンプトは場所を一つに決める',
-        content: `「背景 プロンプト」で必要なのは、人物のうしろに何が見えるかの英語です。場所を二つ同時に強くすると、教室なのに森が混ざる、といった絵になります。場所を一つ、時間か光を一つ、という順で足してください。このページは人物のうしろの場所です。風景そのものが主題の山や海や夜景は [風景のプロンプト](/guides/landscape-prompt-guide)、夜景と電飾を主題にするときは [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide)、雪の降り方や冬の景色は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。室内の種類と家具は [部屋のプロンプト](/guides/room-prompt-guide)、住宅街や商店街やファンタジーの通りは [街のプロンプト](/guides/city-town-prompt-guide) です。森そのもの、暗い森、夜の森、木漏れ日は [森のプロンプト](/guides/forest-prompt-guide) です。このページでは、人物のうしろに森を短く置くところまでです。屋上をうしろに短く置くときも、場所は一つです。屋上の部品そのものは [屋上のプロンプト](/guides/rooftop-prompt-guide) です。
+        content: `「背景 プロンプト」で必要なのは、人物のうしろに何が見えるかの英語です。場所を二つ同時に強くすると、教室なのに森が混ざる、といった絵になります。場所を一つ、時間か光を一つ、という順で足してください。このページは人物のうしろの場所です。人物が壁に手をつく、背中をつけるときは [壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide) です。風景そのものが主題の山や海や夜景は [風景のプロンプト](/guides/landscape-prompt-guide)、夜景と電飾を主題にするときは [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide)、雪の降り方や冬の景色は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。室内の種類と家具は [部屋のプロンプト](/guides/room-prompt-guide)、住宅街や商店街やファンタジーの通りは [街のプロンプト](/guides/city-town-prompt-guide) です。森そのもの、暗い森、夜の森、木漏れ日は [森のプロンプト](/guides/forest-prompt-guide) です。このページでは、人物のうしろに森を短く置くところまでです。屋上をうしろに短く置くときも、場所は一つです。屋上の部品そのものは [屋上のプロンプト](/guides/rooftop-prompt-guide) です。
 
 人物のうしろに背景を付ける場合と、背景だけを描く場合ではネガティブが違います。写真から背景を消す・置き換える作業は生成とは別で、[背景削除](/prompt/background-removal-transparent-png) と [スタジオ背景への置き換え](/prompt/background-replace-studio-neutral) が写真加工側の実例です。
 

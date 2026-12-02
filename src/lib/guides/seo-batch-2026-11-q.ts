@@ -721,7 +721,7 @@ ChatGPT や Gemini では、この自然文です。Stable Diffusion では \`ba
 
 人がいる枚は大人だけです。\`1 adult man, adult\` から書き、\`adult\` と \`adult face\` を残します。服はシャツ、スーツ、コート、カーディガン、長いズボンのように、閉じて丈のあるものです。実在の人物、作者名、作品名、店の名前は書きません。年齢を下げる書き方は使いません。
 
-2026年11月時点の書き方です。モデルによって、男性と書いた髪が長く戻ることがあります。バージョンによって表示名や仕様が違うことがあります。最新の手順は公式ドキュメント・README を確認してください。表の長い句は自然な英語で、公式タグとしては断定しません。モデルの配布ページに推奨があれば、それを優先してください。カスタムノード・拡張機能・モデルは信頼できる配布元のものだけを入れる。モデルは .safetensors 形式を選ぶ、と決めてからファイルを足してください。
+2026年12月時点の書き方です。モデルによって、男性と書いた髪が長く戻ることがあります。バージョンによって表示名や仕様が違うことがあります。最新の手順は公式ドキュメント・README を確認してください。表の長い句は自然な英語で、公式タグとしては断定しません。モデルの配布ページに推奨があれば、それを優先してください。カスタムノード・拡張機能・モデルは信頼できる配布元のものだけを入れる。モデルは .safetensors 形式を選ぶ、と決めてからファイルを足してください。
 
 重みは目安です。\`(short hair:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(short hair:1.2\\)\` と書きます。NovelAI の強調は別の括弧です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。
 
@@ -734,7 +734,170 @@ ChatGPT や Gemini では、この自然文です。Stable Diffusion では \`ba
 男性と書いたのに髪が肩まで伸びるモデルでは、語を増やす前に \`short hair\` を人数の直後へ移します。移しても伸びるときは、負向の long hair を残したまま、重みは 1.2 まで一つです。1.3 より上で顔まで縦に伸びるなら、重みは戻して、長さの語が文の後ろに落ちていないかを見ます。落ちていれば、服の前へ戻します。`,
       },
       {
-        title: '長さの表',
+        title: '男性の髪型プロンプト一覧',
+        content: `「男性 髪型 プロンプト」「男 髪型 プロンプト」「髪型 プロンプト 男」「髪型 プロンプト 男性」で並ぶ名前を、一つの表にします。今日足すのは一行です。長さ、分け、段、を同時に強くすると、分け目が平均になります。詳細な直しは、このあとの長さ、スタイル、前髪の節です。入口の一覧は [髪型プロンプト](/guides/hairstyle-prompt-guide)、一人の男性の服と顔は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) です。
+
+| 日本語 | 英語 | 読み方 |
+|---|---|---|
+| 短髪 | \`short hair\` | 耳のまわり |
+| 前髪 | swept bangs、parted bangs | 自然な英語。一つ |
+| ウルフ | \`wolf cut\` | 短い段と少し長い段 |
+| ツーブロック | undercut | 自然な英語。横が短い |
+| マッシュ | rounded short hair, ends curving inward | 自然な英語。毛先が内へ |
+| センターパート | center part | 自然な英語。中央で分ける |
+| オールバック | slicked back hair | 自然な英語。後ろへ流す |
+| 刈り上げ | \`undercut\`、\`buzz cut\` | 横だけなら undercut。全体なら buzz cut |
+| パーマ | \`curly hair\` | 短い髪と一緒に。公式タグとしては断定しない |
+| 長髪 | \`long hair\` | 肩を越える。束は別ページ |
+| ハーフアップ | \`half updo\` | 上半分を一つ。男性でも使える |
+
+刈り上げは、横だけを短くする undercut と、全体を短くする \`buzz cut\` を混ぜません。パーマは、マッシュの丸い毛先とは別です。丸い毛先の日に \`curly hair\` を同じ強さで足すと、頭全体が巻かれます。ハーフアップの手順の全体は [ハーフアップのプロンプト](/guides/half-up-hair-prompt-guide) です。この表では、成人男性の長い髪の上半分を一つにまとめる、ところまでです。
+
+**パーマの短髪**
+
+\`\`\`
+1 adult man, adult, short hair, curly hair, black hair, adult face,
+buttoned shirt, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+long hair, straight hair, feminine, woman
+\`\`\`
+
+**ハーフアップ。肩までの髪**
+
+\`\`\`
+1 adult man, adult, medium hair, half updo, black hair, adult face,
+coat, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, two side up, very short hair, feminine, woman
+\`\`\`
+
+**実写。マッシュ風**
+
+\`\`\`
+1 adult man, adult, photorealistic, short hair, rounded short hair,
+ends curving inward, black hair, adult face,
+buttoned shirt, portrait, looking at viewer, simple gray background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+long hair, curly hair, anime, feminine, woman
+\`\`\`
+
+**アニメ。センターパート**
+
+\`\`\`
+1 adult man, male focus, adult, anime style, medium hair, center part,
+black hair, adult face, buttoned shirt, upper body,
+looking at viewer, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+side part, buzz cut, photorealistic, feminine, woman
+\`\`\`
+
+**刈り上げ。横だけ短い**
+
+\`\`\`
+1 adult man, adult, short hair, undercut, black hair, adult face,
+shirt, cardigan, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+buzz cut, long hair, feminine, woman
+\`\`\`
+
+**オールバック。額を出す**
+
+\`\`\`
+1 adult man, adult, slicked back hair, forehead, no bangs, black hair, adult face,
+suit, necktie, portrait, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+bangs, messy hair, feminine, woman
+\`\`\`
+
+表の一行を足して崩れたら、その行を外します。外しても戻らないときは、反対の長さが正向に残っていないかを見ます。`,
+      },
+      {
+        title: 'ChatGPT・Geminiで似合う髪型を試すプロンプト（男性）',
+        content: `「チャットgpt 髪型 プロンプト 男」「チャット gpt 髪型 プロンプト 男性」「gemini 髪型 男」で欲しいのは、画像生成のタグではなく、自分の写真で髪型を試す文章です。この節の文は、成人の本人の写真だけに使います。他人の写真は使いません。
+
+順番は四つまでです。診断、合成、比較の格子、美容室で伝える文、です。同じ送信に四つを詰めないでください。診断のあとに合成、合成が安定してから格子、最後に店で読む文、です。
+
+診断は、顔の形や額や輪郭を断定する科学ではありません。イメージ確認です。職場の規定、髪質、伸ばせる長さ、避けたい形、を自分の条件として書いてから、三つか六つまで提案させます。理由は、その条件に対する説明として読み、顔の型の正解としては読みません。実際の髪質や、切ったあとの量は、画面と違うことがあります。
+
+合成は、顔、肌、表情、背景を変えず、髪だけを変えます。格子は、同じ顔のまま二行二列で、マッシュ、センターパート、ツーブロック、ショート、のように名前を四つまでです。美容室の文は、長さ、分け、前髪、を店員に渡す日本語にします。英語のタグは、この節では使いません。
+
+2026年12月時点の頼み方です。仕様は変わることがあります。プランの上限や、枚数の枠は書きません。結果はイメージ確認です。
+
+**診断。条件を先に**
+
+\`\`\`
+成人の男性である自分の正面の写真を見る。
+顔、肌、表情は変えない。似合う髪型を4つ提案する。
+条件は、職場で極端に立たないこと、髪質は直毛、耳は出してよい、
+前髪は眉より上。それぞれ、なぜその長さと分けなのかを一文で。
+顔の型を医学的に断定しない。イメージ確認として書く。
+\`\`\`
+
+**合成。髪だけ**
+
+\`\`\`
+この写真の成人の本人の顔、肌、表情、背景はそのまま。
+髪だけを、耳のまわりの短いセンターパートにする。
+前髪は眉より上。もう一人は足さない。文字は入れない。
+\`\`\`
+
+**二行二列で比べる**
+
+\`\`\`
+成人の男性の同じ顔を、2行2列で4枚並べる。
+左上はマッシュ、右上はセンターパート、
+左下はツーブロック、右下は短い刈り。
+顔、肌、表情、無地の背景は4枚で同じ。服は無地のシャツ。
+文字ラベルは入れない。
+\`\`\`
+
+**美容室で伝える文**
+
+\`\`\`
+成人男性。美容室で読む日本語を書く。
+横は短く、上は少し残す。分け目は中央。
+前髪は眉にかからない。パーマはかけない。
+顔の評価や、似合うという断定は書かない。長さと分けだけ。
+\`\`\`
+
+タグへ戻すときは、このページの表の英語へ翻訳し、自然文は消します。合成で顔が別の人になった枚は採用しません。条件の文を短くし、変えるのは髪だけ、を先頭に残してからもう一度出します。格子で四つの髪型が同じになったときは、名前を二つに減らしてから、再び四つに戻します。`,
+      },
+      {
+        title: '男性の髪型プロンプト一覧（長さ）',
         content: `長さは一つです。とても短い、短い、中間、長い、を同じ強さにすると、肩のあたりで髪が切れます。
 
 | 日本語 | 短い語 | 自然な英語 | 見え方 |
@@ -777,7 +940,7 @@ very short hair, buzz cut, feminine, woman
 \`\`\``,
       },
       {
-        title: 'スタイルの表',
+        title: '男性の髪型プロンプト一覧（スタイル）',
         content: `スタイルは、長さが三枚そろってからです。今日のスタイルは一つです。
 
 | 日本語 | 書き方 | 読み方 |
@@ -841,7 +1004,7 @@ animal ears, long hair, feminine, woman
 \`\`\``,
       },
       {
-        title: '前髪の表',
+        title: '男性の髪型プロンプト一覧（前髪）',
         content: `前髪は、長さとスタイルが決まってから一つです。前髪の形の全体は [前髪プロンプト](/guides/bangs-prompt-guide) です。このページでは、男性の額の扱いを一つ選ぶところまでです。
 
 | 日本語 | 書き方 | 注意 |
@@ -1086,6 +1249,14 @@ messy hair, long hair, center part, feminine, woman
       {
         q: '女性向けの髪型ガイドと何が違いますか',
         a: '髪型プロンプトのページは長さと結びの入口です。ツインテール、ポニーテール、三つ編み、前髪の専用ページは、それぞれの形です。このページは成人男性の長さ、分け、前髪に限っています。',
+      },
+      {
+        q: 'ChatGPTで髪型を変えると顔が変わります',
+        a: '顔、肌、表情、背景は変えない、髪だけ、を文の先頭に書きます。変える髪型は一つにしてください。それでも顔が別の人になる枚は採用せず、条件の文を短くしてからもう一度出します。',
+      },
+      {
+        q: '似合う髪型の診断はどこまで当てになりますか',
+        a: 'イメージ確認です。顔の形の科学的な判定としては読みません。職場の規定や髪質など、自分で書いた条件への提案として使い、実際の髪質とは違うことがあります。',
       },
     ],
   },

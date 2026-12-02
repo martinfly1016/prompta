@@ -1570,7 +1570,7 @@ ${NEGATIVE_SKIN}
 | 前髪 | \`blunt bangs\` |
 | 黒髪 | \`black hair\` |
 
-詳しくは [髪型プロンプト](/guides/hairstyle-prompt-guide)、[髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、[男性の髪型プロンプト](/guides/male-hairstyle-prompt-guide)、[ロングヘア](/guides/long-hair-prompt-guide)、[ストレートヘアのプロンプト](/guides/straight-hair-prompt-guide)、[ショートヘアのプロンプト](/guides/short-hair-prompt-guide)、[ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、[ツインテール](/guides/twintail-prompt-guide)、[編み込み](/guides/braid-prompt-guide)、[前髪](/guides/bangs-prompt-guide)、[髪色](/guides/hair-color-prompt-guide)、[メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide)、[黒髪のプロンプト](/guides/black-hair-prompt-guide)、[金髪のプロンプト](/guides/blonde-hair-prompt-guide)、[ハーフアップ](/guides/half-up-hair-prompt-guide)、[パーソナルカラーと髪色](/guides/personal-color-hair-color) です。
+詳しくは [髪型プロンプト](/guides/hairstyle-prompt-guide)、[髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、[男性の髪型プロンプト](/guides/male-hairstyle-prompt-guide)、[ロングヘア](/guides/long-hair-prompt-guide)、[ストレートヘアのプロンプト](/guides/straight-hair-prompt-guide)、[ショートヘアのプロンプト](/guides/short-hair-prompt-guide)、[ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、[ツインテール](/guides/twintail-prompt-guide)、[ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide)、[編み込み](/guides/braid-prompt-guide)、[前髪](/guides/bangs-prompt-guide)、[髪色](/guides/hair-color-prompt-guide)、[メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide)、[黒髪のプロンプト](/guides/black-hair-prompt-guide)、[金髪のプロンプト](/guides/blonde-hair-prompt-guide)、[ハーフアップ](/guides/half-up-hair-prompt-guide)、[パーソナルカラーと髪色](/guides/personal-color-hair-color) です。
 
 \`\`\`
 1 adult woman, adult, black hair, long hair, blunt bangs,
@@ -1654,7 +1654,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | キス | \`kiss\` |
 | 壁に手 | \`hand on wall\` |
 
-詳しくは [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、[座り方のプロンプト](/guides/sitting-pose-prompt-guide)、[ダンスのプロンプト](/guides/dance-prompt-guide)、[手・指](/guides/hand-finger-prompt-guide)、[手をつなぐ](/guides/hand-holding-prompt-guide)、[ハグ](/guides/hug-prompt-guide)、[キス](/guides/kiss-prompt-guide)、[壁ドン](/guides/kabedon-prompt-guide)、[お姫様抱っこ](/guides/princess-carry-prompt-guide)、[BL構図](/guides/bl-composition-prompt-guide)、[BLポーズ](/guides/bl-pose-collection-guide) です。
+詳しくは [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、[座り方のプロンプト](/guides/sitting-pose-prompt-guide)、[壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide)、[ダンスのプロンプト](/guides/dance-prompt-guide)、[手・指](/guides/hand-finger-prompt-guide)、[手をつなぐ](/guides/hand-holding-prompt-guide)、[ハグ](/guides/hug-prompt-guide)、[キス](/guides/kiss-prompt-guide)、[壁ドン](/guides/kabedon-prompt-guide)、[お姫様抱っこ](/guides/princess-carry-prompt-guide)、[BL構図](/guides/bl-composition-prompt-guide)、[BLポーズ](/guides/bl-pose-collection-guide) です。
 
 \`\`\`
 2 adults, 1 adult woman, 1 adult man, adult,
