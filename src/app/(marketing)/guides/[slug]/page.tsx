@@ -33,6 +33,7 @@ import { SEO_BATCH_25_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-q'
 import { SEO_BATCH_26_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-r'
 import { SEO_BATCH_27_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-s'
 import { SEO_BATCH_28_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-a'
+import { SEO_BATCH_29_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-b'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { CodeBlock } from '@/components/ui/CodeBlock'
@@ -105,6 +106,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_26_GUIDE_CONTENT,
   ...SEO_BATCH_27_GUIDE_CONTENT,
   ...SEO_BATCH_28_GUIDE_CONTENT,
+  ...SEO_BATCH_29_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1142,7 +1144,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 16. \`double bun\` — ダブルお団子
 
 **ツインテール系**:
-ツインテールの種類と書き方は<a href="/guides/twintail-prompt-guide">ツインテールのプロンプト</a>で詳しく解説
+ツインテールのプロンプトは[専用ガイド](/guides/twintail-prompt-guide)です。上だけを結んで残りを下ろす形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide) です。
 17. \`twin tails, twintails\` — ツインテール
 18. \`low twin tails\` — 低めツインテ
 

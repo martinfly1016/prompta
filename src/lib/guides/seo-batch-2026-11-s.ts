@@ -611,7 +611,7 @@ dress, gown, coat
     sections: [
       {
         title: '髪飾りの種類',
-        content: `「髪飾り プロンプト」は、髪に付くものだけを一つ書くページです。ネックレスや指輪の全体は [アクセサリープロンプト](/guides/accessory-prompt-guide)、長さと結びの入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) です。役割は一行で分けます。髪型のページは結び、アクセサリーのページは首と耳と指、このページは髪の上です。頭に乗る帽子は [帽子のプロンプト](/guides/hat-prompt-guide) です。ティアラは髪飾りのまま、このページです。
+        content: `「髪飾り プロンプト」は、髪に付くものだけを一つ書くページです。ネックレスや指輪の全体は [アクセサリープロンプト](/guides/accessory-prompt-guide)、長さと結びの入口は [髪型プロンプト](/guides/hairstyle-prompt-guide)、左右の上だけを結ぶ形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide) です。役割は一行で分けます。髪型のページは結び、アクセサリーのページは首と耳と指、このページは髪の上です。頭に乗る帽子は [帽子のプロンプト](/guides/hat-prompt-guide) です。ティアラは髪飾りのまま、このページです。
 
 人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、長いスカート、着物のように閉じた服です。作品名と作者名は書きません。
 

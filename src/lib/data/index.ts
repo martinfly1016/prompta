@@ -166,6 +166,11 @@ const GUIDE_COPY_WINS = [
   'cosplay-prompt-guide',
   'hug-prompt-guide',
   'maid-outfit-prompt-guide',
+  'ponytail-prompt-guide',
+  'shoes-prompt-guide',
+  'suit-lab-coat-prompt-guide',
+  'hand-finger-prompt-guide',
+  'male-hairstyle-prompt-guide',
 ] as const
 
 function mergeGuides(

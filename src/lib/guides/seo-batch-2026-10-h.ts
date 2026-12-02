@@ -705,6 +705,175 @@ school uniform, short skirt, revealing clothes
 \`\`\``,
       },
       {
+        title: '手の位置',
+        content: `「プロンプト 手の位置」「手の位置 プロンプト」「座る 手の位置 プロンプト」で先に欲しいのは、手を置く場所の一覧です。場所は一つです。腰とポケットと腕組みを同時に強くすると、腕が三本に見えます。下の表は、タグと、その場所だけの短いプロンプトです。ネガティブは、崩れ対策の節の並びを毎回残します。
+
+壁に手をつく、壁にもたれる、は手の位置の一種ですが、壁との接点で別の書き方になります。[壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide) を開いてください。この表には入れません。
+
+画面の外に手を出すときは、手のタグを足さず、胸から上に切ります。枠の外と、ポケットと、頭の後ろを同じ文に残すと、見えない手が三種類になります。
+
+| 位置 | 書き方 | 一言 |
+|---|---|---|
+| 腰に手 | \`hand on own hip\` | 片手。胸には置かない |
+| 頬杖 | \`hand on own chin\` | 肘は机か椅子 |
+| 顎に手 | hand under chin | 自然な英語。指を顎の下へ |
+| 胸の前で手を組む | \`own hands together\` | 服の上に押しつけない |
+| 後ろで手を組む | \`arms behind back\` | 指は見えにくい |
+| ポケット | \`hands in pockets\` | 服にポケットがあること |
+| 頭の後ろ | \`arms behind head\` | 両腕。閉じた服 |
+| 髪を触る | touching own hair | 自然な英語。公式タグとしては断定しない |
+| 膝の上 | hands resting on knees | 自然な英語。座った膝頭 |
+| 座ったときの手 | \`hands on lap\` | 腿の付け根には置かない |
+| 両手を体の横 | \`arms at sides\` | 何も持たない |
+
+胸の前で組むのは、指を軽く組んで体の前に置く形です。手のひらを服へ押しつけません。膝の上は、椅子に座った膝頭です。立った腿の上には置きません。顎に手、と頬杖は近いので、同じ日に両方を残さないでください。肘を机に置くのが頬杖、指だけを顎の下へ添えるのが顎に手、です。モデルによって効き方が違います。
+
+**腰に手**
+
+\`\`\`
+1 adult woman, adult, hand on own hip, standing, smile, upper body,
+white blouse, long skirt, plain background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**頬杖。肘は机**
+
+\`\`\`
+1 adult woman, adult, hand on own chin, elbow on table, sitting,
+blouse, long sleeves, upper body, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**顎の下に指**
+
+\`\`\`
+1 adult man, adult, hand under chin, sitting, shirt, cardigan,
+upper body, plain background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**体の前で手を組む**
+
+\`\`\`
+1 adult woman, adult, own hands together, hands clasped in front,
+standing, white blouse, long skirt, upper body, plain background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**後ろで手を組む**
+
+\`\`\`
+1 adult man, adult, arms behind back, standing, coat, trousers,
+full body, from side, plain background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**ポケット**
+
+\`\`\`
+1 adult man, adult, hands in pockets, standing, jacket, trousers,
+upper body, looking at viewer, plain background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**頭の後ろ**
+
+\`\`\`
+1 adult man, adult, arms behind head, standing, shirt, long pants,
+upper body, plain background, looking at viewer, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**髪に触れる**
+
+\`\`\`
+1 adult woman, adult, touching own hair, one hand, standing,
+long hair, white blouse, upper body, plain background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**座って、膝頭の上**
+
+\`\`\`
+1 adult woman, adult, sitting on a chair, hands resting on knees,
+long skirt, blouse, full body, from front, plain background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**座って、手は腿の手前**
+
+\`\`\`
+1 adult man, adult, sitting on a chair, hands on lap, shirt, trousers,
+upper body, looking at viewer, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+**両手を体の横**
+
+\`\`\`
+1 adult woman, adult, arms at sides, standing, cardigan, long skirt,
+full body, looking at viewer, plain background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE}
+\`\`\`
+
+座った手の細目は [座り方のプロンプト](/guides/sitting-pose-prompt-guide) です。この節は、手をどこへ置くかまでです。足の組み方はあちらで一つにします。`,
+      },
+      {
         title: '崩れ対策のネガティブ',
         content: `手のネガティブは、毎回この並びを残します。\`bad hands\`、\`extra fingers\`、\`missing fingers\`、\`fewer digits\`、\`extra digits\`、\`fused fingers\`、\`mutated hands\`、\`bad anatomy\` です。年齢の語も一緒に残します。ネガティブだけでは完全には防げません。ポジティブのポーズを単純にすることと、セットで使ってください。
 
@@ -757,8 +926,8 @@ school uniform, short skirt, revealing clothes
 部分修正のあとは、直した手と、直していないもう片方の手の大きさを見ます。片方だけが大きくなっている枚は、マスクの範囲が広すぎます。服の柄が変わった枚も、マスクが服まで入っています。手の輪郭の外側を少しだけ含める、で止めてください。顔はマスクに入れません。`,
       },
       {
-        title: '手の位置の一覧',
-        content: `位置は一つです。腰とポケットと腕組みを同時に強くすると、腕が三本に見えます。自分の体に置くタグと、相手に置くタグは混ぜません。この節は、自分の手だけです。
+        title: '位置のタグを一つに戻す',
+        content: `位置の早見と、場所ごとの短いプロンプトは、上の「手の位置」です。この節は、混ぜたあとに一つへ戻す手順です。位置は一つです。腰とポケットと腕組みを同時に強くすると、腕が三本に見えます。自分の体に置くタグと、相手に置くタグは混ぜません。この節は、自分の手だけです。
 
 | 位置 | 書き方 | 注記 |
 |---|---|---|
@@ -847,8 +1016,60 @@ school uniform, short skirt, revealing clothes
 \`\`\``,
       },
       {
+        title: '手を振る',
+        content: `「手を振る プロンプト」「プロンプト 手を振る」は、合図の手です。短い語は \`waving\` です。こちらへ振るなら \`waving at viewer\` を一つ足します。公式タグとしては、長い句を断定しません。モデルによって効き方が違います。
+
+片手か両手かを先に決めます。片手なら、もう片方は体の横か腰、と書きます。両手なら both hands waving と自然な英語にし、\`waving\` だけが片手に戻るときは both hands を前へ移します。挨拶は、笑顔と、こちらを見る、を足します。別れのバイバイは、同じ \`waving\` に、goodbye を自然な英語で一つ足すか、手を小さく横へ動かす、と書きます。挨拶と別れを同じ強さにすると、表情が平均になります。
+
+動きのぼかしは motion blur です。手を振る枚に強くすると、指が残像になって本数が増えやすくなります。最初の確認は、ぼかしを外した静止した手です。指が増えたら、\`waving\` を残したまま、もう片方の手のポーズを消し、上半身のまま手を画面の端で切らないでください。切れると、枠の外で指が増えたように見えます。
+
+**片手で挨拶**
+
+\`\`\`
+1 adult woman, adult, waving, waving at viewer, one hand,
+other arm at side, smile, upper body, white blouse,
+plain background, looking at viewer, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, extra arms, ${NEGATIVE_AGE}
+\`\`\`
+
+**両手で振る**
+
+\`\`\`
+1 adult man, adult, waving, both hands waving, smile, standing,
+jacket, upper body, looking at viewer, plain background, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, extra arms, ${NEGATIVE_AGE}
+\`\`\`
+
+**別れの小さい手振り**
+
+\`\`\`
+1 adult woman, adult, waving, one hand, small wave, goodbye,
+smile, coat, upper body, city street, daytime, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, motion blur, extra arms, ${NEGATIVE_AGE}
+\`\`\`
+
+指が六本以上に見える枚は、ぼかしを外し、ピースや指さしが正向に残っていないかを先に見ます。残っていれば消し、\`waving\` だけに戻します。`,
+      },
+      {
         title: '手を伸ばす・POV',
-        content: `手を伸ばすのは \`outstretched arm\`、こちらへ届くのは \`reaching towards viewer\` です。\`pov\` は、カメラが手の持ち主に近い見え方です。成人の、中立な場面だけにします。例は、手を貸して立ち上がる手伝い、または杯を渡す、です。
+        content: `手を伸ばすのは \`outstretched arm\`、こちらへ届くのは \`reaching towards viewer\`、棚や空へ上げるのは \`reaching up\` です。\`reaching\` は伸ばす動作の短い語です。\`pov\` は、カメラが手の持ち主に近い見え方です。成人の、中立な場面だけにします。例は、手を貸して立ち上がる手伝い、杯を渡す、棚の上の本へ手を伸ばす、です。
+
+手前に伸びた腕は、短縮で手が巨大になり、腕が短く見えます。直すときは、手を画面の三分の一までに戻し、\`from front\` の上半身にして、\`pov\` を一度外します。外しても短いときは、\`outstretched arm\` を人数の近くへ移し、\`reaching towards viewer\` は消します。両方を同じ強さにすると、腕の長さが平均で止まります。モデルによって効き方が違います。
 
 POV で手を画面いっぱいにすると、指は増えやすくなります。手は画面の三分の一までにして、背景に場所を残してください。相手の体に触れた状態では書きません。渡す直前、または空いている手を差し出す、で止めてください。
 
@@ -882,7 +1103,23 @@ park path, winter coat, daytime, upper body
 \`\`\`
 ${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, ${NEGATIVE_AGE},
 school uniform, short skirt, revealing clothes
-\`\`\``,
+\`\`\`
+
+**棚の上へ手を伸ばす**
+
+\`\`\`
+1 adult woman, adult, reaching up, outstretched arm, one arm,
+standing, white blouse, long skirt, indoor room, shelf,
+upper body, from side, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, short arms, ${NEGATIVE_AGE}
+\`\`\`
+
+腕が短く見える枚は、\`pov\` を外して \`from side\` に戻し、\`reaching up\` を一つだけ残します。空へ伸ばす日は、棚の語を消して、open sky を自然な英語で一つにします。棚と空を同時に強くすると、腕の先が平均の高さで止まります。`,
       },
       {
         title: '物を持つ',
@@ -1001,6 +1238,14 @@ Stable Diffusion に戻すときは、\`1 adult woman, v, hand on own hip, upper
       {
         q: 'POVで手だけが巨大になります',
         a: '`outstretched arm` と `reaching towards viewer` を残し、手は画面の三分の一までにします。成人の、杯を渡すか手を貸す場面にして、相手の体には触れさせないでください。',
+      },
+      {
+        q: '手を振ると指が増えます',
+        a: 'ぼかしを外し、片手ならもう片方は体の横に戻します。waving とピースや指さしを同時に残さないでください。負向に extra fingers と extra arms を残し、手は上半身の端で切らないようにします。',
+      },
+      {
+        q: '手を伸ばすと腕が短くなります',
+        a: '手前への短縮です。pov を外し、from side か from front の上半身に戻します。outstretched arm を人数の近くへ移し、reaching towards viewer と同時に強くしないでください。',
       },
     ],
   },
