@@ -35,6 +35,11 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
     }
   ],
   "stable-diffusion-prompt-guide": [
+    null,
+    null,
+    null,
+    null,
+    null,
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/stable-diffusion-prompt-guide/section-0-hDhHoYFXOYmI9piTvCkFsDTxTEby97.jpg",
       "alt": "Stable Diffusionのプロンプト基礎 — 仕組みと書き方 - prompta.jp ガイド挿絵"
@@ -95,12 +100,15 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "midjourney-prompt-guide": [
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/midjourney-prompt-guide/section-0-9232LZ2zSxtTSPOXLjIV4uiuou7SDC.jpg",
-      "alt": "Midjourneyプロンプトの基本 - prompta.jp ガイド挿絵"
+      "alt": "基本の順番 - prompta.jp ガイド挿絵"
     },
-    {
-      "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/midjourney-prompt-guide/section-1-IQoSnTJa9i4odyEuOnTXWO11e1vmgB.jpg",
-      "alt": "主要パラメータ - prompta.jp ガイド挿絵"
-    }
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
   ],
   "chatgpt-prompt-techniques": [
     {
@@ -306,7 +314,7 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "gemini-prompt-collection": [
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/gemini-prompt-collection/section-0-jIi4FV42a3MGnmLOXP0iuOcouvIcPq.jpg",
-      "alt": "Gemini 2.5 とは — Pro / Flash / Nano Banana の使い分け - prompta.jp ガイド挿絵"
+      "alt": "画像モデルの名前 — Nano Banana 2.1 と Pro - prompta.jp ガイド挿絵"
     },
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/gemini-prompt-collection/section-1-80XvwtQ6d6tgCR0I2c3wxxFbocqtei.jpg",
@@ -458,5 +466,6 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "mole-freckles-prompt-guide": [null, null, null, null, null, null, null, null],
   "night-view-illumination-prompt-guide": [null, null, null, null, null, null, null, null],
   "wall-pose-prompt-guide": [null, null, null, null, null, null, null, null, null],
+  "nano-banana-prompt-guide": [null, null, null, null, null, null, null, null],
   "two-side-up-prompt-guide": [null, null, null, null, null, null, null, null]
 }

@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState } from 'react'
 import { Check, Copy, RefreshCw, Ruler, Users, Wand2 } from 'lucide-react'
+import { SimulatorStage } from '@/components/tools/HeightSilhouetteStage'
+import { layoutStage } from '@/lib/height-difference/simulator'
 import { trackToolEvent } from '@/lib/track'
 
 type Mode = 'height' | 'body' | 'reverse' | 'trio'
@@ -184,6 +186,25 @@ export function HeightDifferenceMaker() {
 
   const negativePrompt = useMemo(() => buildNegativePrompt(mode), [mode])
   const gap = Math.abs(heightA - heightB)
+  const silhouette = useMemo(() => layoutStage({
+    characterA: {
+      label: characterA.trim() || '人物A',
+      heightCm: heightA,
+      bodyType: 'average',
+      note: '',
+    },
+    characterB: {
+      label: characterB.trim() || '人物B',
+      heightCm: heightB,
+      bodyType: 'average',
+      note: '',
+    },
+    pose: 'side-by-side',
+    framing: 'full',
+    style: 'anime',
+    scene: 'studio',
+    relationship: 'hetero',
+  }), [characterA, characterB, heightA, heightB])
 
   useEffect(() => {
     trackToolEvent('height_difference_tool_view', {
@@ -230,6 +251,25 @@ export function HeightDifferenceMaker() {
   }
 
   return (
+    <div className="space-y-6">
+      <section className="bg-white border border-gray-200 rounded-lg p-3 sm:p-4" data-testid="height-maker-preview">
+        <div className="flex items-center justify-between gap-3 mb-3">
+          <h2 className="text-base font-bold text-gray-900 flex items-center gap-2">
+            <Ruler className="w-4 h-4 text-sky-600" aria-hidden="true" />
+            シルエットで身長差を見る
+          </h2>
+          <p className="text-xs font-semibold text-sky-800 bg-sky-50 border border-sky-100 rounded-full px-2.5 py-1" data-testid="height-maker-gap">
+            差 {silhouette.gapCm}cm・{silhouette.ratio.toFixed(2)}倍
+          </p>
+        </div>
+        <div className="max-w-[440px]">
+          <SimulatorStage layout={silhouette} />
+        </div>
+        <p className="mt-2 text-xs text-gray-500 leading-relaxed">
+          無料です。登録もログインも要りません。足元は同じ床に揃え、頭の高さは下の二人の身長に追従します。体の幅は標準のままです。肩幅を変える、写真で絵にする操作はしません。
+        </p>
+      </section>
+
     <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(360px,0.88fr)] gap-6">
       <section className="bg-white border border-gray-200 rounded-lg p-4 sm:p-5">
         <div className="flex items-center gap-2 mb-4">
@@ -373,6 +413,7 @@ export function HeightDifferenceMaker() {
           />
         )}
       </section>
+    </div>
     </div>
   )
 }

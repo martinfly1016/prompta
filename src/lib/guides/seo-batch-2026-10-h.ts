@@ -1733,7 +1733,7 @@ school uniform, short skirt, revealing clothes, bedroom
         title: '背景と部屋',
         content: `背景は一つを主にします。ツリーと雪の街を同じ強さにすると、室内と屋外が平均になります。
 
-\`christmas tree\` はツリー、\`christmas ornaments\` は飾り、\`christmas lights\` は電飾です。並木道の電飾、光のアーチ、港の反射、ネオンの夜は [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。このページはクリスマスの小物、向こうは夜の光の種類です。暖炉は \`fireplace\` です。部屋は居間か、ツリーの前の床にしてください。寝室にはしません。リースは wreath と自然な英語です。公式タグとしては断定しません。
+\`christmas tree\` はツリー、\`christmas ornaments\` は飾り、\`christmas lights\` は電飾です。イルミネーションそのものの書き方は [夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide) です。並木道の電飾、光のアーチ、港の反射、ネオンの夜も同じページです。このページはクリスマスの小物、向こうは夜の光の種類です。暖炉は \`fireplace\` です。部屋は居間か、ツリーの前の床にしてください。寝室にはしません。リースは wreath と自然な英語です。公式タグとしては断定しません。
 
 雪の街は \`snow\` と \`snowing\` です。夜の電球の連なりは \`string lights\` で、光の向きは [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。ヨーロッパ風の市は christmas market と自然な英語です。公式タグとしては断定しません。屋台の看板に文字を書かせないでください。文字はあとから乗せます。
 

@@ -1270,7 +1270,7 @@ jacket, trousers, sneakers, full body, plain studio --ar 3:4 --no text
         title: '画像生成の書き方はこのページ',
         content: `「画像生成 プロンプト」「ai画像生成 プロンプト」で探しているのは、絵を一枚作るための指示の順番と、そのまま使える例です。検索では、コツ、例、書き方、ツール、順番、視点、髪型、人物、アングル、ポーズ、作り方が一緒に出ます。このページで順番と例を持ち、視点・髪型・ポーズの細部は専用のガイドへ渡します。
 
-担当を分けます。文章でも画像でも使う指示の型は [プロンプトの書き方](/guides/prompt-writing-guide)、一枚を仕上げる手順は [AIイラストの作り方](/guides/ai-illustration-how-to-guide)、アニメ寄りのカテゴリ入口は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list)、Stable Diffusion のタグと重みの詳細は [Stable Diffusionの呪文](/guides/stable-diffusion-prompt-guide) です。同じ手順を四ページに重複させると、どれが古いか分からなくなります。
+担当を分けます。文章でも画像でも使う指示の型は [プロンプトの書き方](/guides/prompt-writing-guide)、一枚を仕上げる手順は [AIイラストの作り方](/guides/ai-illustration-how-to-guide)、アニメ寄りのカテゴリ入口は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list)、Stable Diffusion のタグと重みの詳細は [Stable Diffusionの呪文](/guides/stable-diffusion-prompt-guide)、Gemini の画像モデルの説明文は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) です。同じ手順を四ページに重複させると、どれが古いか分からなくなります。
 
 コツは次の四つです。主題を先に書く。一度に足すのは一層だけ。矛盾する語を残さない。崩れた箇所だけを負向へ足す。ツール名を増やすより、この四つを一枚で守る方が、次の枚に再現できます。
 

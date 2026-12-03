@@ -288,6 +288,12 @@ Midjourney では、同じ英文のうしろに画角のパラメータを足せ
   'hand-holding-prompt-guide': {
     sections: [
       {
+        title: '恋人繋ぎは英語で？',
+        content: `「恋人繋ぎ 英語」への短い答えは、指を絡めるなら \`interlocked fingers\`、手のひらを合わせたまま指を組むなら holding hands with fingers interlaced、指が互いのあいだに入るなら \`fingers intertwined\` です。三つを同じ強さにすると、指の本数が増えます。今日の形は一つです。
+
+自然な文の例は、two adults holding hands with fingers interlaced, standing side by side、です。人は成人で、服は閉じたコートか長いスカートです。詳しいタグの分け方は、次の節です。`,
+      },
+      {
         title: '手をつなぐ・恋人繋ぎの基本',
         content: `「恋人繋ぎ プロンプト」「恋人つなぎ プロンプト」「手をつなぐ プロンプト」は、手のひらの向きでタグが分かれます。\`holding hands\` は手のひらを合わせてつなぐ書き方、\`interlocked fingers\` は指を絡める恋人繋ぎ（恋人つなぎ）です。欲しい方を一つ、人数の直後に置いてください。
 

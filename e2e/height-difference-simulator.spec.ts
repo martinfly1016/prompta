@@ -194,7 +194,11 @@ test.describe('height difference simulator mobile', () => {
 test.describe('existing generation surfaces', () => {
   test('height-difference prompt form and hair-color page still render', async ({ page }) => {
     await page.goto('/tools/height-difference-maker')
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('体格差シミュレーション・身長差メーカー')
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('身長差メーカー（体格差シミュレーション）')
+    await expect(page.getByTestId('height-maker-preview')).toBeVisible()
+    await expect(page.getByTestId('height-maker-gap')).toContainText('30cm')
+    await page.getByRole('slider', { name: '低い人物 height' }).fill('140')
+    await expect(page.getByTestId('height-maker-gap')).toContainText('48cm')
     await expect(page.getByRole('heading', { name: 'プロンプト設定' })).toBeVisible()
     await expect(page.getByRole('link', { name: /身長差シミュレーター/ }).first()).toBeVisible()
 

@@ -5,20 +5,20 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { HeightDifferenceMaker } from '@/components/tools/HeightDifferenceMaker'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 
-const TOOL_TITLE = '身長差メーカー・体格差シミュレーション｜目線と構図'
+const TOOL_TITLE = '身長差メーカー｜二人の身長差をシルエットで比較・AIプロンプト'
 const NEGATIVE_LINE = `bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE}`
 
 export const metadata: Metadata = {
   title: TOOL_TITLE,
   description:
-    '体格差シミュレーションと身長差メーカー。推しとの身長差、体格差、逆身長差、3人構図のAI画像生成プロンプトを無料作成。Stable Diffusion・Midjourney・ChatGPT画像生成向けにコピペできます。',
+    '二人の身長を入れると、同じ床のシルエットで頭の高さとセンチ差がすぐ見えます。登録不要、無料です。目線の向きは角度の目安として説明し、推しカップルや身長差イラスト用の英語プロンプトをコピーできます。PNGの保存ボタンはありません。',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/height-difference-maker`,
   },
   openGraph: {
     title: TOOL_TITLE,
     description:
-      '身長・体格・関係性・ポーズを選ぶだけで、体格差シミュレーション用の英語プロンプトとネガティブプロンプトを無料で作成してコピペできます。',
+      '二人の身長を入れると、同じ床のシルエットで頭の高さとセンチ差がすぐ見えます。登録不要、無料です。英語プロンプトもコピーできます。',
     type: 'website',
     locale: 'ja_JP',
   },
@@ -60,6 +60,18 @@ const FAQ = [
     q: 'ChatGPT画像生成用の身長差プロンプトも作れますか？',
     a: 'はい。出力形式を「ChatGPT」に切り替えると、身長差、体格差、ポーズ、全身構図を自然な英語指示に変換できます。DALL-E 系の画像生成にも流用できます。',
   },
+  {
+    q: '無料ですか？登録は必要ですか？',
+    a: 'シルエットの比較と、英語プロンプトの作成は無料です。登録もログインも要りません。写真をアップロードして画像を生成する機能は身長差シミュレーター側にあり、ログインとポイントが必要です。このページのフォームはポイントを使いません。',
+  },
+  {
+    q: '画像を保存できますか？',
+    a: 'このページに、シルエットやプロンプトをPNGとして保存するボタンはありません。表示中の画面は、お使いの端末のスクリーンショットで残せます。写真から絵を作り、その結果を受け取る手順は身長差シミュレーターです。',
+  },
+  {
+    q: '座った時の身長差は？',
+    a: 'このページのシルエットは、立った二人を同じ床に置いた比較です。座ると、頭の高さの差は立ったときより小さく見えやすいです。フォームに座るポーズはありません。ページ内の「椅子に座る差」は、立ったセンチを残したままベンチに座らせる足し方です。座高は計算していません。',
+  },
 ]
 
 const FAQ_LD = {
@@ -91,25 +103,31 @@ export default function HeightDifferenceMakerPage() {
         <section className="py-8 lg:py-10">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl mb-6">
-              <p className="text-sm font-semibold text-sky-700 mb-2">体格差シミュレーション・身長差メーカー</p>
+              <p className="text-sm font-semibold text-sky-700 mb-2">無料・登録不要</p>
               <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-3">
-                体格差シミュレーション・身長差メーカー
+                身長差メーカー（体格差シミュレーション）
               </h1>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
-                推しとの身長差、BL・百合・男女カップル、逆身長差、体格差、3 人並びの英語プロンプトを無料で作成できます。
-                Stable Diffusion・Midjourney・ChatGPT画像生成向けに、身長差プロンプトの作り方で必要な人数指定・身長差指定・ネガティブプロンプトを、そのままコピペできます。
+                二人の身長を入れると、同じ床のシルエットで頭の高さとセンチ差がすぐ見えます。
+                その下で、推しカップルや身長差イラスト用の英語プロンプトを無料でコピーできます。登録は要りません。
               </p>
             </div>
 
-            <Link
-              href="/tools/height-difference-maker/simulate"
-              className="mb-6 flex flex-col gap-1 rounded-lg border border-sky-200 bg-sky-50 px-4 py-3 hover:border-sky-400 sm:flex-row sm:items-center sm:gap-3"
-            >
-              <span className="text-sm font-semibold text-sky-950">身長差シミュレーター</span>
-              <span className="text-sm text-sky-900">二人の身長と体型を動かして構図を確認してから、写真で画像生成できます。</span>
-            </Link>
-
             <HeightDifferenceMaker />
+          </div>
+        </section>
+
+        <section className="py-8 bg-white border-t border-gray-100">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-xl font-bold text-gray-900 mb-3">身長差で、目線はどこに来る？</h2>
+            <p className="text-sm text-gray-700 leading-relaxed mb-3">
+              上のシルエットは、二人の足元を同じ床に置き、身長のセンチだけを頭の高さに反映します。目の位置は顔の中に描かれています。差が大きくなるほど、低い側は見上げる角度が急になり、高い側は見下ろす角度が急になります。あご、胸、肩のどこに視線が当たるかは、このツールでは計算していません。センチ差と部位を対応させた表は置きません。
+            </p>
+            <p className="text-sm text-gray-700 leading-relaxed">
+              頭の線を見てから、プロンプトには the shorter adult looks up、the taller adult looks down gently のように、向きだけを書きます。肩幅を変えた並びや、写真からの生成は{' '}
+              <Link href="/tools/height-difference-maker/simulate" className="text-sky-700 font-medium hover:underline">身長差シミュレーター</Link>
+              です。シルエットで見るところまでは、あちらもログイン不要です。
+            </p>
           </div>
         </section>
 
