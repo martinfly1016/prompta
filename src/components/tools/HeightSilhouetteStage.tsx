@@ -20,7 +20,7 @@ export function SimulatorStage({ layout }: { layout: StageLayout }) {
       role="img"
       data-testid="height-sim-stage"
       data-gap-cm={layout.gapCm}
-      aria-label={`人物A ${a.heightCm}cm、人物B ${b.heightCm}cm、差 ${layout.gapCm}cm`}
+      aria-label={`${a.label} ${a.heightCm}cm、${b.label} ${b.heightCm}cm、差 ${layout.gapCm}cm`}
     >
       <defs>
         <linearGradient id={`${maskId}-bg`} x1="0" y1="0" x2="0" y2="1">

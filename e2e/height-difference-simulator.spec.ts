@@ -196,9 +196,13 @@ test.describe('existing generation surfaces', () => {
     await page.goto('/tools/height-difference-maker')
     await expect(page.getByRole('heading', { level: 1 })).toContainText('身長差メーカー（体格差シミュレーション）')
     await expect(page.getByTestId('height-maker-preview')).toBeVisible()
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 188cm、低い人物 158cm/)
     await expect(page.getByTestId('height-maker-gap')).toContainText('30cm')
     await page.getByRole('slider', { name: '低い人物 height' }).fill('140')
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 188cm、低い人物 140cm/)
     await expect(page.getByTestId('height-maker-gap')).toContainText('48cm')
+    await page.getByRole('button', { name: '入れ替え' }).click()
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 140cm、低い人物 188cm/)
     await expect(page.getByRole('heading', { name: 'プロンプト設定' })).toBeVisible()
     await expect(page.getByRole('link', { name: /身長差シミュレーター/ }).first()).toBeVisible()
 

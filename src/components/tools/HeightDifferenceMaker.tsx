@@ -186,15 +186,17 @@ export function HeightDifferenceMaker() {
 
   const negativePrompt = useMemo(() => buildNegativePrompt(mode), [mode])
   const gap = Math.abs(heightA - heightB)
+  const silhouetteLabelA = mode === 'reverse' ? '高く見せたい人物' : '高い人物'
+  const silhouetteLabelB = '低い人物'
   const silhouette = useMemo(() => layoutStage({
     characterA: {
-      label: characterA.trim() || '人物A',
+      label: silhouetteLabelA,
       heightCm: heightA,
       bodyType: 'average',
       note: '',
     },
     characterB: {
-      label: characterB.trim() || '人物B',
+      label: silhouetteLabelB,
       heightCm: heightB,
       bodyType: 'average',
       note: '',
@@ -204,7 +206,7 @@ export function HeightDifferenceMaker() {
     style: 'anime',
     scene: 'studio',
     relationship: 'hetero',
-  }), [characterA, characterB, heightA, heightB])
+  }), [silhouetteLabelA, silhouetteLabelB, heightA, heightB])
 
   useEffect(() => {
     trackToolEvent('height_difference_tool_view', {
