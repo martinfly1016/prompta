@@ -615,7 +615,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
     faq: [
       {
         q: 'Nano Banana と Pro と 2.1 の違いは？',
-        a: '2026年12月時点の画像生成ガイドでは、Nano Banana はレガシーの Gemini 2.5 Flash Image、Pro は Gemini 3 Pro Image、2.1 は gemini-nano-banana-2.1 で Nano Banana 2 の更新です。2.1 は 2026年10月6日に安定版です。料金は書きません。',
+        a: '2026年12月時点の画像生成ガイドでは、Nano Banana はレガシーの Gemini 2.5 Flash Image、Pro は Gemini 3 Pro Image、2.1 は gemini-nano-banana-2.1 で Nano Banana 2 の更新です。2.1 は 2026年10月6日に安定版です。',
       },
       {
         q: '日本語で書いてよいですか？',

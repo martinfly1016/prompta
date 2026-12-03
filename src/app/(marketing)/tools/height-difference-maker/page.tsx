@@ -11,7 +11,7 @@ const NEGATIVE_LINE = `bad anatomy, bad hands, extra fingers, missing fingers, e
 export const metadata: Metadata = {
   title: TOOL_TITLE,
   description:
-    '二人の身長を入れると、同じ床のシルエットで頭の高さとセンチ差がすぐ見えます。登録不要、無料です。目線の向きは角度の目安として説明し、推しカップルや身長差イラスト用の英語プロンプトをコピーできます。PNGの保存ボタンはありません。',
+    '二人の身長を入れると、同じ床のシルエットで頭の高さとセンチ差がすぐ見える身長差メーカー。登録不要・無料。目線の見え方の目安と、推しカップルや身長差イラスト用の英語プロンプトもコピーできます。',
   alternates: {
     canonical: `${SITE_CONFIG.url}/tools/height-difference-maker`,
   },

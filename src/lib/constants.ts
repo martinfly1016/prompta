@@ -1660,7 +1660,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'nano-banana-prompt-guide',
     title: 'Nano Bananaのプロンプトの書き方｜コツと例文集',
-    description: 'Nano Banana 2.1、Pro、2、2 Liteの違いを2026年12月時点の公式情報で整理し、被写体から文字までの書き方、日本語で書くときの注意、イラストや編集の例文をまとめます。料金と回数は書きません。',
+    description: 'Nano Banana 2.1・Pro・2・2 Liteの違いを2026年12月時点の公式情報で整理し、被写体・構図・光・文字の書き方、日本語で書くときの注意、イラストや写真編集のコピペ例文をまとめます。',
     targetKeyword: 'nano banana プロンプト',
     monthlySearchVolume: 0,
   },
