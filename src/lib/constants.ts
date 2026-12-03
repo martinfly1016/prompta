@@ -620,15 +620,15 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'stable-diffusion-prompt-guide',
-    title: 'Stable Diffusionの呪文・プロンプト書き方【コピペOK】',
-    description: 'Stable Diffusion の呪文（プロンプト）の書き方を基本から解説。順番と区切り方、品質タグ、構図・表情・服装の指定、ネガティブプロンプト、強調の記号と BREAK、LoRA の書き方まで、そのままコピペできる英語の呪文例付き。',
+    title: 'Stable Diffusionプロンプトの書き方｜順番・呪文例【コピペ】',
+    description: 'Stable Diffusionのプロンプトを、被写体から品質までの順番、短いコピペ用テンプレ、重み付け、英語タグで書く理由、表情や背景など目的別のガイドへのリンクまで解説します。成人の肖像と、人物のいない風景の例つき。',
     targetKeyword: 'stable diffusion プロンプト 書き方',
     monthlySearchVolume: 3600,
   },
   {
     slug: 'midjourney-prompt-guide',
-    title: 'Midjourney プロンプトの書き方とコツ',
-    description: 'Midjourneyで思い通りの画像を生成するためのプロンプトテクニック。パラメータ設定からスタイル指定まで。',
+    title: 'Midjourneyプロンプトの書き方｜V8.2対応のコツと例文',
+    description: '2026年12月時点のMidjourney V8.2を基準に、プロンプトの順番、V8.1やV7やNiji 7との違い、主要パラメータ、Edit Model、用途別の例文を公式ドキュメントの範囲で解説します。仕様は変わることがあります。',
     targetKeyword: 'midjourney プロンプト 書き方',
     monthlySearchVolume: 2900,
   },
@@ -704,8 +704,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'gemini-prompt-collection',
-    title: 'Geminiプロンプト集【用途別・無料コピペOK】画像生成・文章作成・SEO・学習活用 50+ 例文',
-    description: 'Google Gemini 2.5 で使えるプロンプトを用途別に 50+ 例文収録。画像生成（Nano Banana）・文章作成・SEO・写真加工・学習・仕事効率化まで、コピペですぐ使える無料テンプレートと Gemini 独自機能の活用法を解説。',
+    title: 'Geminiプロンプト集｜画像生成・文章作成の例文50+',
+    description: 'Geminiの文章作成と画像生成の例文を用途別にまとめました。画像は2026年12月時点のNano Banana 2.1、Pro、2、2 Liteの名前に合わせ、書き方の詳細はNano Bananaのプロンプトガイドへつなげます。',
     targetKeyword: 'gemini プロンプト 一覧',
     monthlySearchVolume: 1300,
   },
@@ -752,7 +752,7 @@ export const GUIDES: Guide[] = [
     slug: 'body-size-difference-prompt-guide',
     title: '体格差プロンプト集｜筋肉量・肩幅・体型差をAI画像生成で描くコピペ例',
     description:
-      '体格差プロンプトの書き方とコピペ例。筋肉質×小柄、巨漢×細身、BL 体格差、ファンタジー体格差を Stable Diffusion・Midjourney・ChatGPT 画像生成向けに解説。',
+      '体格差プロンプトと体格差の英語を解説。size difference、height difference、muscular と petite、肩幅の書き方とコピペ例を、成人の二人向けにまとめます。',
     targetKeyword: '体格差 プロンプト',
     monthlySearchVolume: 2400,
   },
@@ -896,7 +896,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'hand-holding-prompt-guide',
     title: '恋人つなぎ・手をつなぐプロンプト｜指を絡める英語【コピペOK】',
-    description: '恋人つなぎと手をつなぐプロンプトを、指を絡める英語でコピペ。恥じらいのある並び、手を引く、袖をつかむ、背中合わせまで、服を着た大人の二人の書き方を解説します。',
+    description: '恋人繋ぎの英語は interlocked fingers と holding hands with fingers interlaced です。手をつなぐプロンプトを、服を着た大人の二人向けに解説します。',
     targetKeyword: '恋人繋ぎ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1498,8 +1498,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'miko-prompt-guide',
-    title: '巫女のプロンプト｜巫女服と神社の英語',
-    description: '巫女のプロンプトを、白い上衣と赤い袴、千早、足袋と草履、架空の境内や季節、神楽と二人の場面まで解説。袴がスカートになるときと衿の右前の直し方つき。',
+    title: '巫女服のプロンプト｜白衣・緋袴の英語と書き方',
+    description: '巫女服のプロンプトと巫女服の英語を、白い上衣と赤い袴、千早、足袋と草履、架空の境内まで解説。袴がスカートになるときと衿の右前の直し方つき。',
     targetKeyword: '巫女 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1533,8 +1533,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'armor-knight-prompt-guide',
-    title: '鎧・騎士のプロンプト｜西洋甲冑と鎧武者',
-    description: '鎧と騎士のプロンプトを、板金や革や鎖、成人の女性の騎士、甲冑と鎧武者、色と場面まで解説。肩当てが揃わないときと、板が体に溶けるときの直し方つき。',
+    title: '鎧のプロンプト｜騎士・甲冑・鎧武者の英語',
+    description: '鎧のプロンプトを、騎士、甲冑、鎧武者の英語で解説。板金や革や鎖、成人の騎士、色と場面、肩当てが揃わないときの直し方つき。',
     targetKeyword: '鎧 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1554,8 +1554,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'sitting-pose-prompt-guide',
-    title: '座り方のプロンプト一覧｜椅子・正座・あぐら',
-    description: '座り方のプロンプトを、椅子と床、正座とあぐら、斜め座り、膝を抱える形、ベンチに並ぶ成人二人まで解説。体が浮くときと、足が折れるときの直し方、猫の香箱の例つき。',
+    title: '座り方のプロンプト一覧｜あぐら・正座・椅子の英語',
+    description: '座り方のプロンプトを、あぐらと正座の英語、椅子と床、座布団、斜め座り、膝を抱える形まで解説。体が浮くときと、足が折れるときの直し方つき。',
     targetKeyword: '座り方 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1655,6 +1655,13 @@ export const GUIDES: Guide[] = [
     title: 'ツーサイドアップのプロンプト｜英語・ツインテールとの違い',
     description: 'ツーサイドアップのプロンプトを英語でコピペ。two side up とツインテール、ハーフツイン、ハーフアップの違い、結びの高さと残す髪、ツインテールに寄るときの直し方を成人の髪で解説します。',
     targetKeyword: 'ツーサイドアップ プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'nano-banana-prompt-guide',
+    title: 'Nano Bananaのプロンプトの書き方｜コツと例文集',
+    description: 'Nano Banana 2.1・Pro・2・2 Liteの違いを2026年12月時点の公式情報で整理し、被写体・構図・光・文字の書き方、日本語で書くときの注意、イラストや写真編集のコピペ例文をまとめます。',
+    targetKeyword: 'nano banana プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2244,6 +2251,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'two-side-up-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['hairstyle', 'color'],
+  },
+  'nano-banana-prompt-guide': {
+    tools: ['gemini', 'chatgpt'],
+    categories: ['anime', 'camera'],
   },
 }
 

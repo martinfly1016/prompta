@@ -608,7 +608,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 
 <a href="https://help.openai.com/en/articles/11084440-images-in-chatgpt" rel="nofollow noopener" target="_blank" class="text-sky-600 hover:underline">Images in ChatGPT</a> は、作る機能の名前を ChatGPT Images とし、ChatGPT Images 2.6 はより速く、編集のあいだ細部をより保つ、と説明しています。画像の生成は、依頼の複雑さによって数分かかることがある、とも書いています。待ち時間の倍率や、プランごとの枚数は、この記事にはありません。
 
-混雑時やプランによって上限が変わる、と読んでください。このページは、上限をすり抜ける手順を書きません。使えるのは、通知された時刻まで待つ、プランを見直す、別のツールで同じ下書きを試す、の三つです。`,
+混雑時やプランによって上限が変わる、と読んでください。このページは、上限をすり抜ける手順を書きません。使えるのは、通知された時刻まで待つ、プランを見直す、別のツールで同じ下書きを試す、の三つです。文章で画像を頼む Gemini 側の型は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) です。`,
       },
       {
         title: '上限の確認と、リセット',

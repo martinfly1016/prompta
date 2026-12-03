@@ -126,7 +126,7 @@ test.describe('height difference simulator', () => {
     })
 
     await page.goto('/tools/height-difference-maker/simulate')
-    await expect(page).toHaveTitle(/身長差・体格差シミュレーター｜二人の構図を確認/)
+    await expect(page).toHaveTitle(/身長差シミュレーター｜二人の構図をシルエットで確認/)
     await page.getByTestId('height-sim-confirm').click()
     await page.getByTestId('height-sim-file-a').setInputFiles(photoPath)
     await page.getByTestId('height-sim-file-b').setInputFiles(photoPath)
@@ -194,7 +194,15 @@ test.describe('height difference simulator mobile', () => {
 test.describe('existing generation surfaces', () => {
   test('height-difference prompt form and hair-color page still render', async ({ page }) => {
     await page.goto('/tools/height-difference-maker')
-    await expect(page.getByRole('heading', { level: 1 })).toContainText('体格差シミュレーション・身長差メーカー')
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('身長差メーカー（体格差シミュレーション）')
+    await expect(page.getByTestId('height-maker-preview')).toBeVisible()
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 188cm、低い人物 158cm/)
+    await expect(page.getByTestId('height-maker-gap')).toContainText('30cm')
+    await page.getByRole('slider', { name: '低い人物 height' }).fill('140')
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 188cm、低い人物 140cm/)
+    await expect(page.getByTestId('height-maker-gap')).toContainText('48cm')
+    await page.getByRole('button', { name: '入れ替え' }).click()
+    await expect(page.getByTestId('height-sim-stage')).toHaveAttribute('aria-label', /高い人物 140cm、低い人物 188cm/)
     await expect(page.getByRole('heading', { name: 'プロンプト設定' })).toBeVisible()
     await expect(page.getByRole('link', { name: /身長差シミュレーター/ }).first()).toBeVisible()
 

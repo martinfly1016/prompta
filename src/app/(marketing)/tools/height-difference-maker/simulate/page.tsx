@@ -5,7 +5,7 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { HeightDifferenceSimulator } from '@/components/tools/HeightDifferenceSimulator'
 import { HeightDifferenceSimulatorGuide } from '@/components/tools/HeightDifferenceSimulatorGuide'
 
-const PAGE_TITLE = '身長差・体格差シミュレーター｜二人の構図を確認'
+const PAGE_TITLE = '身長差シミュレーター｜二人の構図をシルエットで確認'
 const PAGE_DESCRIPTION =
   '身長差シミュレーターと体格差シミュレーター。二人の頭の位置、肩幅、見上げる目線をシルエットで確認し、身長差メーカーのプロンプトへつなげます。構図の確認はブラウザ上ででき、写真からの生成は1回1ポイントです。'
 

@@ -34,6 +34,8 @@ import { SEO_BATCH_26_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-r'
 import { SEO_BATCH_27_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-s'
 import { SEO_BATCH_28_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-a'
 import { SEO_BATCH_29_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-b'
+import { SEO_BATCH_30_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-c'
+import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { CodeBlock } from '@/components/ui/CodeBlock'
@@ -107,6 +109,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_27_GUIDE_CONTENT,
   ...SEO_BATCH_28_GUIDE_CONTENT,
   ...SEO_BATCH_29_GUIDE_CONTENT,
+  ...SEO_BATCH_30_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -284,6 +287,98 @@ AIは2025年までの学習データに基づいて回答するため、最新�
   'stable-diffusion-prompt-guide': {
     sections: [
       {
+        title: '最短テンプレ（コピペ）',
+        content: `「stable diffusion プロンプト」「プロンプト コピペ」で先に欲しいのは、完成した一文です。下の二つは、成人の肖像と、人のいない風景です。品質の語は二つまでです。多くすると主題が薄れます。モデルによって効き方が違います。2026年12月時点の書き方です。仕様は変わることがあります。
+
+下の品質タグの節は、よく並ぶ語の一覧です。最初の一枚は \`masterpiece\` と \`best quality\` までにし、足りないときだけ足します。重みは \`(word:1.2)\` のように、強調したい語を一つだけ上げます。1.2 は起点であり、公式の正解ではありません。
+
+**成人の肖像**
+
+\`\`\`
+1 adult woman, adult, black hair, white blouse, long skirt,
+standing, upper body, looking at viewer, plain wall, soft daylight,
+masterpiece, best quality
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_AGE}, bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, blurry, lowres, text, watermark
+\`\`\`
+
+**風景。人は入れない**
+
+\`\`\`
+quiet lakeside, pine trees, morning mist, no humans,
+wide view, soft daylight, masterpiece, best quality
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_AGE}, people, person, text, watermark, blurry, lowres
+\`\`\`
+
+自然文で頼むときは、同じ内容を文章にします。タグと文章を一つの欄に混ぜません。
+
+\`\`\`
+架空の成人の女性が一人。黒い髪、閉じた白いブラウスと長いスカート。
+胸から上、無地の壁、柔らかい昼の光。文字は入れない。
+\`\`\``,
+      },
+      {
+        title: 'プロンプトの順番',
+        content: `検索でよく見る順番は、被写体、外見と服、ポーズ、構図、背景、光、画風、品質、です。前にある語が残りやすいモデルが多いので、今日強調したい層だけを被写体の直後へ移します。全部を先頭にすると、どれが効いたのかが残りません。
+
+このページのうしろの節には、品質やスタイルを前に置く書き方も残しています。最初の一枚は下の表で出し、通らなかった層だけを前へ動かします。モデルによって効き方が違います。
+
+| 順 | 層 | 書くこと |
+|---|---|---|
+| 1 | 被写体 | 成人の人数、または no humans |
+| 2 | 外見・服 | 髪、閉じた服。一つずつ |
+| 3 | ポーズ | 立つ、座る、の一つ |
+| 4 | 構図 | 全身、胸から上、向き |
+| 5 | 背景 | 場所を一つ |
+| 6 | 光 | 昼、窓、の一つ |
+| 7 | 画風 | アニメか写真かの一つ |
+| 8 | 品質 | 二つまで。後ろでよい |
+
+被写体を飛ばして品質から書くと、顔のない高精細な模様になることがあります。風景の日は、被写体の行を \`no humans\` にします。人の人数を空欄にすると、端に人が出ます。`,
+      },
+      {
+        title: '日本語で書けるか',
+        content: `SD1.5 と SDXL の系は、英語のタグを前提に作られたモデルが多いです。日本語の文をそのまま貼ると、文字が絵の中に出るか、無視されることがあります。成功率の数字は書きません。このページのコピペは英語のタグです。
+
+日本語に対応するモデルや、翻訳の拡張は、配布元の説明がモデルごとに違います。名前を挙げて「日本語が通る」とは書きません。使うモデルの説明を読み、英語タグと書いてあれば英語に戻してください。説明が無いときは、英語の短いタグで一枚出してから、日本語の一行だけを足して比べます。両方を長く混ぜた枚は、どちらが効いたのかが残りません。
+
+ChatGPT や Gemini に訳させるときは、成人であることを残すよう頼んでから、返ってきたタグに年齢を下げる語が無いかを見ます。`,
+      },
+      {
+        title: '目的別プロンプト例',
+        content: `細部は、専用のページへ分けます。このページに全部のタグを貼ると、順番の型が消えます。
+
+| 直したいもの | ページ |
+|---|---|
+| 表情 | [表情プロンプト](/guides/stable-diffusion-expression-prompt) |
+| 背景 | [背景プロンプト](/guides/background-prompt-guide) |
+| ポーズ | [ポーズプロンプト](/guides/stable-diffusion-pose-prompt) |
+| 目 | [目・瞳のプロンプト](/guides/eye-prompt-guide) |
+| 体型 | [体型プロンプト](/guides/body-type-prompt-guide) |
+| 髪型 | [髪型プロンプト](/guides/hairstyle-prompt-guide) |
+| 入れないもの | [ネガティブプロンプト](/guides/negative-prompt-guide) |
+| 品質の語 | [品質タグ一覧](/guides/quality-tags-prompt-guide) |
+
+表情を足す日は、被写体と服を固定して、\`smile\` か \`serious\` の一つだけを足します。背景を足す日は、場所を一つにします。目の色は、顔が三枚同じに見えてから一つです。体型と髪型を同じ日に両方強くすると、別人になります。`,
+      },
+      {
+        title: 'プロンプトの保存・管理',
+        content: `通った文は、テキストファイルに、変えた語を一行メモして保存します。画像だけを残すと、次の日に同じ文を再現できません。
+
+AUTOMATIC1111 系の WebUI には PNG Info タブがあり、生成した PNG を置くと、埋め込まれたプロンプトを読み戻せることがあります。Forge も同じ系統の画面です。タブの名前は版で変わることがあるので、見当たらなければ、テキストファイルへ同じ文を保存してください。ComfyUI はノードのJSONが記録になることがあり、PNG Info と同じタブがある、とは書きません。
+
+保存するときに、正向と負向を別の欄のまま残します。一つのファイルに混ぜると、次に貼る欄を間違えます。負向には年齢の語を残します。`,
+      },
+      {
         title: 'Stable Diffusionのプロンプト基礎 — 仕組みと書き方',
         content: `Stable Diffusion（SD）のプロンプトは、生成したい画像の特徴を英語のキーワードで記述する「呪文」形式です。文章ではなくカンマ（,）区切りのキーワード列で、AIに「何を、どんなスタイルで、どんな品質で描いてほしいか」を伝えます。
 
@@ -303,7 +398,7 @@ ChatGPT や Claude のような文章生成AIとは違い、SDは「自然な日
         title: '基本構文 — プロンプトを構成する 8 つの要素',
         content: `効果的な Stable Diffusion プロンプトは以下 8 つの要素から構成されます：
 
-1. **主題 (Subject)** — 描きたい中心人物・物体（例：\`young woman\`, \`samurai\`, \`cat\`）
+1. **主題 (Subject)** — 描きたい中心人物・物体（例：\`1 adult woman\`, \`samurai\`, \`cat\`）
 2. **スタイル (Style)** — アートスタイル指定（例：\`photorealistic\`, \`anime style\`, \`oil painting\`, \`watercolor\`）
 3. **品質タグ (Quality)** — 品質向上ワード（例：\`masterpiece\`, \`best quality\`, \`ultra-detailed\`, \`8k\`）
 4. **構図 (Composition)** — カメラアングル・距離（例：\`portrait\`, \`full body\`, \`from above\`, \`close-up\`）
@@ -316,7 +411,7 @@ ChatGPT や Claude のような文章生成AIとは違い、SDは「自然な日
 
 実際のプロンプト例（人物・全身ポートレート）：
 
-\`young japanese woman, anime style, (masterpiece:1.3), (best quality:1.4), full body shot, soft natural lighting, traditional shrine background, long black hair, red kimono, gentle smile, serene atmosphere\``,
+\`1 adult woman, adult, japanese, anime style, (masterpiece:1.3), (best quality:1.4), full body shot, soft natural lighting, shrine background, long black hair, red kimono, gentle smile, serene atmosphere\``,
       },
       {
         title: '品質タグの使い方 — 高品質な生成結果のためのキーワード',
@@ -443,7 +538,7 @@ prompta.jp で公開している Stable Diffusion プロンプトは <a href="/t
 
 **実例プロンプト（ロング・編み込み）：**
 
-\`young woman, (masterpiece:1.2), (best quality:1.4), portrait, long braided hair, blonde hair, hime bangs, gentle smile, soft lighting, sharp focus\`
+\`1 adult woman, adult, (masterpiece:1.2), (best quality:1.4), portrait, long braided hair, blonde hair, hime bangs, gentle smile, soft lighting, sharp focus\`
 
 より多くの髪型サンプルは <a href="/prompts/hairstyle" class="text-sky-600 hover:underline">/prompts/hairstyle</a> で公開中。日本人モデル向け詳細は <a href="/guides/hairstyle-prompt-guide" class="text-sky-600 hover:underline">髪型プロンプト完全ガイド</a> を参照してください。`,
       },
@@ -614,7 +709,7 @@ prompta.jp の <a href="/prompts/camera" class="text-sky-600 hover:underline">/p
 
 **実例（黄金時刻・ポートレート）：**
 
-\`young woman portrait, (masterpiece:1.3), golden hour lighting, soft warm tones, rim light from behind, cinematic depth of field, dreamy atmosphere\``,
+\`1 adult woman, adult, portrait, (masterpiece:1.3), golden hour lighting, soft warm tones, rim light from behind, cinematic depth of field\``,
       },
       {
         title: 'ネガティブプロンプト完全版 — 品質と意図ズレを防ぐ',
@@ -765,46 +860,6 @@ prompta.jp の <a href="/prompts/camera" class="text-sky-600 hover:underline">/p
       { q: 'プロンプトの順序は本当に大事ですか？', a: 'はい。SD は前方のキーワードに強い重みを置きます。同じ単語でも「woman, red hair」と「red hair, woman」では結果が異なります。主題 → スタイル → 品質 → 構図 → 詳細の順が定石。重み付け「(word:1.3)」で順序を覆すこともできますが、本質的には順序設計が先決です。' },
       { q: 'おすすめの SD モデル（チェックポイント）は？', a: '用途別に分かれます。(1) リアル系：Realistic Vision V6.0 / Juggernaut XL / epiCRealism。(2) アニメ系：Anything V5 / Counterfeit V3 / MeinaMix。(3) ファンタジー：Dreamshaper / Deliberate。SDXL 系を使う場合は SDXL Base 1.0 + Refiner の組み合わせが標準。モデル選びでプロンプトの書き方も変わる点に注意。' },
       { q: 'Stable Diffusion を無料で試せますか？', a: 'はい。ローカル PC（NVIDIA GPU 推奨、VRAM 6GB 以上）で AUTOMATIC1111 や ComfyUI を無料インストール可能。クラウドなら Google Colab（無料枠あり）、Civitai（オンライン生成あり）、Hugging Face Spaces（一部無料）が選択肢。商用利用したい場合は各モデルライセンス確認が必要。prompta.jp のプロンプト集は全て無料でコピペ可能です。' },
-    ],
-  },
-  'midjourney-prompt-guide': {
-    sections: [
-      {
-        title: 'Midjourneyプロンプトの基本',
-        content: `Midjourneyは、Discordベースの画像生成AIツールです。プロンプトは自然な英語の文章で記述でき、Stable Diffusionよりも直感的に使えます。Web 版の始め方、無料トライアルの有無、パラメータの位置は [Midjourneyの使い方](/guides/midjourney-how-to-guide) にまとめ、このページはプロンプトの書き方を担当します。
-
-基本構文：\`/imagine prompt: [画像の説明] --[パラメータ]\`
-
-Midjourneyの特徴は、アーティスティックな解釈力にあります。シンプルなプロンプトでも、独特の美しいスタイルで画像が生成されます。`,
-      },
-      {
-        title: '主要パラメータ',
-        content: `Midjourneyでは、パラメータを使って生成結果を細かく制御できます：
-
-- **--ar** — アスペクト比（例: --ar 16:9, --ar 2:3）
-- **--v** — バージョン指定（例: --v 6）
-- **--s** — スタイライゼーション（0-1000、高いほどアーティスティック）
-- **--q** — 品質（.25, .5, 1）
-- **--niji** — アニメ風スタイル用のモデル
-- **--no** — 特定要素の除外（例: --no text）`,
-      },
-      {
-        title: '✨ 関連プロンプト集 — Midjourney 実例',
-        content: `本ガイドの Midjourney プロンプト記法を使った実例集。背景・キャラ・カラー・ファッションなど主要ジャンルを網羅。
-
-- [ネオン未来都市 - 背景プロンプト](/prompt/neon-futuristic-cityscape-aerial)
-- [黒白メイド - コスプレプロンプト](/prompt/maid-costume-3d-render)
-- [グリーン肌キャラクター カラー表現](/prompt/green-skin-character-colorful-hat)
-- [青黄トカゲ・王族キャラ](/prompt/royal-creature-blue-yellow-mj)
-- [オレンジジャケット・サイバーパンク街](/prompt/cyberpunk-street-jacket-mj)
-- [花髪・水彩画風 大人の女性ポートレート](/prompt/flower-hair-watercolor-girl-mj)
-- [白と金のドレス赤髪女性ポートレート](/prompt/white-gold-dress-red-haired-portrait)
-
-→ [Midjourney 全プロンプト集](/tools/midjourney)`,
-      },
-    ],
-    faq: [
-      { q: 'Midjourneyは無料で使えますか？', a: 'Midjourneyは有料サブスクリプション制です。月額プランに加入することで、一定数の画像を生成できます。' },
     ],
   },
   'chatgpt-prompt-techniques': {
@@ -2959,20 +3014,22 @@ AIモデルは数ヶ月ごとに新バージョンが出ます（GPT-4 → GPT-4
   'gemini-prompt-collection': {
     sections: [
       {
-        title: 'Gemini 2.5 とは — Pro / Flash / Nano Banana の使い分け',
-        content: `**Google Gemini 2.5** は Google が 2024 年末から 2026 年にかけて段階的にリリースした最新世代のマルチモーダル AI モデル群です。テキスト・画像・動画・音声を統合的に処理でき、最大 1M トークンの長文対応と画像生成・編集機能を併せ持つのが特徴。ChatGPT・Claude と並ぶ第三の選択肢として急速に普及しています。
+        title: '画像モデルの名前 — Nano Banana 2.1 と Pro',
+        content: `画像の書き方は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) が先です。このページは、文章作成と、用途別の例文の置き場です。2026年12月時点の公式の画像生成ガイドでは、呼び方が次のように分かれています。料金と回数は書きません。仕様は変わることがあります。
 
-**3 つのバリエーションを使い分けるのが効率化のコツ**:
+| 呼び方 | 公式の対応 |
+|---|---|
+| Nano Banana | レガシーの Gemini 2.5 Flash Image |
+| Nano Banana Pro | Gemini 3 Pro Image。複雑な指示と文字に Thinking を使う、とガイドが書く |
+| Nano Banana 2 | Gemini 3.1 Flash Image。2.1 への移行が案内されている |
+| Nano Banana 2 Lite | Gemini 3.1 Flash Lite Image。複数参照や連続編集には最適化していない、とガイドが書く |
+| Nano Banana 2.1 | gemini-nano-banana-2.1。2026年10月6日に安定版。出力は 1K、2K、4K |
 
-1. **Gemini 2.5 Pro** — 最高精度モデル。複雑な推論・長文の精緻な分析・コード生成に最適。レスポンス時間は長めだが品質重視の場面で。
-2. **Gemini 2.5 Flash** — 高速・低コストモデル。日常的な質問・要約・翻訳・短いコード生成に最適。Pro の 3-5 倍速い。
-3. **Gemini 2.5 Flash Image（通称 Nano Banana）** — 画像生成・編集専用モデル。アップロード写真の編集（背景置換・髪色変更・着せ替え）と新規画像生成の両方に対応。ChatGPT 画像生成・DALL-E 3 と並ぶ実用ツール。
-
-本ガイドで紹介するプロンプトは、用途に応じてこの 3 モデルを選んで使い分けることを前提に構成しています。プロンプトの「型」は ChatGPT・Claude と共通ですが、Gemini 特有の効果的な書き方も後半で解説します。`,
+日付、参照枚数、Thinking の段階、限界は、Nano Banana のページに公式の範囲でまとめています。このページのうしろの節に古い呼び方が残っていても、画像を出す日はそちらの表で読み替えてください。文章の型は、このページのまま使えます。`,
       },
       {
         title: '画像生成プロンプト集（Nano Banana 用）— 10 例文',
-        content: `Gemini 2.5 Flash Image（Nano Banana）の画像生成・編集プロンプトは、ChatGPT 画像生成と異なり**英語の自然文**で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。同じオリジナルキャラの設定画を文章で頼むときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
+        content: `画像モデルの現在の名前と、残す点の書き方は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) です。ここから下は、用途別の例文です。説明文で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。同じオリジナルキャラの設定画を文章で頼むときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
 
 **人物・キャラ系**:
 
@@ -3136,11 +3193,11 @@ AIモデルは数ヶ月ごとに新バージョンが出ます（GPT-4 → GPT-4
     ],
     faq: [
       { q: 'Gemini プロンプトの書き方は ChatGPT と違いますか？', a: '基本テクニック（具体性・ロール設定・例示・出力フォーマット指定）は ChatGPT・Claude と共通です。ただし Gemini 特有のコツとして (1) 長文の Markdown 整形が得意なので「Markdown 形式で出力」を明示、(2) マルチモーダル（画像+テキスト同時入力）に強いので画像と質問を組み合わせるプロンプトを使う、(3) 最大 1M トークン対応なので長大な PDF や複数文書を一度に渡せる、の 3 点を意識すると Gemini の強みを引き出せます。' },
-      { q: 'Gemini 2.5 Flash と Pro の違いは？', a: 'Flash は高速・低コスト（Pro の 3-5 倍速）で、日常的な質問・要約・翻訳・短文生成に最適。Pro は最高精度で、複雑な推論・長文の精緻な分析・コード生成・専門領域に適しています。料金は Flash が大幅に安いので、簡単なタスクは Flash、品質が重要な場合のみ Pro を使うのが効率的。Gemini API なら同じプロンプトでモデル名だけ切り替えて両者の出力を比較できます。' },
-      { q: 'Nano Banana（Gemini 2.5 Flash Image）とは？', a: '通称「Nano Banana」は Gemini 2.5 Flash Image の俗称で、Google の画像生成・編集専用モデルです。アップロード写真の編集（背景置換・髪色変更・着せ替え・年代変換）と新規画像生成の両方に対応。ChatGPT 画像生成・DALL-E 3 と並ぶ実用ツールで、特に**人物の識別保持（identity preservation）**が強み。当サイトの [パーソナルカラー診断 AI](/tools/personal-color-analysis) と [似合う髪色診断 AI](/tools/hair-color-diagnosis) はこのモデルで Before/After を生成しています。' },
+      { q: 'Gemini の Flash と Pro の違いは？', a: '文章のモデル名は版で変わります。2026年12月時点の画像では、Nano Banana Pro が Gemini 3 Pro Image、Nano Banana 2.1 が gemini-nano-banana-2.1 です。速度の倍率と料金は書きません。画像の書き方は Nano Bananaのプロンプトガイドを先に読んでください。' },
+      { q: 'Nano Banana とは？', a: '2026年12月時点の公式では、レガシーの Nano Banana が Gemini 2.5 Flash Image、現行の更新が Nano Banana 2.1 です。名前の表、参照枚数、文字が崩れるときの直し方は Nano Bananaのプロンプトガイドにまとめています。' },
       { q: 'ChatGPT のプロンプトを Gemini にそのまま使えますか？', a: '基本的に使えますが、最大限の精度を引き出したい場合は微調整がおすすめ。ChatGPT 用プロンプトの「You are...」ロール設定はそのまま機能しますが、Gemini ではより自然な日本語の指示（「あなたは…の専門家です」）と Markdown 出力指定の組み合わせがベスト。Claude 用の XML タグ（\`<context>\` \`<task>\`）は Gemini では効果が薄く、代わりに Markdown 見出しで構造化するのが効率的です。' },
-      { q: 'Gemini プロンプトの料金は？', a: 'Gemini の利用方法は (1) Web UI（gemini.google.com）が無料、(2) Google One AI Premium が月額 2,900 円で Gemini Advanced（Gemini 2.5 Pro 利用可）、(3) Gemini API が従量課金（Flash $0.075/1M tokens、Pro $1.25/1M tokens 程度）の 3 通り。個人利用なら Web UI で十分、ビジネス用途で大量利用するなら API、画像生成を多用するなら Gemini Advanced がコスパ最適です。' },
-      { q: 'Gemini と Stable Diffusion / Midjourney の使い分けは？', a: 'Gemini 2.5 Flash Image（Nano Banana）は**既存写真の編集**（背景置換・髪色変更・着せ替え）に特に強く、ChatGPT 画像生成と並ぶトップクラス。Stable Diffusion は**ゼロから画像を生成**する用途で、ネガティブプロンプトや ControlNet で細かい制御が効きます。Midjourney は**芸術性・スタイル統一**が突出していて、コンセプトアートやファッション撮影風の画像に最適。用途別に使い分けるのが効率的で、当サイトでも [/tools/gemini](/tools/gemini) と [/tools/stable-diffusion](/tools/stable-diffusion) [/tools/midjourney](/tools/midjourney) の各専用プロンプト集を公開しています。' },
+      { q: 'Gemini プロンプトの料金は？', a: '料金と回数は公式の料金ページと各アプリの表示が変わるので、このページには金額を書きません。書き方だけを扱います。' },
+      { q: 'Gemini と Stable Diffusion / Midjourney の使い分けは？', a: '画像のモデル名は Nano Bananaのプロンプトガイドが2026年12月時点の公式名でまとめています。Gemini 側は説明文で残す点を先に書きます。Stable Diffusion はタグと負向と ControlNet で細かく制御します。Midjourney は文の末尾のパラメータで版と比率を指定します。用途で分けてください。' },
     ],
   },
 
@@ -4040,6 +4097,24 @@ Use anime illustration style with a warm school gate background.
   },
   'body-size-difference-prompt-guide': {
     sections: [
+      {
+        title: '体格差は英語で？',
+        content: `「体格差 英語」で先に欲しいのは、縦の差と、横や筋肉の差を、別の英語にすることです。一つに混ぜると、背の高さと肩幅が平均になります。下の語は自然な英語で、公式タグとしては断定しません。モデルによって効き方が違います。俗語の一覧は置きません。
+
+| 日本語 | 英語 | 使いどころ |
+|---|---|---|
+| 体格差 | \`size difference\` | 大きさの差の入口。縦か横かは次の語 |
+| 体の大きさの差 | \`body size difference\` | 肩や胴の量を分けたいとき |
+| 身長差 | \`height difference\` | 頭の高さだけを分けたいとき |
+| 体格の差 | \`difference in build\` | 筋肉や骨格を文で書くとき |
+| 筋肉質 | \`muscular\` | 一方をがっしりさせたいとき |
+| 小柄 | \`petite\` | 成人の小柄。人数の \`adult\` とセット |
+| 細身 | \`slender\` | 細い輪郭。\`petite\` と両方強くしない |
+| 広い肩 | \`broad shoulders\` | がっしりの側 |
+| 狭い肩 | \`narrow shoulders\` | 細身の側 |
+
+高い側に muscular と broad shoulders、低い側に slender か petite を一つ、と分けます。両方に muscular を書くと、差が消えます。縦のセンチとシルエットは [身長差メーカー](/tools/height-difference-maker) で見てから、この表の語を一つ足してください。`,
+      },
       {
         title: '体格差プロンプトとは',
         content: `<a href="/tools/height-difference-maker" class="text-sky-600 hover:underline">体格差シミュレーション（身長差メーカー）</a> で、肩幅や身長の差をプロンプトにできます。頭の線は <a href="/tools/height-difference-maker/simulate" class="text-sky-600 hover:underline">身長差シミュレーター</a> で見てから文にしてください。**体格差プロンプト** は、身長だけでなく肩幅、筋肉量、骨格、横幅、全体ボリュームの差を AI 画像生成で出すための書き方です。身長差が「縦の差」なら、体格差は「縦 + 横 + 筋肉量の差」です。筋肉質・マッチョ単体の呪文は <a href="/guides/muscular-prompt-guide" class="text-sky-600 hover:underline">筋肉質プロンプト</a> です。筋肉の強さそのものは <a href="/guides/muscular-prompt-guide" class="text-sky-600 hover:underline">筋肉質・マッチョプロンプト</a> で段階に分けています。

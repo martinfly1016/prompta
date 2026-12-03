@@ -650,6 +650,71 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, text
 \`sitting\` だけだと、椅子があるのか床なのかが残りません。場所を一つ、足の形を一つ、手の位置を一つ、までにしてください。`,
       },
       {
+        title: 'あぐらのプロンプト（英語）',
+        content: `「あぐら プロンプト」は、床の上で両足を前で組む形です。英語は sitting cross-legged と、crossed legs on floor です。椅子の上で足を組む \`crossed legs\` とはファイルを分けます。古い一覧では indian style と書かれていることがあります。国の名前に座り方を結びつけた古い呼び方なので、新しく書くときは使いません。sitting cross-legged を優先します。
+
+場所は一つです。床なら \`sitting on floor\`、座布団なら floor cushion と自然な英語を一つ、キャンプなら camping mat を一つ。三つを同じ強さにすると、家具が平均になります。正座は別の形です。英語は \`seiza\` と、kneeling です。kneeling だけだと片膝になることがあるので、正座の日は \`seiza\` を先にします。公式タグとしては断定しません。モデルによって効き方が違います。
+
+**床のあぐら。成人**
+
+\`\`\`
+1 adult woman, adult, sitting on floor, sitting cross-legged,
+white blouse, long skirt, hands on lap, full body, eye level,
+simple room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**座布団の上**
+
+\`\`\`
+1 adult man, adult, sitting cross-legged, floor cushion,
+shirt, trousers, hands on knees, full body, simple room
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**キャンプの敷物**
+
+\`\`\`
+1 adult woman, adult, sitting cross-legged, camping mat,
+knit sweater, long skirt, outdoor, soft daylight, full body
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**正座**
+
+\`\`\`
+1 adult man, adult, seiza, kneeling, tatami,
+shirt, trousers, hands on lap, full body, simple room
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, crossed legs
+\`\`\`
+
+あぐらのファイルに \`seiza\` を残さないでください。足が両方の形を取ろうとして増えます。`,
+      },
+      {
         title: '椅子、床、正座、あぐら',
         content: `場所と足の形は、別の行です。椅子に座ることと、足を組むことと、床にあぐらをかくことを同じ強さにすると、家具の中に足が溶けます。
 

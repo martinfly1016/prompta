@@ -1465,6 +1465,8 @@ photorealistic
 | LoRA を自分で作る | [LoRA学習のやり方](/guides/lora-training-guide) |
 | ChatGPT の画像と上限 | [ChatGPTの画像生成](/guides/chatgpt-image-generation-guide) |
 | Midjourney の Web での始め方 | [Midjourneyの使い方](/guides/midjourney-how-to-guide) |
+| Midjourney のプロンプトの順番 | [Midjourneyプロンプト](/guides/midjourney-prompt-guide) |
+| Nano Banana の説明文 | [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) |
 | ノードの導入と基本のつなぎ | [ComfyUIの使い方](/guides/comfyui-guide) |
 | ComfyUI Manager | [ComfyUI Managerの使い方](/guides/comfyui-manager-guide) |
 | A1111 の WebUI と日本語化 | [Stable Diffusion WebUIの使い方](/guides/stable-diffusion-webui-guide) |
