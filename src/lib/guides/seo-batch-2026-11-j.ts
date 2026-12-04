@@ -966,7 +966,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, letters, text
         title: "コートは種類を一つに決める",
         content: `「コート プロンプト」「ロングコート プロンプト」で探しているのは、コートの種類と、前の開閉と、肩に掛ける着方と、風です。検索では、ロング、ファー、ダッフル、肩掛け、モッズ、ダウン、フード、閉じたコートが一緒に出ます。トレンチ、ピーコート、細身の長いコートも、同じ依頼の中に入ります。
 
-このページは、大人の外着としてのコートを担当します。裏毛のパーカーは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、雪の降り方や積もり方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、ファンタジーのマントは [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、ローブとマントの形は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。役割は一行で分けます。マントのページは職業の衣装、このページは現代のコートです。服の全体は [服装プロンプト一覧](/guides/clothing-prompt-guide)、コートを含まない普段着は [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。コートと一緒に履くブーツや冬の靴の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。このページは、コートの形を担当します。
+雨の日にスーツの上へ羽織る書き方は [スーツのプロンプト](/guides/suit-prompt-guide) です。このページは、大人の外着としてのコートを担当します。裏毛のパーカーは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、雪の降り方や積もり方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、ファンタジーのマントは [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、ローブとマントの形は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。役割は一行で分けます。マントのページは職業の衣装、このページは現代のコートです。服の全体は [服装プロンプト一覧](/guides/clothing-prompt-guide)、コートを含まない普段着は [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。コートと一緒に履くブーツや冬の靴の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。このページは、コートの形を担当します。
 
 人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。コートの下は、タートルネック、セーター、シャツ、スラックス、ロングスカート、ブーツのように、閉じた服で手足を覆います。コートだけの平置きには人数を書きません。実在の人物、作品名、胸の印は書きません。
 

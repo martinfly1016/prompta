@@ -29,7 +29,7 @@ export const SEO_BATCH_9_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 比較するときは、髪と服と背景を固定して、目線の語だけを差し替えます。表情まで同時に動かすと、目が合ったのか口が動いたのかが残りません。モデルによって効きが弱いことがあります。そのときは目線の語を人数の近くへ戻し、背景の名詞を一つ減らしてください。
 
-組み合わせは、プロンプトを書く前に四つだけメモします。顔は正面か斜めか後ろか。目はカメラか、窓か、相手か。カメラは目の高さか、上か、下か。表情は笑顔か、真剣か、無いか。顔が正面で目がカメラなら \`facing viewer, looking at viewer\` で足ります。顔が正面で目が窓なら \`facing viewer, looking away\` です。顔が斜めで目がカメラなら、three-quarter view を自然な英語で書き、\`looking at viewer\` を一つ足します。顔が後ろで目がカメラなら \`from behind, looking back\` です。メモにない層のタグは正向へ足しません。足したまま重みだけを上げると、首が平均の角度に戻って、どの層を直したのかが消えます。服の色を同じ日に変えないでください。目線が安定した枚を別名で保存し、次の日はそのファイルから一語だけ動かします。
+組み合わせは、プロンプトを書く前に四つだけメモします。顔は正面か斜めか後ろか。目はカメラか、窓か、相手か。カメラは目の高さか、上か、下か。表情は笑顔か、真剣か、無いか。顔が正面で目がカメラなら \`facing viewer, looking at viewer\` で足ります。顔が正面で目が窓なら \`facing viewer, looking away\` です。顔が斜めで目がカメラなら、three-quarter view を自然な英語で書き、\`looking at viewer\` を一つ足します。顔が後ろで目がカメラなら \`from behind, looking back\` です。背中側の向きと、顔を見せない後ろ姿は [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。このページは、その顔の上の黒目だけを担当します。メモにない層のタグは正向へ足しません。足したまま重みだけを上げると、首が平均の角度に戻って、どの層を直したのかが消えます。服の色を同じ日に変えないでください。目線が安定した枚を別名で保存し、次の日はそのファイルから一語だけ動かします。
 
 公開作例は [落ち着いた視線のポートレート](/prompt/neutral-v-neck-casual-gaze) と [明るい髪の肖像](/prompt/blonde-wavy-hair-portrait-gaze) です。タグの並びの入口は [カメラ](/tag/カメラ) です。
 
@@ -1513,7 +1513,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | カメラ目線 | \`looking at viewer\` |
 | 目をそらす | \`looking away\` |
 
-詳しくは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、[見下ろす構図](/guides/high-angle-prompt-guide)、[下からのアングル](/guides/low-angle-prompt-guide)、[目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide)、[二人構図](/guides/two-person-composition-prompt-guide)、[縦横のプロンプト](/guides/image-aspect-ratio-916-prompt-guide)、[カメラのプロンプト](/guides/camera-lens-prompt-guide) です。二人の身長差を絵の配置で見せるときは [身長差イラストの構図](/guides/height-difference-illustration-composition-guide) です。
+詳しくは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、[後ろ姿のプロンプト](/guides/back-view-prompt-guide)、[見下ろす構図](/guides/high-angle-prompt-guide)、[下からのアングル](/guides/low-angle-prompt-guide)、[目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide)、[二人構図](/guides/two-person-composition-prompt-guide)、[縦横のプロンプト](/guides/image-aspect-ratio-916-prompt-guide)、[カメラのプロンプト](/guides/camera-lens-prompt-guide) です。二人の身長差を絵の配置で見せるときは [身長差イラストの構図](/guides/height-difference-illustration-composition-guide) です。
 
 \`\`\`
 1 adult woman, adult, full body, facing viewer, looking at viewer,
@@ -1628,7 +1628,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | メイド | \`maid outfit\`, long dress |
 | 鎧 | \`armor\` |
 
-詳しくは [服装プロンプト一覧](/guides/clothing-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[メイド服](/guides/maid-outfit-prompt-guide)、[スーツ・白衣](/guides/suit-lab-coat-prompt-guide)、[ナース服のプロンプト](/guides/nurse-uniform-prompt-guide)、[巫女のプロンプト](/guides/miko-prompt-guide)、[着物](/guides/kimono-prompt-guide)、[ドレス](/guides/dress-prompt-guide)、[ウェディングのプロンプト](/guides/wedding-prompt-guide)、[ファンタジー衣装](/guides/fantasy-outfit-prompt-guide)、[ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、[鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、[アクセサリー](/guides/accessory-prompt-guide)、[ネックレスのプロンプト](/guides/necklace-prompt-guide)、[眼鏡・メガネ](/guides/glasses-prompt-guide)、[花のプロンプト](/guides/flower-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide) です。
+詳しくは [服装プロンプト一覧](/guides/clothing-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[メイド服](/guides/maid-outfit-prompt-guide)、[スーツのプロンプト](/guides/suit-prompt-guide)、[スーツ・白衣](/guides/suit-lab-coat-prompt-guide)、[ナース服のプロンプト](/guides/nurse-uniform-prompt-guide)、[巫女のプロンプト](/guides/miko-prompt-guide)、[着物](/guides/kimono-prompt-guide)、[ドレス](/guides/dress-prompt-guide)、[ウェディングのプロンプト](/guides/wedding-prompt-guide)、[ファンタジー衣装](/guides/fantasy-outfit-prompt-guide)、[ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、[鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、[アクセサリー](/guides/accessory-prompt-guide)、[ネックレスのプロンプト](/guides/necklace-prompt-guide)、[眼鏡・メガネ](/guides/glasses-prompt-guide)、[花のプロンプト](/guides/flower-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide) です。
 
 \`\`\`
 1 adult woman, adult, white blouse, cardigan, long skirt,

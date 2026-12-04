@@ -718,7 +718,7 @@ school uniform, short skirt, short hair, blonde hair
       },
       {
         title: '三つ編みを見せる構図',
-        content: `正面で \`single braid\` を書くと、編み目が胸の前に垂れて、服の模様と混ざります。横は from side、後ろは from behind、振り返りは looking back と自然な英語で書きます。上半身で足りるのは、頭の編み目を見せるときだけです。毛先まで見せるなら full body にします。
+        content: `正面で \`single braid\` を書くと、編み目が胸の前に垂れて、服の模様と混ざります。横は from side、後ろは from behind、振り返りは looking back と自然な英語で書きます。後ろ姿の向きそのものは [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。着物の帯と一緒に編む日は [着物・浴衣のプロンプト](/guides/kimono-prompt-guide) です。上半身で足りるのは、頭の編み目を見せるときだけです。毛先まで見せるなら full body にします。
 
 姿勢の語の置き方は [ポーズプロンプト](/guides/stable-diffusion-pose-prompt) です。腕を組むなど、髪と手が重なる姿勢は、編み目が確認できてから足します。
 
@@ -1123,24 +1123,62 @@ school uniform, short skirt, dress
 パーツを増やすときはコスプレのページを見て、このページの帯と履物の節と混ぜすぎないでください。`,
       },
       {
-        title: '浴衣と夏祭り',
-        content: `浴衣は \`yukata\` です。帯は \`obi\`、履物は \`geta\` です。下駄を草履にすると礼装に寄るので、夏祭りでは \`geta\` を残します。柄は \`floral print\` を一つ。柄の名前を三つまでは足しません。
+        title: '浴衣のプロンプト（英語・柄・帯）',
+        content: `浴衣は \`yukata\`、着物は \`kimono\` です。英語で説明するときは yukata と書きます。\`kimono\` のまま夏祭りを足すと、袖が礼装の長さに寄ります。種類は一つにしてください。帯は \`obi\`、背中側の結びは obi bow at the back と自然な英語で一つ。履物は \`geta\` です。下駄を草履にすると礼装に寄るので、夏祭りでは \`geta\` を残します。モデルによって効き方が違います。公式タグとしては断定しません。
 
-場所は、自然な英語で paper lantern と fireworks のどちらか一方です。両方を強くすると、夜空と屋台の看板が一つの模様になります。文字はネガティブの \`text\` で抑えます。人物は成人です。
+柄は一つです。朝顔は morning glory pattern、金魚は goldfish pattern、縞は striped pattern、桜は cherry blossom pattern、と自然な英語で書きます。三つを同じ強さにすると、布が平均の花模様になります。\`floral print\` は、柄の名前をまだ決めない日の一手です。名前を足した日は、\`floral print\` を外してください。
+
+小物も一つです。巾着は drawstring bag、うちわは \`uchiwa\` か paper fan、と自然な英語です。両方を強くすると、手が二つの道具を持ちます。手に持たせる日は holding を一つ。帯と履物が三枚そろってから足します。
+
+場所は一つです。夏祭りは summer festival、提灯は paper lantern、花火は fireworks、縁側は wooden engawa、と自然な英語です。花火と提灯を同じ強さにすると、夜空と屋台が一つの模様になります。花火の専用ガイドは置いていないので、場所の置き方は [背景プロンプト](/guides/background-prompt-guide) を見て、このページでは \`yukata\` と \`obi\` と \`geta\` を残します。文字は負向の \`text\` で抑えます。人物は成人です。衿は閉じたままにします。肌を出す書き方は使いません。
+
+男性の浴衣は \`1 adult man, adult, yukata, obi, geta\` です。女性の振袖の語は混ぜません。甚平は jinbei と自然な英語です。モデルによって、半袖の上衣と膝までのズボンになる日と、ただの浴衣に戻る日があります。短い丈を強調する語は足さず、着ている夏着であることだけを残します。
+
+**朝顔。夏祭り**
 
 \`\`\`
-1 adult woman, black hair, hair bun, yukata, obi, floral print, geta,
-standing, paper lantern, evening, full body
+1 adult woman, adult, yukata, obi, obi bow at the back,
+morning glory pattern, geta,
+standing, full body, summer festival, paper lantern, evening
 \`\`\`
 
 ネガティブ:
 
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
-school uniform, short skirt, dress, text
+dress, text
 \`\`\`
 
-花火に替えるときは paper lantern を fireworks に置き換え、\`yukata\` と \`obi\` と \`geta\` は残します。背景の種類は [背景プロンプト](/guides/background-prompt-guide) です。`,
+**縞。うちわは一つ**
+
+\`\`\`
+1 adult woman, adult, yukata, obi, striped pattern, geta,
+holding paper fan,
+standing, full body, summer festival, soft evening light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+dress, text
+\`\`\`
+
+**男性の浴衣。縁側**
+
+\`\`\`
+1 adult man, adult, yukata, obi, geta,
+standing, full body, wooden engawa, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+dress, text
+\`\`\`
+
+甚平に替える日は、\`yukata\` を消してから jinbei を一つ置きます。両方を残すと、袖の長さが平均になります。置き換えた枚で上衣が閉じていないときは、その枚を保存せず、\`yukata\` の基準へ戻してください。`,
       },
       {
         title: '振袖・正月・初詣',
@@ -1244,7 +1282,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, dress, yukata
 \`\`\`
 
-夏の浴衣は、上の羽織袴を \`yukata, obi, geta\` に置き換え、\`haori\` と \`hakama\` は残しません。\`furisode\` も混ぜません。
+夏の浴衣は、上の羽織袴を \`yukata, obi, geta\` に置き換え、\`haori\` と \`hakama\` は残しません。\`furisode\` も混ぜません。柄、帯、甚平の例は、浴衣の節に置いています。
 
 髪を伸ばして横で結ぶときは [編み込みプロンプト](/guides/braid-prompt-guide) の男性の例を見て、着物のタグはここに残します。`,
       },
@@ -1280,6 +1318,12 @@ school uniform, short skirt, dress
 \`\`\`
 
 taiko knot は自然な英語です。浮世絵の線で同じ帯を描くときは [画風プロンプト](/guides/art-style-prompt-guide) の \`ukiyo-e\` を最後に一つ足し、写真の語は入れません。`,
+      },
+      {
+        title: '着物に合う髪型・髪飾り',
+        content: `髪型は一つ、髪飾りは一つです。結びを二つと簪を二本、同じ強さにすると、後頭部が平均の塊になります。かんざしの種類は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、上半分だけまとめる形は [ハーフアップのプロンプト](/guides/half-up-hair-prompt-guide)、編む本数は [三つ編み・編み込みのプロンプト](/guides/braid-prompt-guide) です。このページでは、着物の日にどれを一つ残すかだけを決めます。
+
+振袖や正月は、\`hair bun\` か \`half updo\` のどちらかと、\`kanzashi\` を一つ。両方の結びを残すと、頭の上と横に留まりが二つ出ます。男性の着物は短髪のままにして、簪は足しません。髪飾りを先に強くすると、帯より飾りの形が優先されることがあります。帯が三枚そろってから、簪を一つ足してください。衿は閉じたままにします。肌を出す書き方は使いません。`,
       },
       {
         title: '崩れ対策と自然文',

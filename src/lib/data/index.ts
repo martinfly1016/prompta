@@ -169,6 +169,8 @@ const GUIDE_COPY_WINS = [
   'ponytail-prompt-guide',
   'shoes-prompt-guide',
   'suit-lab-coat-prompt-guide',
+  'kimono-prompt-guide',
+  'braid-prompt-guide',
   'hand-finger-prompt-guide',
   'male-hairstyle-prompt-guide',
 ] as const

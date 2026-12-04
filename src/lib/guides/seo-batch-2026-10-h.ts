@@ -147,7 +147,7 @@ shirtless, topless, 1girl, female, woman, feminine
         title: '服装の一覧',
         content: `服は、場面を一つ決めてから部品を足します。スーツと私服を同じ強さにすると、ジャケットの下にパーカーが溶けます。部品は二つまでです。
 
-スーツは \`suit\` と \`necktie\` です。ジャケット、シャツ、ズボンの分け方は [スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、タグの並びは [スーツ](/tag/スーツ) です。シャツは白いドレスシャツを自然な英語で white dress shirt と書きます。襟の左右を別の形にはしません。
+スーツは \`suit\` と \`necktie\` です。種類と男女の書き分けは [スーツのプロンプト](/guides/suit-prompt-guide)、白衣の部品は [スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、タグの並びは [スーツ](/tag/スーツ) です。シャツは白いドレスシャツを自然な英語で white dress shirt と書きます。襟の左右を別の形にはしません。
 
 私服は \`hoodie\`、\`jacket\`、\`coat\` です。ニットは knit sweater、ジーンズは jeans と自然な英語です。公式タグとしては断定しません。パーカーとコートを両方強くすると、袖が二重になります。季節の外着は一つにしてください。
 

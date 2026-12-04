@@ -35,6 +35,7 @@ import { SEO_BATCH_27_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-11-s'
 import { SEO_BATCH_28_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-a'
 import { SEO_BATCH_29_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-b'
 import { SEO_BATCH_30_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-c'
+import { SEO_BATCH_31_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-d'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -110,6 +111,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_28_GUIDE_CONTENT,
   ...SEO_BATCH_29_GUIDE_CONTENT,
   ...SEO_BATCH_30_GUIDE_CONTENT,
+  ...SEO_BATCH_31_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1164,7 +1166,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 ツインテールの種類と書き方は<a href="/guides/twintail-prompt-guide">ツインテールのプロンプト</a>で詳しく解説
 
-詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [編み込み・三つ編み](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
+詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みのプロンプト](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
       },
       {
         title: '女性キャラ定番ヘアスタイル 20 選とコピペ呪文',
@@ -1207,7 +1209,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 <a href="/guides/twintail-prompt-guide" class="text-sky-600 hover:underline">ツインテールの種類・位置・崩れ対策 → ツインテールのプロンプト</a>
 
-ロングの長さは <a href="/guides/long-hair-prompt-guide" class="text-sky-600 hover:underline">ロングヘアプロンプト</a>、編み込みは <a href="/guides/braid-prompt-guide" class="text-sky-600 hover:underline">編み込み・三つ編みプロンプト</a>、前髪の形は <a href="/guides/bangs-prompt-guide" class="text-sky-600 hover:underline">前髪プロンプト</a> です。
+ロングの長さは <a href="/guides/long-hair-prompt-guide" class="text-sky-600 hover:underline">ロングヘアプロンプト</a>、三つ編み・編み込みは <a href="/guides/braid-prompt-guide" class="text-sky-600 hover:underline">三つ編み・編み込みのプロンプト</a>、前髪の形は <a href="/guides/bangs-prompt-guide" class="text-sky-600 hover:underline">前髪プロンプト</a> です。
 
 **その他人気**:
 19. \`braid, french braid\` — 三つ編み
@@ -4287,7 +4289,7 @@ three characters in horizontal lineup, tall character on the left, medium charac
 
 **関係性 7 パターン**: カップル / 友達ペア / 兄弟姉妹 / 親子 / 漫画風二人構図（BL風 / 百合風）/ OC × 推しキャラ / ライバル対峙。
 
-全 30+ コピペテンプレートと英語プロンプト一覧で、すぐに使い始められます。**身長差プロンプト**を深く知りたい場合は <a href="/guides/height-difference-pair-prompt" class="text-sky-600 hover:underline">身長差・体格差カップルの AI プロンプト完全ガイド</a> も合わせてどうぞ。1人の構図・アングルは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。画面の端の通行人や観客は [モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide) です。`,
+全 30+ コピペテンプレートと英語プロンプト一覧で、すぐに使い始められます。**身長差プロンプト**を深く知りたい場合は <a href="/guides/height-difference-pair-prompt" class="text-sky-600 hover:underline">身長差・体格差カップルの AI プロンプト完全ガイド</a> も合わせてどうぞ。1人の構図・アングルは [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。二人で並んで歩く後ろ姿は [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。画面の端の通行人や観客は [モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide) です。`,
       },
       {
         title: '二人構図プロンプトを構成する 5 つの要素',
