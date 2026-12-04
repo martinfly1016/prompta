@@ -522,7 +522,7 @@ armor, text
         title: 'なびくマントと、背中から見せる',
         content: `布を動かして見せるときは、\`wind, flowing cape\` を一つ足します。どちらもよく使われる書き方です。公式タグとしては断定しません。風を強くしすぎると、布が体に巻きついて、腕の本数が分かりにくくなります。最初は弱い風、です。
 
-背中から見せる日は \`from behind\` です。顔も要るなら \`looking back\` を一つ足し、\`facing viewer\` は外します。向きの細目は [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide) です。全身でないと、マントの丈は切れます。\`full body\` を人数の近くに置いてください。
+背中から見せる日は \`from behind\` です。顔も要るなら \`looking back\` を一つ足し、\`facing viewer\` は外します。向きの細目は [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide) です。背中から布を見せる向きの全体は [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。全身でないと、マントの丈は切れます。\`full body\` を人数の近くに置いてください。
 
 髪とマントが同じ色だと、境界が消えます。髪が黒なら、マントは青か赤か、色を変えます。同じ色が要る日は、縁の金を一つ足して、境界を作ります。
 

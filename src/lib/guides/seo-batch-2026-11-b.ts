@@ -1251,7 +1251,7 @@ ponytail
 | ボブ | \`bob cut, half updo, hair clip\` | 毛が短いのでクリップ向き |
 | 男性 | \`1 adult man, half updo\` | 後頭部の一つは man bun と自然な英語 |
 
-\`half up braid\` と \`half up half down braid\` は、上を編んで下を下ろす言い方です。\`french braid\` は編み方の種類で、ハーフアップとは別の層です。両方を同じ強さにすると、編み目が二系統になります。編み込みの本数は [編み込みプロンプト](/guides/braid-prompt-guide) に任せ、このページでは「上だけ編む」を担当します。
+\`half up braid\` と \`half up half down braid\` は、上を編んで下を下ろす言い方です。\`french braid\` は編み方の種類で、ハーフアップとは別の層です。両方を同じ強さにすると、編み目が二系統になります。編み込みの本数は [三つ編み・編み込みのプロンプト](/guides/braid-prompt-guide) に任せ、このページでは「上だけ編む」を担当します。
 
 くるりんぱのような小さなねじりは、公式タグとしては断定しません。自然な英語では a small twisted half-up と書きます。低めの位置は low half updo と自然な英語です。効かないときは \`half updo\` に戻し、\`from behind\` で位置を確認してください。モデル・バージョンによって効きが違うことがあります。
 

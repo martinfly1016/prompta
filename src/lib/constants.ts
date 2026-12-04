@@ -965,8 +965,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'braid-prompt-guide',
-    title: '編み込み・三つ編みプロンプト｜英語呪文一覧【コピペOK】',
-    description: '編み込み・三つ編みのAIプロンプトを英語でコピペ。single braid・twin braids・side braid・french braid・crown braid の違い、前髪の編み込みやお団子・ポニーテールのアレンジ、三つ編みが前に垂れる・消えるときの直し方を Stable Diffusion・NovelAI 向けに解説。',
+    title: '三つ編み・編み込みのプロンプト｜英語 braid 一覧【コピペOK】',
+    description: '三つ編み・編み込みのプロンプトを英語 braid でコピペ。一本、二本、横、フレンチ、冠の違いと、前に垂れるときや消えるときの直し方を解説します。',
     targetKeyword: '編み込み プロンプト',
     monthlySearchVolume: 0,
   },
@@ -979,8 +979,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'kimono-prompt-guide',
-    title: '着物プロンプト｜白無垢・浴衣・袴の英語呪文【コピペOK】',
-    description: '着物・和服のAIプロンプトを英語でコピペ。振袖・浴衣・袴・白無垢・羽織袴の種類一覧、帯や帯結び・髪飾り・履物のタグ、正月や夏祭り・神前式の作例、帯が消える・洋服に寄るときの直し方を Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: '着物・浴衣のプロンプト｜振袖・袴・白無垢の英語【コピペOK】',
+    description: '着物と浴衣のプロンプトを英語でコピペ。浴衣の英語は yukata。振袖、袴、白無垢、男性の着物、髪型と髪飾り、帯や柄の書き方と、帯が消えるときの直し方をまとめます。',
     targetKeyword: '着物 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1664,6 +1664,20 @@ export const GUIDES: Guide[] = [
     targetKeyword: 'nano banana プロンプト',
     monthlySearchVolume: 0,
   },
+  {
+    slug: 'back-view-prompt-guide',
+    title: '後ろ姿のプロンプト｜英語 from behind・振り返り【コピペ】',
+    description: '後ろ姿の英語プロンプトをコピペ。from behind、顔を見せない facing away、振り返る looking back と振り向きの違い、立つ・歩く姿勢、後ろ髪までまとめます。',
+    targetKeyword: '後ろ姿 英語',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'suit-prompt-guide',
+    title: 'スーツのプロンプト｜男性・女性の英語と種類一覧【コピペ】',
+    description: 'スーツのプロンプトを男性・女性で書き分け。ビジネススーツ、スリーピース、パンツスーツと膝丈のスカートスーツ、色やネクタイの英語をコピペできます。',
+    targetKeyword: 'スーツ プロンプト',
+    monthlySearchVolume: 0,
+  },
 ]
 
 // Guide ↔ Tool/Category mapping for internal linking
@@ -2255,6 +2269,14 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'nano-banana-prompt-guide': {
     tools: ['gemini', 'chatgpt'],
     categories: ['anime', 'camera'],
+  },
+  'back-view-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera', 'anime'],
+  },
+  'suit-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['clothing', 'costume'],
   },
 }
 

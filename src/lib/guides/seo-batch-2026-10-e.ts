@@ -1096,7 +1096,7 @@ Midjourney では人の例から重みを外し、\`close-up portrait, gold neck
     sections: [
       {
         title: 'スーツと白衣の基本',
-        content: `「スーツ プロンプト」「白衣 プロンプト」は、服の名前が一語だと形が決まりません。\`suit\` だけだとジャケットで止まり、ネクタイやズボンが平均的な服に溶けます。\`business suit\` も同様で、パーツを続けて書いてください。
+        content: `スーツの種類と、男性・女性の書き分けは [スーツの種類・男女別はこちら](/guides/suit-prompt-guide) です。このページは白衣を主にし、スーツは部品の確認だけに残します。「スーツ プロンプト」「白衣 プロンプト」は、服の名前が一語だと形が決まりません。\`suit\` だけだとジャケットで止まり、ネクタイやズボンが平均的な服に溶けます。\`business suit\` も同様で、パーツを続けて書いてください。
 
 成人の仕事着として、\`suit jacket, white dress shirt, necktie, trousers\` までを一組にします。\`formal\` はフォーマルさのタグです。これだけで袖の長さや襟の左右は決まりません。
 
@@ -1120,7 +1120,7 @@ school uniform, short skirt, asymmetrical clothes, cropped feet
       },
       {
         title: 'スーツのパーツと種類',
-        content: `確かなタグは \`suit\`, \`business suit\`, \`necktie\`, \`formal\` です。種類の名前の多くは自然な英語として、パーツと一緒に書きます。
+        content: `種類の全体と男女の書き分けは [スーツの種類・男女別はこちら](/guides/suit-prompt-guide) です。この節は、部品の名前を確認する表です。確かなタグは \`suit\`, \`business suit\`, \`necktie\`, \`formal\` です。種類の名前の多くは自然な英語として、パーツと一緒に書きます。
 
 | 種類 | 書き方 | 一緒に書くパーツ |
 |---|---|---|

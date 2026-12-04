@@ -628,7 +628,7 @@ Midjourney では、同じ英文のうしろに画角のパラメータを足せ
       },
       {
         q: '手をつないで歩く後ろ姿にしたいです',
-        a: 'カメラの `from behind` と `walking, holding hands` を書けます。後ろ姿では手が背中に隠れやすいので、まずは `from side` で手が見えるかを確認してください。',
+        a: 'カメラの `from behind` と `walking, holding hands` を書けます。後ろ姿のページは [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。後ろ姿では手が背中に隠れやすいので、まずは `from side` で手が見えるかを確認してください。',
       },
     ],
   },
@@ -652,7 +652,7 @@ Midjourney では、同じ英文のうしろに画角のパラメータを足せ
 | 長い | \`long twintails\` | 胸より下 |
 | 短い | \`short twintails\` | 肩より上で終わる |
 
-一本に結ぶ高さは [ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、編み目の本数は [編み込みプロンプト](/guides/braid-prompt-guide)、前髪の形は [前髪プロンプト](/guides/bangs-prompt-guide)、上半分だけまとめる別の結びは [ハーフアップのプロンプト](/guides/half-up-hair-prompt-guide) です。上だけを左右で結んで残りを下ろす形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide) です。この表の \`two side up\` は入口で、高さや残す髪の長さは先のページで一つにします。入口の一覧は [髪型プロンプト](/guides/hairstyle-prompt-guide) のままです。
+一本に結ぶ高さは [ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、編み目の本数は [三つ編み・編み込みのプロンプト](/guides/braid-prompt-guide)、前髪の形は [前髪プロンプト](/guides/bangs-prompt-guide)、上半分だけまとめる別の結びは [ハーフアップのプロンプト](/guides/half-up-hair-prompt-guide) です。上だけを左右で結んで残りを下ろす形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide) です。この表の \`two side up\` は入口で、高さや残す髪の長さは先のページで一つにします。入口の一覧は [髪型プロンプト](/guides/hairstyle-prompt-guide) のままです。
 
 ツインテールは幼く見えやすいので、成人の指定と服装で年齢感を固定する。人数は \`1 adult woman\`、服はブラウス、ジャケット、ニット、コート、日常着、ステージ衣装のように、大人の服を一つ書きます。学生服は入れません。
 
