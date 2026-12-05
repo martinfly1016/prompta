@@ -582,7 +582,9 @@ photorealistic, blurry, smooth, text, letters, people, person
     sections: [
       {
         title: '厚塗りは境目を溶かす',
-        content: `「厚塗り プロンプト」「厚塗り 英語 プロンプト」「novelai 厚塗り」で探しているのは、色の境目をなじませ、筆の跡と立体を残す書き方です。検索では、NovelAI、英語のタグ、Stable Diffusion、AIイラストの厚塗りが一緒に出ます。欲しいのは、平らな塗りではなく、絵の具が重なった見え方です。
+        content: `「厚塗りは英語で？」への短い答えは、一つに決まりません。絵の具の厚い塊は \`impasto\`、塗り方の説明は thick painting、筆の跡が残る描き方は \`painterly\` です。どれもモデルによって効き方が違います。NovelAI でも Stable Diffusion でも、平らな塗りに戻る日があります。
+
+「厚塗り プロンプト」「厚塗り 英語 プロンプト」「novelai 厚塗り」で探しているのは、色の境目をなじませ、筆の跡と立体を残す書き方です。検索では、NovelAI、英語のタグ、Stable Diffusion、AIイラストの厚塗りが一緒に出ます。欲しいのは、平らな塗りではなく、絵の具が重なった見え方です。
 
 このページは、厚い塗りを担当します。アニメ塗りの全般は [アニメプロンプト](/guides/anime-prompt-guide)、画風の入口は [画風プロンプト](/guides/art-style-prompt-guide) です。役割は一行で分けます。アニメのページは段のはっきりした塗り、このページは境目を溶かす塗りです。水彩の紙とにじみは [水彩のプロンプト](/guides/watercolor-prompt-guide) です。光がどちらから来るかは [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。
 

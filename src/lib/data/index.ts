@@ -157,6 +157,10 @@ function normalizeMockGuide(g: typeof MOCK_GUIDES[number]): NormalizedGuide {
 
 const GUIDE_COPY_WINS = [
   'color-prompt-guide',
+  'new-year-card-ai-prompt-guide',
+  'body-size-difference-prompt-guide',
+  'robe-cape-prompt-guide',
+  'thick-paint-prompt-guide',
   'height-difference-illustration-composition-guide',
   'anime-prompt-guide',
   'hairstyle-prompt-guide',

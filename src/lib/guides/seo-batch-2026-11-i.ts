@@ -341,7 +341,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, person, people, extra flowers, text
         title: '帽子は種類を一つ、かぶり方を一つ',
         content: `「帽子 プロンプト」「帽子 プロンプト 種類」で探しているのは、形の名前と、かぶり方と、髪との境目です。検索では、種類、サンタ帽、魔法使いの帽子、三角帽子、小さい帽子、海賊の帽子、つばの広い帽子、AI で帽子を描く、が一緒に出ます。ベレー、キャップ、ニット、手に持つ、後ろ向き、目深、も同じ依頼の中に入ります。
 
-このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ティアラと花冠は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、フード付きの布は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
+このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ティアラと花冠は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、フード付きの布は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
 
 人は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、シャツ、コート、ロングスカートのように閉じた日常着です。園や学びの場のかぶりもの、記章の付いた制式の帽は書きません。実在の組織の印、作品名、作者名も書きません。
 
@@ -804,7 +804,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 hat flower, hat feather, extra hats, text
 \`\`\`
 
-ティアラや王冠に進む日は、帽子の名詞を消してから [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) を開きます。ローブのフードと一緒にする日は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。現代の服の並びへ戻るときは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。`,
+ティアラや王冠に進む日は、帽子の名詞を消してから [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) を開きます。ローブのフードと一緒にする日は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide) です。現代の服の並びへ戻るときは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。`,
       },
       {
         title: '自然文と、種類のファイル',
