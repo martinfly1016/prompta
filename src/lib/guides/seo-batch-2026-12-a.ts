@@ -333,6 +333,63 @@ extra moles, mole on both cheeks, freckles, dirty skin, text
   'night-view-illumination-prompt-guide': {
     sections: [
       {
+        title: 'イルミネーション・夜景は英語で？',
+        content: `「イルミネーション 英語」「夜景 英語」は、一つの単語に決まりません。装飾の電球は illumination と書いても通じますが、日常の英語では string lights や fairy lights の方が、連なった小さな電球に寄ります。木を明るくするときは light-up trees と自然な英語です。街を夜に見る絵は night view、建物の並びなら cityscape at night です。看板の色の光は neon、奥の光を丸い粒にするときは bokeh です。どれも公式タグとしては断定しません。モデルによって効き方が違います。
+
+クリスマスの赤い衣装と室内のツリーは [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide) です。この節は、夜の光の英語だけです。実在の催し名と店名は書きません。
+
+| 日本語 | 英語 | 使いどころ |
+|---|---|---|
+| イルミネーション | illumination | 照らすこと。電飾イベントそのものとは限らない |
+| 電球の連なり | \`string lights\` | コードに並んだ小さい電球 |
+| 小さな飾り灯 | fairy lights | 自然な英語。木や軒先 |
+| 光る木 | light-up trees | 自然な英語。並木を一つ |
+| 夜景 | night view | 自然な英語。見た夜の景色 |
+| 夜の街並み | cityscape at night | 自然な英語。必ず夜とセット |
+| ネオン | \`neon\` | 看板の色の光。文字は書かない |
+| 光の粒 | \`bokeh\` | 奥の電球を丸くする |
+
+**並木。人はいない**
+
+\`\`\`
+night, night sky, illumination, string lights,
+light-up trees, warm white lights, bokeh,
+no humans, no readable text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+daylight, daytime, sun, text, letters
+\`\`\`
+
+**成人一人。光は背景**
+
+\`\`\`
+1 adult woman, adult, long coat, long skirt,
+night view, cityscape at night, fairy lights, bokeh,
+standing, full body, no readable text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+daylight, sun, text, letters
+\`\`\`
+
+**文章で頼む。夜景だけ**
+
+\`\`\`
+夜の街並みを一枚ください。人は描かないでください。
+並木に小さな電球を巻き、奥の光は丸い粒にしてください。
+看板の文字と店の名前は入れないでください。
+\`\`\`
+
+電球の色は、温かい白か青かを一つにします。両方を同じ強さにすると、画面が白く濁ります。ネオンを足す日は、読める文字を書かず、色の光だけにします。`,
+      },
+      {
         title: '夜にならないときは、空と光源を書く',
         content: `「イルミネーション プロンプト」「夜 プロンプト」「ネオン プロンプト」で先に崩れるのは、夜にならないことです。\`night\` を一つ足しただけでは、空が昼のまま、木だけが光ることがあります。夜の空と、光っているものを、両方書いてください。
 

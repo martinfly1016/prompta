@@ -297,7 +297,7 @@ text, label, merged bodies, extra person
     sections: [
       {
         title: 'マント、ケープ、クローク、ローブ、ポンチョ',
-        content: `「マント プロンプト」「ローブ プロンプト」は、肩に掛かる布の名前が先に要ります。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、服の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
+        content: `「マントは英語で？」への答えは一つではありません。短い肩掛けは \`cape\`、体を包む長い外套は \`cloak\` です。「マント プロンプト」「ローブ プロンプト」では、その名前を先に置きます。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、服の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
 
 人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。ローブもマントも、裾は長く、胴と腕と脚を布か鎧で覆います。作品名、作者名、実在の人物名は書きません。
 

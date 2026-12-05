@@ -28,7 +28,7 @@ export const SEO_BATCH_11_GUIDE_CONTENT: Record<string, GuideArticle> = {
 | 形 | long | 丈や幅。膝より下を起点 |
 | 服名 | coat | 色と素材のうしろ |
 
-種類の入口は、[ドレスプロンプト](/guides/dress-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、[着物プロンプト](/guides/kimono-prompt-guide)、[ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、[ローブとマントのプロンプト](/guides/robe-cape-prompt-guide)、[メイド服プロンプト](/guides/maid-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[アクセサリープロンプト](/guides/accessory-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
+種類の入口は、[ドレスプロンプト](/guides/dress-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、[着物プロンプト](/guides/kimono-prompt-guide)、[ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、[マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、[メイド服プロンプト](/guides/maid-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[アクセサリープロンプト](/guides/accessory-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
 
 人物は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。動物や静物だけを描くときは人数を書きません。このページは成人の、着た服だけです。丈は膝より下を起点にします。\`long skirt\`、\`pleated long skirt\`、\`wide-leg pants\` のように、どこまで布があるかを書きます。
 

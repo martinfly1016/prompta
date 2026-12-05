@@ -750,9 +750,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'body-size-difference-prompt-guide',
-    title: '体格差プロンプト集｜筋肉量・肩幅・体型差をAI画像生成で描くコピペ例',
+    title: '体格差プロンプト集｜英語タグと筋肉量・肩幅【コピペOK】',
     description:
-      '体格差プロンプトと体格差の英語を解説。size difference、height difference、muscular と petite、肩幅の書き方とコピペ例を、成人の二人向けにまとめます。',
+      '体格差は英語で size difference、自然な英語では body size difference と書きます。体格差プロンプト集として、筋肉量と肩幅の差を成人二人のコピペ例で解説します。',
     targetKeyword: '体格差 プロンプト',
     monthlySearchVolume: 2400,
   },
@@ -1000,9 +1000,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'new-year-card-ai-prompt-guide',
-    title: 'AI年賀状プロンプト2027｜未年の羊イラスト【コピペOK】',
-    description: '2027年（未年）の年賀状イラストをAIで作るためのプロンプト集。和風・水彩・切り絵・ドット絵など作風別のコピペ例を Stable Diffusion と ChatGPT・Gemini の自然文で紹介し、羊がヤギになる・文字が崩れるときの直し方とはがきサイズの注意点も解説。',
-    targetKeyword: '年賀状 AI プロンプト',
+    title: '年賀状プロンプト2027｜Gemini・ChatGPT・未年【コピペ】',
+    description: '年賀状 プロンプトを、GeminiとChatGPTに日本語でコピペできる形にまとめます。2027年 未年の羊、文面、文字入れ、余白と、成人一人またはペットの写真だけを対象にします。',
+    targetKeyword: '年賀状 プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1449,8 +1449,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'thick-paint-prompt-guide',
-    title: '厚塗りのプロンプト｜筆致と光の英語',
-    description: '厚塗りのプロンプトを、アニメ塗りや水彩との違い、英語の筆致タグ、NovelAIとStable Diffusionと文章での頼み方、大人の肖像やファンタジー、静物、景色、光の組み合わせまで解説。色が濁るときと肌がのっぺりするときの直し方つき。',
+    title: '厚塗りのプロンプト｜英語タグと塗りの例【コピペOK】',
+    description: '厚塗りは英語で impasto、thick painting、painterly と書きます。効き方はモデルによって違います。NovelAIとStable Diffusion向けのコピペ例と、筆の厚みを文章で頼む書き方を解説します。',
     targetKeyword: '厚塗り プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1617,8 +1617,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'robe-cape-prompt-guide',
-    title: 'ローブとマントのプロンプト｜フード・魔法使い【コピペOK】',
-    description: 'ローブとマントのプロンプトを、ケープ・クローク・ポンチョの違い、フード、色と縁取り、留め具、魔法使いから騎士までコピペ。なびく布と、ドレスに寄るときの直し方つき。',
+    title: 'マント・ローブのプロンプト｜英語 cape・cloak【コピペOK】',
+    description: 'マント（cape / cloak）とローブの英語と違いを、短い肩掛けと長い外套、袖のある一枚の服まで解説します。フードと色、下に着る長いスカートやズボンのコピペつき。',
     targetKeyword: 'マント プロンプト',
     monthlySearchVolume: 0,
   },

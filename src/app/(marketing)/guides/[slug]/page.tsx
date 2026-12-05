@@ -1497,7 +1497,7 @@ Stable Diffusion や NovelAI では、上のテンプレートの英語タグに
 
 **2. 衣装要素分解** — 例: \`twin teal hair, school uniform, black tie, detached sleeves\`。キャラ名を出さずに構成要素で描写する方式です。公開・販売する作品には圧倒的にこちらを推奨します。
 
-どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。魔法使いのローブとマントの部品は [ローブとマントのプロンプト](/guides/robe-cape-prompt-guide) です。
+どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。魔法使いのローブとマントの部品は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide) です。
 
 **本ガイドで扱う 5 つの定番ジャンル + 8 種のサブジャンル**:
 
@@ -4100,22 +4100,50 @@ Use anime illustration style with a warm school gate background.
   'body-size-difference-prompt-guide': {
     sections: [
       {
-        title: '体格差は英語で？',
-        content: `「体格差 英語」で先に欲しいのは、縦の差と、横や筋肉の差を、別の英語にすることです。一つに混ぜると、背の高さと肩幅が平均になります。下の語は自然な英語で、公式タグとしては断定しません。モデルによって効き方が違います。俗語の一覧は置きません。
+        title: '体格差は英語で何と書く？',
+        content: `「体格差 英語」で先に欲しいのは、縦の差と、肩や筋肉の差を、別の英語にすることです。一つに混ぜると、背の高さと肩幅が平均になります。下の語は自然な英語で、公式タグとしては断定しません。モデルによって効き方が違います。人は成人の二人です。年齢の差では書きません。
 
 | 日本語 | 英語 | 使いどころ |
 |---|---|---|
-| 体格差 | \`size difference\` | 大きさの差の入口。縦か横かは次の語 |
-| 体の大きさの差 | \`body size difference\` | 肩や胴の量を分けたいとき |
-| 身長差 | \`height difference\` | 頭の高さだけを分けたいとき |
-| 体格の差 | \`difference in build\` | 筋肉や骨格を文で書くとき |
-| 筋肉質 | \`muscular\` | 一方をがっしりさせたいとき |
-| 小柄 | \`petite\` | 成人の小柄。人数の \`adult\` とセット |
-| 細身 | \`slender\` | 細い輪郭。\`petite\` と両方強くしない |
-| 広い肩 | \`broad shoulders\` | がっしりの側 |
-| 狭い肩 | \`narrow shoulders\` | 細身の側 |
+| 体格差 | \`size difference\` | 大きさの差の短い入口。縦か横かは次の語 |
+| 体の大きさの差 | body size difference | 自然な英語。肩や胴の量を分ける |
+| 体格の差 | \`build difference\` | 筋肉や骨格 |
+| 身長差 | \`height difference\` | 頭の高さだけ。体格差とは別 |
+| 広い肩と狭い肩 | \`broad shoulders\` / \`narrow shoulders\` | 横幅。高い側と低い側で分ける |
+| 筋肉質と細身 | \`muscular\` / \`slender\` | 一方をがっしり、一方を細く |
+| 大柄と小さい骨格 | large build / small frame | 自然な英語。全体の量と骨の細さ |
+| 小柄（成人） | \`petite\` | 成人の小柄。人数の \`adult\` とセット |
 
-高い側に muscular と broad shoulders、低い側に slender か petite を一つ、と分けます。両方に muscular を書くと、差が消えます。縦のセンチとシルエットは [身長差メーカー](/tools/height-difference-maker) で見てから、この表の語を一つ足してください。`,
+\`height difference\` は頭の線です。体格差の代わりにはなりません。頭の高さだけを分けるページは [身長差プロンプト](/guides/height-difference-pair-prompt) です。両方を同じ強さにすると、肩幅が身長の平均に吸い込まれます。今日足す差は、体格の方を一つにしてください。
+
+\`petite\` は成人の小柄です。人数の \`adult\` を消して petite だけにすると、年齢の語と混ざることがあります。このページでは両方を残します。高い側に muscular と broad shoulders、低い側に slender か petite を一つ、と分けます。両方に muscular を書くと、差が消えます。
+
+**肩幅と筋肉。成人の二人**
+
+\`\`\`
+2 adults, 1 adult man and 1 adult woman, body size difference,
+muscular adult man, broad shoulders, large build, shirt, long trousers,
+slender adult woman, narrow shoulders, petite, small frame, blouse, long skirt,
+standing side by side, full body
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE},
+same body type, identical builds, equal body sizes
+\`\`\`
+
+**文章で頼む。体格の差**
+
+\`\`\`
+Two adults, full body, standing side by side.
+One adult man with a muscular build, broad shoulders, a closed shirt and long trousers.
+One adult woman, petite and slender, narrow shoulders, a blouse and a long skirt.
+Show the build difference, not only the height. No text. Both people are adults.
+\`\`\`
+
+縦のセンチと並びの線は [身長差メーカー](/tools/height-difference-maker) で見てから、この表の語を一つ足してください。`,
       },
       {
         title: '体格差プロンプトとは',
@@ -4128,9 +4156,9 @@ Use anime illustration style with a warm school gate background.
         content: `体格差で最も安定するのは、肩幅と筋肉量を明確に分ける書き方です。
 
 \`\`\`
-2 characters, dramatic body size difference,
-muscular tall character around 190cm, broad shoulders, thick arms, strong torso,
-petite slim character around 158cm, narrow shoulders, delicate frame,
+2 adults, 1 adult man and 1 adult woman, dramatic body size difference,
+muscular tall adult man around 190cm, broad shoulders, thick arms, strong torso, shirt, long trousers,
+petite adult woman around 158cm, narrow shoulders, delicate frame, blouse, long skirt,
 standing side by side, clear full-body proportions,
 (body size difference:1.4), (build difference:1.35), muscle mass contrast,
 anime illustration, soft studio background, (masterpiece:1.2), (best quality:1.4)
@@ -4140,7 +4168,7 @@ anime illustration, soft studio background, (masterpiece:1.2), (best quality:1.4
 
 \`\`\`
 same body type, identical builds, equal body sizes,
-same height, bad anatomy, fused bodies, extra arms, blurry
+same height, bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE}
 \`\`\``,
       },
       {
@@ -4148,20 +4176,34 @@ same height, bad anatomy, fused bodies, extra arms, blurry
         content: `**BL 体格差**
 
 \`\`\`
-2men, adult, mature male, protective taller partner with broad shoulders around 190cm,
-shorter gentle partner around 165cm with slim build,
+2 adult men, adult, mature male, protective taller partner with broad shoulders around 190cm, closed coat, long trousers,
+shorter adult man around 165cm with slim build, shirt, long trousers,
 clear build difference, taller one embracing the shorter one,
 full body shot, romantic manga style, (body size difference:1.35)
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE},
+same body type, identical builds
 \`\`\`
 
 **ファンタジー体格差**
 
 \`\`\`
-1 massive armored knight and 1 adult mage,
-huge knight around 210cm, heavy armor, broad silhouette,
-adult petite mage around 150cm, slim robe, holding staff,
+1 adult man, massive armored knight, and 1 adult woman, mage,
+adult man around 210cm, heavy armor, broad silhouette,
+adult woman, petite, around 150cm, long robe, long skirt, holding staff,
 dramatic size contrast, torch-lit dungeon, fantasy concept art,
 (size difference:1.45), full body shot
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE},
+same body type, identical builds
 \`\`\`
 
 身長差だけだと細身同士になりやすいので、\`broad shoulders\`、\`thick arms\`、\`heavy armor\`、\`narrow shoulders\` のように横幅を示す語を足します。`,
@@ -4175,7 +4217,7 @@ dramatic size contrast, torch-lit dungeon, fantasy concept art,
 | 2 人が同じ体型になる | ネガティブに \`same body type\` を追加 |
 | 身長差だけで横幅差がない | \`broad shoulders\` / \`narrow shoulders\` を追加 |
 | 筋肉質が出ない | \`muscular torso\` / \`thick arms\` を前半に置く |
-| 片方だけ単体化する | \`2 characters\` / \`full body shot\` を先頭に置く |
+| 片方だけ単体化する | \`2 adults\` / \`full body shot\` を先頭に置く |
 
 より詳しい二人構図の安定化は <a href="/guides/height-difference-pair-prompt" class="text-sky-600 hover:underline">身長差プロンプト完全ガイド</a> と <a href="/guides/two-person-composition-prompt-guide" class="text-sky-600 hover:underline">二人構図プロンプト完全ガイド</a> を参照してください。`,
       },
