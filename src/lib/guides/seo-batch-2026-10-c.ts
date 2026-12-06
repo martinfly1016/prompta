@@ -887,7 +887,7 @@ huge head, short legs, distorted perspective, extra limbs
     sections: [
       {
         title: '壁ドンに必要な3要素',
-        content: `壁に手をつく一人のポーズは [壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide) です。このページは、二人の壁ドンだけです。
+        content: `一人で壁に手をつく・もたれるだけのポーズは [壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide) に分けています。壁ドンは相手がいる構図です。
 
 「壁ドン プロンプト」は、壁、手の位置、二人の距離、の三つが揃って初めてそれらしい絵になります。\`kabedon\` だけだと、二人が壁の前に立っているだけになることがあります。
 
@@ -904,7 +904,7 @@ huge head, short legs, distorted perspective, extra limbs
         content: `| 英語タグ | 役割 |
 |---|---|
 | kabedon | 壁ドン、という動作の名前。単独では手が壁につかないことがある |
-| hand on wall | 手のひらが壁についている |
+| hand on wall | 一人で手を壁へつく形は [壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide)。壁ドンでは、する側の手 |
 | against wall | 背中や体が壁側 |
 | arm up | 腕が上がっている |
 | leaning forward | する側の体が前に出る |

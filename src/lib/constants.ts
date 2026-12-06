@@ -929,6 +929,13 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 0,
   },
   {
+    slug: 'height-prompt-guide',
+    title: '身長のプロンプト｜cm指定・高身長・低身長の英語【コピペ】',
+    description: '身長プロンプトの書き方。tall stature・short stature・petite の英語、身長を cm で指定するときの効き方、全身構図と比較物で背の高さを見せるコツ、同じ身長・身長差の並べ方をコピペで解説。',
+    targetKeyword: '身長 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'quality-tags-prompt-guide',
     title: '品質タグ一覧｜モデル別の書き方と順番【コピペOK】',
     description: '品質タグ（masterpiece, best quality など）の一覧とモデル別の書き方。Stable Diffusion・SDXL・Illustrious・Pony・NovelAI の推奨タグ、前に置くか後ろに置くか、ネガティブ側の品質タグ、入れすぎで崩れるときの直し方をコピペ例で解説。',
@@ -951,9 +958,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'art-style-prompt-guide',
-    title: '画風プロンプト一覧｜絵柄・塗りの英語呪文【コピペOK】',
-    description: '画風・絵柄のAIプロンプトを英語でコピペ。アニメ塗り・厚塗り・水彩・油絵・線画・ドット絵・浮世絵などの一覧と、同じキャラで画風だけを変えるテンプレ、効かないときの直し方を Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
-    targetKeyword: '画風 プロンプト',
+    title: '画風プロンプト一覧｜アニメ・リアル・漫画の画風指定【コピペ】',
+    description: '画風プロンプト一覧。アニメの画風（年代・塗り）、リアル、漫画、画風指定の書き方をコピペで解説します。作家名やスタジオ名は使わず、年代・画材・線・色の言葉で指定します。',
+    targetKeyword: 'プロンプト 画風',
     monthlySearchVolume: 0,
   },
   {
@@ -1323,9 +1330,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'snow-winter-prompt-guide',
-    title: '雪・冬のプロンプト一覧｜雪景色・冬服・雪加工',
-    description: '雪と冬のプロンプトを、降る雪と積もった雪、結晶、雪景色と街、冬の光、大人のコートやマフラーや手袋、雪遊び、自分の写真への雪加工まで解説。クリスマスや年賀状との違いと、コピペできる英語タグと自然文つき。',
-    targetKeyword: '雪 プロンプト',
+    title: '雪・冬のプロンプト｜Gemini雪加工・雪景色・冬服【コピペ】',
+    description: '雪加工（Gemini・ChatGPT）、雪景色、冬服のプロンプト。自分の写真に雪を足す日本語、縦に三段の冬の肖像、冬服の英語をコピペで解説します。',
+    targetKeyword: '雪 加工 プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1848,6 +1855,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   },
   'tall-height-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
+    categories: ['body-type'],
+  },
+  'height-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['body-type'],
   },
   'quality-tags-prompt-guide': {

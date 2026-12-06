@@ -466,6 +466,7 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "mole-freckles-prompt-guide": [null, null, null, null, null, null, null, null],
   "night-view-illumination-prompt-guide": [null, null, null, null, null, null, null, null],
   "wall-pose-prompt-guide": [null, null, null, null, null, null, null, null, null],
+  "height-prompt-guide": [null, null, null, null, null, null, null, null],
   "nano-banana-prompt-guide": [null, null, null, null, null, null, null, null],
   "two-side-up-prompt-guide": [null, null, null, null, null, null, null, null]
 }

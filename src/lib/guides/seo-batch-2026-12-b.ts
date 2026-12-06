@@ -16,7 +16,9 @@ export const SEO_BATCH_29_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '壁のポーズは、触れる場所を一つ決める',
-        content: `「壁に手をつく プロンプト」「プロンプト 壁に手をつく」「壁に背中をつける プロンプト」「壁を背にする プロンプト」で欲しいのは、一人の体のどこかが壁に触れている絵です。壁ドンのページに着地している検索がありますが、あちらは二人の距離の話です。一人が壁に手をつく、もたれる、背中をつける、は別のポーズです。
+        content: `「壁に手をつく」は、英語では hand on wall、hand against wall、leaning on wall と書きます。どれが効くかは、モデルによって効き方が違います。hand on wall は手のひらを壁へ置く短い語、hand against wall は手を壁に当てる自然な英語、leaning on wall は体重を預ける自然な英語です。三つを同じ強さにすると、もたれる絵と、手だけが壁に付く絵が平均になります。今日の語は一つです。
+
+「壁に手をつく プロンプト」「プロンプト 壁に手をつく」「壁に背中をつける プロンプト」「壁を背にする プロンプト」で欲しいのは、一人の体のどこかが壁に触れている絵です。壁ドンのページに着地している検索がありますが、あちらは二人の距離の話です。一人が壁に手をつく、もたれる、背中をつける、は別のポーズです。
 
 最初に決めるのは、触れる場所を一つ、です。手、両手、背中、肩、体の側面、靴の裏、のどれかです。二つを同じ強さにすると、手が壁に溶けたまま背中も壁にめり込みます。今日の接点は一つ、とファイル名に書いてから書き始めてください。
 
@@ -142,6 +144,21 @@ shirt, long pants, plain white wall, soft daylight
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 hand merged with wall, extra arms, floating, hand on wall
+\`\`\`
+
+**壁に手をつくイラスト（全身・横から）**
+
+\`\`\`
+1 adult woman, adult, standing, hand on wall,
+from side, full body, white blouse, long skirt, loafers,
+plain indoor wall, soft daylight, looking ahead
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hand merged with wall, extra arms, floating, hands on wall
 \`\`\`
 
 振り返りの枚で体が壁へ向きすぎたら、three-quarter view を文の前の方へ移し、上半身、と残します。全身の語が残っていると、脚の向きが勝って、顔が壁側へ戻ります。電話を見る枚は、壁の手が空であることを先に確認してから、\`holding phone\` を逆の手へ足してください。同じ日に振り返りと電話を足すと、顔の向きが平均になります。`,
