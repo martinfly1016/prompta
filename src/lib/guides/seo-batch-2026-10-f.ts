@@ -38,6 +38,155 @@ school uniform, short skirt, photorealistic
 \`\`\``,
       },
       {
+        title: 'アニメの画風プロンプト（年代・塗り）',
+        content: `「プロンプト 画風 アニメ」「画風 プロンプト アニメ」で欲しいのは、アニメの年代と、塗りの段です。この節は、その二つだけを一覧にします。アニメの人物の組み立ては [アニメプロンプト](/guides/anime-prompt-guide)、線の太さの細目は [線画のプロンプト](/guides/line-art-prompt-guide) です。役割は一行で分けます。アニメのページは人物、線のページは輪郭、この節は年代と塗りです。
+
+年代は一つです。1980年代と1990年代と2000年代を同じ強さにすると、線の太さが平均になります。塗りも一つです。\`cel shading\` と \`flat color\` と、やわらかいグラデーションを同時に強くすると、影の境目が平均になります。今日は年代か塗りかの主を一つ、補助を一つまでです。
+
+短い語の \`anime coloring\`、\`cel shading\`、\`flat color\`、anime screencap は、イラスト向けのタグ欄で並ぶことが多い書き方です。年代の文は自然な英語です。公式タグとしては断定しません。モデルによって効き方が違います。
+
+実在の作家名、スタジオ名、作品名で年代を指定する書き方は載せません。年代、線、色面、影の段、で書いてください。
+
+| 見た目 | 書き方 | 読み方 |
+|---|---|---|
+| 1980年代 | 1980s anime style | 自然な英語。輪郭は太め。影の段は少ない |
+| 1990年代 | 1990s anime style | 自然な英語。平たい色面と、太めの線 |
+| 2000年代 | 2000s anime style | 自然な英語。清潔な線。年代は一つ |
+| 一コマ | anime screencap | タグ寄りの短い語。画面の端まで絵がある |
+| アニメ塗り | \`anime coloring\` | タグ寄りの短い語。彩色の総称 |
+| セル塗り | \`cel shading\` | タグ寄りの短い語。影の境目がはっきりする |
+| 平塗り | \`flat color\` | タグ寄りの短い語。面が平坦 |
+| 現代のアニメ | modern anime, clean lineart | 自然な英語。年代の語と同時に強くしない |
+| 画面のざらつき | film grain | 自然な英語。強くすると顔が荒れる |
+| 少ない色数 | limited palette | 自然な英語。色を増やさない日 |
+| 太い輪郭 | thick outlines | 自然な英語。線の細目は線画のページ |
+
+**1990年代。影はセル。色面は平ら**
+
+\`\`\`
+1 adult woman, adult, black hair, long hair, white blouse, long skirt,
+standing, simple background,
+1990s anime style, cel shading, flat color
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photorealistic, text
+\`\`\`
+
+**2000年代。清潔な線。成人の男性**
+
+\`\`\`
+1 adult man, adult, short black hair, coat, trousers,
+standing, simple background,
+2000s anime style, anime coloring, clean lineart
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photorealistic, text
+\`\`\`
+
+**一コマ。平塗りと太い輪郭**
+
+\`\`\`
+1 adult woman, adult, black hair, white blouse, long skirt,
+standing, simple background,
+anime screencap, flat color, thick outlines
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photorealistic, text
+\`\`\`
+
+年代の語が無視される日は、塗りを先に外して、年代を人数の直後へ移します。移しても写真に戻るときは、モデルが写真寄りです。語を五つ足すより、アニメ寄りのモデルへ替える方が短いです。film grain は、年代が三枚揃ってから一つ足します。先に足すと、ざらつきだけが残って年代が消えます。`,
+      },
+      {
+        title: '画風指定の書き方（どこに置くか・何語まで）',
+        content: `画風指定は、置く場所と、語の数です。順番は、人数、見た目、服、姿勢、場所、画風を一つ、です。品質の語を使うモデルでは、画風のあとです。画風を文の末尾に長く続けると、服の色だけが残ります。
+
+何語までかは、層を一つ、です。年代なら一つ。画材なら一つ。線の太さは、その層の補助として一つまでです。1980年代と水彩とドットを同じ強さにすると、三つの絵が一つの画面で混ざります。混ぜたい日は、混ぜるのではなく、ファイルを三つに分けます。
+
+実在の作家名、スタジオ名、作品名で画風を指定する書き方は載せません。年代、画材、線の太さ、色の数、で書いてください。
+
+**画材は水彩だけ。人物は固定**
+
+\`\`\`
+1 adult woman, adult, black hair, white blouse, long skirt,
+standing, simple background,
+watercolor medium
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photorealistic, text
+\`\`\`
+
+**漫画は、モノクロの一コマだけ**
+
+\`\`\`
+1 adult man, adult, short black hair, shirt, trousers,
+standing, simple background,
+monochrome, manga panel
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photorealistic, text
+\`\`\`
+
+括弧の重みを付けるなら、画風の語を一つだけ \`(watercolor medium:1.2)\` までにします。1.4 を超えると、画面の端までその質感で埋まります。括弧が二重になる画面では、重みをやめて語順だけを前に動かしてください。漫画の枠が割れて一枚絵に戻るときは [コマ割りのプロンプト](/guides/manga-panel-prompt-guide) です。このページでは、モノクロの一コマを一つ置くところまでです。`,
+      },
+      {
+        title: 'リアル・実写寄りの画風',
+        content: `リアルは、アニメの塗りと同時に強くしません。\`photorealistic\` を置く日は、\`flat color\`、\`anime coloring\`、\`cel shading\` を正向から消します。\`realistic\` は写真寄りの弱い語、\`photorealistic\` は写真に近い語、3d render は立体の描画です。三つを同じ強さにすると、肌が写真で、輪郭だけがアニメの線、という混ざり方になります。今日のリアルは一つです。
+
+人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はコート、ニット、長いズボンのように閉じた冬服か、日常着です。実在の人物は書きません。
+
+**写真に近い。通りに立つ成人**
+
+\`\`\`
+1 adult woman, adult, long coat, scarf, trousers, boots,
+standing, full body, quiet street, overcast,
+photorealistic
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+anime coloring, cel shading, flat color, text
+\`\`\`
+
+**立体。画風は 3d だけ**
+
+\`\`\`
+1 adult man, adult, coat, knit sweater, trousers,
+standing, full body, simple background,
+3d render, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+anime coloring, flat color, text
+\`\`\`
+
+写真にしたいのに線が残るときは、アニメの語が品質のうしろに残っています。正向を音読して、\`anime\` が無いかを確認してから、もう一度だけ出してください。立体にしたいのに写真になるときは、\`photorealistic\` を消して 3d render だけに戻します。両方を残したまま重みを上げると、表面だけがプラスチックの写真になります。`,
+      },
+      {
         title: '画風・媒体の一覧',
         content: `名前は、その層の代表を一つだけ選びます。近い語を二つ強くすると、線の太さや色の数が平均に戻ります。括弧付きのタグは、画面によっては括弧を重みとして読みます。そのときは括弧を外し、うしろの語を自然な英語にしてください。
 
@@ -233,6 +382,24 @@ Avoid: ${NEGATIVE_AGE}
 \`\`\`
 
 同じ文の medium を oil painting、pixel art、ukiyo-e print に替えて比較します。作家の名前や「あのスタジオのように」は書きません。線が太い、影が二段、色が少ない、と特徴で書いてください。
+
+画風指定の自然文は、成人、服、場所を先に書き、最後に画風を一つです。年代と写真を同じ文に置かないでください。
+
+**日本語。1990年代のアニメ**
+
+\`\`\`
+成人の女性。黒髪のロング、白いブラウス、長いスカート。無地の背景に立っています。
+1990年代のアニメの画風です。影は二段で、色面は平ら、輪郭は太めです。
+写真にはしないでください。文字は入れません。
+\`\`\`
+
+**日本語。実写に近い一人**
+
+\`\`\`
+成人の男性。短い黒髪、コート、長いズボン。曇りの通りに、頭から靴まで立っています。
+実写に近い写真です。アニメの平塗りにはしないでください。
+文字は入れません。
+\`\`\`
 
 Illustrious や NovelAI は Danbooru に近いタグの方が反応し、ChatGPT と Gemini は文の方が反応します。SD1.5 は短いタグ、SDXL は文とタグの中間、というようにモデルの癖が違います。同じ文を三つのモデルに貼っても、同じ絵にはなりません。`,
       },

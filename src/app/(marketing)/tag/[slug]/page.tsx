@@ -18,6 +18,7 @@ export const revalidate = REVALIDATE_LIST_SECONDS
 // body-type guide that absorbs every body-related query).
 const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   '身長差': { slug: 'height-difference-pair-prompt', title: '身長差プロンプトのやり方・作り方完全ガイド' },
+  '身長': { slug: 'height-prompt-guide', title: '身長のプロンプト｜cm指定・高身長・低身長の英語【コピペ】' },
   '体格差': { slug: 'body-size-difference-prompt-guide', title: '体格差プロンプト集｜英語タグと筋肉量・肩幅【コピペOK】' },
   'BL': { slug: 'bl-composition-prompt-guide', title: 'BL カップル構図のAIプロンプト完全ガイド' },
   'BL ポーズ': { slug: 'bl-pose-collection-guide', title: 'BL ポーズ集｜AIで再現する男性 2 人の定番 30 ポーズ完全ガイド' },
@@ -55,8 +56,8 @@ const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   '線画': { slug: 'line-art-prompt-guide', title: '線画のプロンプト一覧｜太い線と細い線' },
   '水彩': { slug: 'watercolor-prompt-guide', title: '水彩のプロンプト一覧｜透明水彩とにじみ' },
   '厚塗り': { slug: 'thick-paint-prompt-guide', title: '厚塗りのプロンプト｜英語タグと塗りの例【コピペOK】' },
-  '画風': { slug: 'art-style-prompt-guide', title: '画風プロンプト一覧｜絵柄・塗りの英語呪文【コピペOK】' },
-  '油絵': { slug: 'art-style-prompt-guide', title: '画風プロンプト一覧｜絵柄・塗りの英語呪文【コピペOK】' },
+  '画風': { slug: 'art-style-prompt-guide', title: '画風プロンプト一覧｜アニメ・リアル・漫画の画風指定【コピペ】' },
+  '油絵': { slug: 'art-style-prompt-guide', title: '画風プロンプト一覧｜アニメ・リアル・漫画の画風指定【コピペ】' },
   'ドット絵': { slug: 'pixel-art-prompt-guide', title: 'ドット絵のプロンプト｜スプライトとタイル' },
   'ロングヘア': { slug: 'long-hair-prompt-guide', title: 'ロングヘアプロンプト｜ストレート・黒髪【コピペOK】' },
   'ストレート': { slug: 'long-hair-prompt-guide', title: 'ロングヘアプロンプト｜ストレート・黒髪【コピペOK】' },

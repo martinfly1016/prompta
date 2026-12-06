@@ -1600,7 +1600,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | ちび | \`chibi\` |
 | 8頭身 | 8 heads tall（自然な英語） |
 
-詳しくは [体型プロンプト](/guides/body-type-prompt-guide)、[男性の体型プロンプト](/guides/male-body-type-prompt-guide)、[筋肉質](/guides/muscular-prompt-guide)、[ぽっちゃり](/guides/plump-body-prompt-guide)、[高身長](/guides/tall-height-prompt-guide)、[低身長・小柄](/guides/short-height-petite-prompt)、[デフォルメ・ちびキャラ](/guides/chibi-deformed-prompt-guide) です。二人の差は [身長差プロンプト](/guides/height-difference-pair-prompt)、[体格差プロンプト](/guides/body-size-difference-prompt-guide)、[推しとの身長差](/guides/oshi-height-difference-ai-guide) です。
+詳しくは [体型プロンプト](/guides/body-type-prompt-guide)、[身長のプロンプト](/guides/height-prompt-guide)、[男性の体型プロンプト](/guides/male-body-type-prompt-guide)、[筋肉質](/guides/muscular-prompt-guide)、[ぽっちゃり](/guides/plump-body-prompt-guide)、[高身長](/guides/tall-height-prompt-guide)、[低身長・小柄](/guides/short-height-petite-prompt)、[デフォルメ・ちびキャラ](/guides/chibi-deformed-prompt-guide) です。二人の差は [身長差プロンプト](/guides/height-difference-pair-prompt)、[体格差プロンプト](/guides/body-size-difference-prompt-guide)、[推しとの身長差](/guides/oshi-height-difference-ai-guide) です。
 
 \`\`\`
 1 adult woman, adult, chibi, full body, standing,

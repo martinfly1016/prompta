@@ -36,6 +36,7 @@ import { SEO_BATCH_28_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-a'
 import { SEO_BATCH_29_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-b'
 import { SEO_BATCH_30_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-c'
 import { SEO_BATCH_31_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-d'
+import { SEO_BATCH_33_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-e'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -112,6 +113,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_29_GUIDE_CONTENT,
   ...SEO_BATCH_30_GUIDE_CONTENT,
   ...SEO_BATCH_31_GUIDE_CONTENT,
+  ...SEO_BATCH_33_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1352,11 +1354,11 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 **モダンアニメ風**（深夜アニメ調）:
 \`modern anime, clean lineart, vibrant colors, detailed shading\`
 
-**ジブリ風**（水彩・自然調）:
-\`ghibli style, studio ghibli, watercolor, soft lighting, pastoral scene\`
+**水彩の田園**（やわらかい光と、丘のある背景）:
+\`watercolor, soft lighting, pastoral background, gentle hills, painted sky\`
 
-**新海誠風**（光と空の美しさ）:
-\`makoto shinkai style, beautiful sky, lens flare, detailed clouds, golden hour\`
+**劇的な空**（雲と、低い太陽の光）:
+\`dramatic sky, lens flare, detailed clouds, golden hour, painted clouds\`
 
 **セル画風**（フラットで古典的）:
 \`cel shading, flat color, bold outlines, limited palette\`
@@ -1366,7 +1368,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 画風キーワードは品質タグの**前**に書くと優先度が上がります。「anime style」とリアル系キーワード（photorealistic）は相性が悪いため混ぜないでください。
 
-アニメ以外の画風（厚塗り・水彩・油絵・ドット絵など）は [画風プロンプト一覧](/guides/art-style-prompt-guide) にまとめています。`,
+画風を一覧で探す → [画風プロンプト一覧](/guides/art-style-prompt-guide)。アニメ以外の画風（厚塗り・水彩・油絵・ドット絵など）も同じページです。`,
       },
       {
         title: '表情・感情描写でキャラクターに命を吹き込む',
@@ -2327,7 +2329,9 @@ full body shot
       },
       {
         title: '小柄・高身長軸 + 体格差・身長差テンプレ',
-        content: `「**体型**」は体格だけでなく**身長軸**でも変わります。同じスレンダーでも 150cm の小柄と 180cm の高身長ではキャラ印象が全く違います。
+        content: `身長の指定だけを詳しく → <a href="/guides/height-prompt-guide" class="text-sky-600 hover:underline">身長のプロンプト</a>。
+
+「**体型**」は体格だけでなく**身長軸**でも変わります。同じスレンダーでも 150cm の小柄と 180cm の高身長ではキャラ印象が全く違います。
 
 **1. 小柄 × 大人 — short adult**
 
@@ -3453,7 +3457,7 @@ DALL-E 3 は \`1024×1792\` 縦長で生成可。これをそのままダウン�
     sections: [
       {
         title: '身長差プロンプト作り方 — 2 人以上のキャラを描く時の必須スキル',
-        content: `**身長差プロンプト**（別名: **体格差プロンプト** / **体型差プロンプト**）とは、Stable Diffusion・Midjourney・DALL-E などの AI 画像生成ツールで「**身長や体格の異なる 2 人以上のキャラクターを同じ画面に描く**」ための呪文（指示文）です。
+        content: `**身長差プロンプト**（別名: **体格差プロンプト** / **体型差プロンプト**）とは、Stable Diffusion・Midjourney・DALL-E などの AI 画像生成ツールで「**身長や体格の異なる 2 人以上のキャラクターを同じ画面に描く**」ための呪文（指示文）です。一人の身長をどう指定するかは <a href="/guides/height-prompt-guide" class="text-sky-600 hover:underline">身長のプロンプト</a> です。
 
 日本語では「**身長差**」「**体格差**」「**体型差**」の 3 語がほぼ同じ意味で使われており（厳密な使い分けは [FAQ](#faq) 参照）、本ガイドはこの 3 語すべてに対応します。
 
