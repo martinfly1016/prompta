@@ -37,6 +37,7 @@ import { SEO_BATCH_29_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-b'
 import { SEO_BATCH_30_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-c'
 import { SEO_BATCH_31_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-d'
 import { SEO_BATCH_33_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-e'
+import { SEO_BATCH_34_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-f'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -114,6 +115,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_30_GUIDE_CONTENT,
   ...SEO_BATCH_31_GUIDE_CONTENT,
   ...SEO_BATCH_33_GUIDE_CONTENT,
+  ...SEO_BATCH_34_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -2030,6 +2032,8 @@ prompta.jp のコスプレプロンプト集は SDXL ベースで動作確認済
 
 何も指定せずに「an adult woman」「an adult man」とだけ書くと、AI は学習データの平均値 — つまり「**やや痩せ型でモデル体型の若い大人**」 — に収束します。スレンダー / カーヴィ / 筋肉質 / ぽっちゃり / 小柄 / 高身長 など多様な体型を描き分けるには、明示的なキーワード指定が必須です。
 
+低身長・小柄だけを詳しく → <a href="/guides/short-height-petite-prompt" class="text-sky-600 hover:underline">低身長・小柄のプロンプト</a>。
+
 このガイドの作例はすべて **20歳以上の大人** です。人数は \`1 adult woman\` または \`1 adult man\` と書き、10代・child・teenager は使いません。男性の細身から大柄までの段は <a href="/guides/male-body-type-prompt-guide" class="text-sky-600 hover:underline">男性の体型プロンプト</a> です。
 
 **こんな人におすすめ**:
@@ -2105,7 +2109,9 @@ full body shot, (best quality:1.4)
 | 筋肉質 | \`athletic\` → \`muscular\` → \`bodybuilder\` | 弱→強 | 女性は \`athletic\` 推奨、\`bodybuilder\` は極端 |
 | ぽっちゃり | \`chubby\` → \`plump\` → \`plus-size\` | 弱→中→ファッション | \`fat\` は品質が下がる |
 | グラマー | \`curvy\` / \`healthy build\` / \`plus-size\` | 中 | 曲線は日常の服の形で出す。胸や腰の部位語は使わない |
-| 小柄 | \`petite\` / \`small frame\` | 中 | 必ず \`adult\` とセット。\`tiny\` は子供っぽくなる |
+| 小柄 | \`petite\` / \`small frame\` | 中 | 必ず \`adult, mature\` とセット。\`tiny\` は子供っぽくなる |
+
+低身長・小柄だけを詳しく → <a href="/guides/short-height-petite-prompt" class="text-sky-600 hover:underline">低身長・小柄のプロンプト</a>。年齢を下げて背を作りません。
 | 高身長 | \`tall\` / \`towering\` / \`leggy\` | 中〜強 | 数値 (190cm) より形容詞が確実 |
 
 **肩幅**は、体格の輪郭として一つだけ足します。部分的な形の強調はしません。顔のアップでは肩が画面に入らないので、全身か腰上で確認します。

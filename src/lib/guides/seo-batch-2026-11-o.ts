@@ -647,7 +647,71 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, text
 
 重みは目安です。\`(sitting:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(sitting:1.2\\)\` と書きます。NovelAI の強調は \`{sitting}\` と \`[sitting]\` です。縦長を文末の \`--ar\` で足せるツールがあります。使えるかは、そのツールの公式ドキュメントを確認してください。
 
-\`sitting\` だけだと、椅子があるのか床なのかが残りません。場所を一つ、足の形を一つ、手の位置を一つ、までにしてください。`,
+\`sitting\` だけだと、椅子があるのか床なのかが残りません。場所を一つ、足の形を一つ、手の位置を一つ、までにしてください。座った手の置き場所は [手のポーズのプロンプト](/guides/hand-pose-prompt-guide) です。`,
+      },
+      {
+        title: '座り方の種類（椅子・床・正座・横座り・並んで座る）',
+        content: `「座り方 プロンプト」「プロンプト 座り方」「並んで座る プロンプト」「正座 英語 プロンプト」で先に分けるのは、椅子か、床か、足の折り方か、です。この節は、椅子に座る、床に座る、正座、横座り、二人で並んで座る、の五つです。カメラは目の高さです。下から見上げる角度は使いません。足を大きく開く形は書きません。
+
+2026年12月時点の書き方です。モデルによって効き方が違います。仕様は変わることがあります。長い句は自然な英語で、公式タグとしては断定しません。
+
+| 座り方 | 書き方 | 服と人数 |
+|---|---|---|
+| 椅子に座る | \`sitting on chair\` | 一人。\`1 adult woman\` か \`1 adult man\` |
+| 床に座る | \`sitting on floor\` | 一人。足の形は次の行で一つ |
+| 正座 | \`seiza\` | 一人。畳は一つ。手は膝 |
+| 横座り | side sitting | 自然な英語。長いスカートか長いズボン |
+| 並んで座る | sitting side by side | 自然な英語。\`2 adults\` |
+
+横座りの短い語として yokozuwari が並ぶことがあります。新しく書くときは side sitting を先にします。正座と横座りを同じ強さにすると、膝の向きが平均になります。椅子と床を同じ強さにすると、家具の中に足が溶けます。
+
+**横座り。長いスカート**
+
+\`\`\`
+1 adult woman, adult, side sitting, sitting on floor,
+white blouse, long skirt, hands on lap,
+full body, eye level, simple room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**正座。長いズボン**
+
+\`\`\`
+1 adult man, adult, seiza, tatami,
+shirt, long trousers, hands on lap,
+full body, eye level, simple room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**二人で並んで座る**
+
+\`\`\`
+2 adults, 1 adult woman, 1 adult man, adult,
+sitting side by side on a bench, hands on laps,
+coat, long skirt, shirt, long trousers,
+full body, eye level, park, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, extra people, extra legs
+\`\`\`
+
+床のあぐらは直後の節、椅子にまっすぐ座る全文は、そのあとの「椅子、床、正座、あぐら」です。この節のファイルに、あぐらの語を混ぜないでください。混ぜると、横座りと正座が同じ膝になります。`,
       },
       {
         title: 'あぐらのプロンプト（英語）',

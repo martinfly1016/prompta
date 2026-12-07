@@ -855,6 +855,70 @@ extra people, cropped feet, short skirt, text, logo
 ハイカットが普通のスニーカーに戻るときは、high-top が文の後ろに落ちています。靴の語を服の直後へ移し、低い履き口の語が残っていれば消します。ニーブーツが足首で止まるときは、スカートやコートが靴を隠しています。裾を膝上で止めず、靴の筒が横から見える立ち位置に戻してください。`,
       },
       {
+        title: 'ブーツのプロンプト（ロングブーツ・ショートブーツ・厚底ブーツ・冬のブーツ）',
+        content: `「ブーツ プロンプト」「厚底ブーツ プロンプト」は、靴のページの中でも丈と底で分かれます。この節は、ロングブーツ、ショートブーツ、厚底ブーツ、冬のブーツです。雪の降り方やコートの全体は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の並びは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。役割は一行で分けます。冬のページは天候と外着、服装のページは全身の服、この節は足元の筒と底です。
+
+人がいる枚は、長いズボンか、ロングスカートです。足元は閉じた靴にします。膝より上まで筒が続く形は書きません。筒は膝までで止めます。足だけを画面いっぱいにする構図は使いません。
+
+2026年12月時点の書き方です。モデルによって効き方が違います。仕様は変わることがあります。長い句は自然な英語で、公式タグとしては断定しません。
+
+| ブーツ | 書き方 | 服 |
+|---|---|---|
+| ロングブーツ | knee-high boots | 自然な英語。膝まで。長いスカートか長いズボン |
+| ショートブーツ | \`ankle boots\` | 足首まで。長いズボン |
+| 厚底ブーツ | \`platform boots\` | 底は横から。長いスカート |
+| 冬のブーツ | winter boots | 自然な英語。コートと一つ。公式タグとしては断定しない |
+
+四つを同じ強さにすると、左右で違う靴になります。今日の丈は一つ、底の語は厚底の日だけです。冬のブーツに替える日は、厚底のファイルをコピーして \`platform boots\` を消し、winter boots を一つにします。両方を残すと、底の高さが平均になります。
+
+**ロングブーツ。長いスカート**
+
+\`\`\`
+1 adult woman, adult, long skirt, coat,
+knee-high boots, standing, full body, shoes visible, from the side,
+city sidewalk, soft daylight, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, mismatched shoes, text, logo
+\`\`\`
+
+**ショートブーツ。長いズボン**
+
+\`\`\`
+1 adult man, adult, coat, long trousers,
+ankle boots, standing, full body, shoes visible, from the side,
+simple background, soft daylight, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, mismatched shoes, text, logo
+\`\`\`
+
+**厚底ブーツ。長いスカートと冬のコート**
+
+\`\`\`
+1 adult woman, adult, winter coat, long skirt,
+platform boots, standing, full body, shoes visible, from the side,
+snowy sidewalk, soft daylight, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, mismatched shoes, text, logo
+\`\`\`
+
+底が見えない枚は、\`from the side\` が後ろに落ちています。靴の語を服の直後へ移し、正面の肖像の語が残っていれば消します。筒が足首で止まるロングの枚は、スカートやコートが靴を隠しています。裾を膝上で止めず、筒が横から見える立ち位置に戻してください。`,
+      },
+      {
         title: '素材と色',
         content: `素材は一つ、色は一つです。革と布とゴムを同じ強さにすると、表面がまだらになります。色を三色にすると、左右で違う靴に見えやすくなります。
 

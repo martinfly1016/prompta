@@ -19,7 +19,7 @@ export const SEO_BATCH_9_GUIDE_CONTENT: Record<string, GuideArticle> = {
         title: '目線は目線タグ・顔の向き・構図で決まる',
         content: `「目線 プロンプト」「視線 プロンプト」「カメラ目線 プロンプト」で最初に分けるのは、三つの層です。目がどこを見ているか、顔がどちらを向いているか、カメラがどこにあるか。三つを一つの語で済ませると、目だけがカメラを向いて首がねじれるか、顔は正面なのに目がどこも見ていない絵になります。
 
-目線の語は、顔の向きが決まってから足します。
+目線の語は、顔の向きが決まってから足します。手を振りながらこちらを見る日は、手の動作を [手のポーズのプロンプト](/guides/hand-pose-prompt-guide) で一つにします。
 
 **顔の向きと目線の違い**
 
@@ -1656,7 +1656,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 | キス | \`kiss\` |
 | 壁に手 | \`hand on wall\` |
 
-詳しくは [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、[座り方のプロンプト](/guides/sitting-pose-prompt-guide)、[壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide)、[ダンスのプロンプト](/guides/dance-prompt-guide)、[手・指](/guides/hand-finger-prompt-guide)、[手をつなぐ](/guides/hand-holding-prompt-guide)、[ハグ](/guides/hug-prompt-guide)、[キス](/guides/kiss-prompt-guide)、[壁ドン](/guides/kabedon-prompt-guide)、[お姫様抱っこ](/guides/princess-carry-prompt-guide)、[BL構図](/guides/bl-composition-prompt-guide)、[BLポーズ](/guides/bl-pose-collection-guide) です。
+詳しくは [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、[座り方のプロンプト](/guides/sitting-pose-prompt-guide)、[壁に手をつく・もたれるプロンプト](/guides/wall-pose-prompt-guide)、[ダンスのプロンプト](/guides/dance-prompt-guide)、[手のポーズ](/guides/hand-pose-prompt-guide)、[手・指](/guides/hand-finger-prompt-guide)、[手をつなぐ](/guides/hand-holding-prompt-guide)、[ハグ](/guides/hug-prompt-guide)、[キス](/guides/kiss-prompt-guide)、[壁ドン](/guides/kabedon-prompt-guide)、[お姫様抱っこ](/guides/princess-carry-prompt-guide)、[BL構図](/guides/bl-composition-prompt-guide)、[BLポーズ](/guides/bl-pose-collection-guide) です。
 
 \`\`\`
 2 adults, 1 adult woman, 1 adult man, adult,

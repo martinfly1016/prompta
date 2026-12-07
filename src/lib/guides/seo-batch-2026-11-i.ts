@@ -704,6 +704,58 @@ extra hats, hood, no hat, text
 小さい帽子が画面の外に飛ぶときは、頭の位置が上に寄りすぎています。胸から上の語を残し、頭のてっぺんに余白があると一文で書きます。余白の語と、小さい、を同じ強さにすると、帽子がさらに小さくなって点になります。小ささは、余白が安定してからもう一度だけ足します。点になった枚は、普通の大きさの種類へ戻して、小ささの枝は捨ててください。`,
       },
       {
+        title: 'サンタ帽・魔法使いの帽子・三角帽子（イベント・ファンタジー）',
+        content: `検索では、サンタ帽、魔法使いの帽子、三角帽子が、種類の依頼と一緒に出ます。この節は、その三つだけです。赤い季節の衣装の全体は [クリスマスのプロンプト](/guides/christmas-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。役割は一行で分けます。あちらのページは衣装の全体、この節は頭の形です。
+
+一枚につき帽子は一つです。サンタ帽と魔法使いの円錐を同じ強さにすると、先が折れた中間の形になります。三角帽子は \`tricorne\` です。先の尖った円錐とは別のファイルにします。旗や骨の印、記章は書きません。印を足すと、既存の物語の帽に寄ります。
+
+2026年12月時点の書き方です。モデルによって効き方が違います。仕様は変わることがあります。\`santa hat\`、\`wizard hat\`、\`tricorne\` は短い語として使われることがあります。公式タグとしては断定しません。
+
+**サンタ帽。閉じたコート**
+
+\`\`\`
+1 adult man, adult, santa hat, winter coat, scarf, long trousers,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, wizard hat, tricorne, text
+\`\`\`
+
+**魔法使いの円錐。つばの下に顔**
+
+\`\`\`
+1 adult woman, adult, wizard hat, robe, long sleeves,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, santa hat, tricorne, hood, text
+\`\`\`
+
+**三角帽子。印は無し**
+
+\`\`\`
+1 adult man, adult, tricorne, coat, long trousers,
+upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, wizard hat, santa hat, text
+\`\`\`
+
+先が折れた枚は、もう一方の尖った帽子の語が残っています。今日の種類以外を消してから、もう一度出します。杖や円陣は、このファイルには足しません。足すと、つばの確認が光で飛びます。`,
+      },
+      {
         title: '大人のテンプレ',
         content: `テンプレは、種類が違うのでファイルを分けます。魔女帽はファンタジーのページのローブと一緒に置いても、杖や円陣はこのページでは書きません。サンタ帽の赤い衣装の全体はクリスマスのページです。ここでは、帽子の形だけを確認します。
 

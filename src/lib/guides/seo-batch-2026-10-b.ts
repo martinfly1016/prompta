@@ -15,7 +15,7 @@ export const SEO_BATCH_2_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '低身長・小柄は、大人の一人絵で指定する',
-        content: `「低身長 プロンプト」「小柄 プロンプト」「背が低い」で探しているのは、一人のキャラクターを大人のまま低く見せる英語タグです。身長の指定そのものの入口は [身長のプロンプト](/guides/height-prompt-guide) です。このページは **20歳以上の大人** だけを扱います。身長を下げるために年齢を下げる書き方は使いません。子ども・10代に見えるタグはポジティブに置かず、ネガティブプロンプトに入れます。
+        content: `「低身長 プロンプト」「小柄 プロンプト」「背が低い」で探しているのは、一人のキャラクターを大人のまま低く見せる英語タグです。身長の指定そのものの入口は [身長のプロンプト](/guides/height-prompt-guide)、体の幅や筋肉の入口は [体型プロンプト](/guides/body-type-prompt-guide) です。\`petite\` と \`short stature\` は、\`adult, mature\` と離しません。このページは **20歳以上の大人** だけを扱います。身長を下げるために年齢を下げる書き方は使いません。子ども・10代に見えるタグはポジティブに置かず、ネガティブプロンプトに入れます。
 
 身長は比較がないと絵に出ません。一人が画面の中央に立っているだけだと、モデルは平均的な脚の長さに戻します。\`petite\` を入れたうえで、全身を入れ、ドアやカウンターなど高さの分かるものを一緒に置いてください。
 
@@ -108,7 +108,7 @@ cm の数字（例: 150cm）は、モデルが実寸として守るとは限り�
 **大人の小柄・全身**
 
 \`\`\`
-1 adult woman, young adult, 20s, petite, short stature,
+1 adult woman, adult, mature female, young adult, 20s, petite, short stature,
 slim, standing, full body, next to a doorway,
 looking up, casual knit sweater, long skirt, soft daylight
 \`\`\`
@@ -116,7 +116,7 @@ looking up, casual knit sweater, long skirt, soft daylight
 **大人の低身長の男性**
 
 \`\`\`
-1 adult man, 25-years-old, adult, petite, short stature,
+1 adult man, 25-years-old, adult, mature, petite, short stature,
 average build, standing, full body, hands in pockets,
 coat, city street, overcast
 \`\`\`
@@ -124,7 +124,7 @@ coat, city street, overcast
 **高い椅子に座る**
 
 \`\`\`
-1 adult woman, young adult, petite, small frame,
+1 adult woman, adult, mature female, young adult, petite, small frame,
 sitting on a tall chair, legs dangling, full body,
 cafe, window light, blouse, trousers
 \`\`\`
@@ -132,7 +132,7 @@ cafe, window light, blouse, trousers
 **カウンターと比較する**
 
 \`\`\`
-1 adult woman, adult, petite, short stature, slim,
+1 adult woman, adult, mature female, petite, short stature, slim,
 standing at a kitchen counter, the counter reaches her chest,
 full body, indoors, casual clothes, warm lamp
 \`\`\`
@@ -358,7 +358,9 @@ ${NEGATIVE_CHILD}, french kiss, tongue, saliva, open mouth
       },
       {
         title: '抱きつく、抱きしめる、抱き合う',
-        content: `日本語では、相手に体を預ける動きが抱きつく、両腕で包む動きが抱きしめる、両方が腕を回す動きが抱き合う、と分かれます。英語も一つにします。短い語と、文で説明する語を同じ強さにすると、腕の高さが平均になります。
+        content: `抱き合うは、成人二人です。人数は \`2 adults\`、短い語は \`hug\` と \`mutual hug\` です。両方が腕を回す形だけを、この節の見本にします。
+
+日本語では、相手に体を預ける動きが抱きつく、両腕で包む動きが抱きしめる、両方が腕を回す動きが抱き合う、と分かれます。英語も一つにします。短い語と、文で説明する語を同じ強さにすると、腕の高さが平均になります。
 
 | 日本語 | 短い語 | 自然な英語 | 扱い |
 |---|---|---|---|
@@ -530,7 +532,26 @@ conjoined, merged bodies, ${NEGATIVE_CHILD}
       },
       {
         title: '頭を寄せる密着',
-        content: `「密着」「密着する」「体を密着させる」を、このページでは頭と頬と肩の距離として書きます。肩を並べる、頬と頬、頭を肩に預ける、互いの腕が背中にある近い抱擁、までです。このページは性的なポーズを扱いません。胸を合わせる書き方、押しつける書き方、脚を絡める書き方、またがる書き方、横になって重ねる書き方は入れません。
+        content: `「密着 プロンプト」で先に直すのは、距離が近い構図の崩れです。二人の肩が近づくと、体が重なって溶けます。この節の密着は、距離が近い構図の崩れ対策です。服を着たまま、横並びか、肩が触れる抱擁で止めます。額を合わせる書き方は使いません。
+
+「密着」「密着する」「体を密着させる」を、このページでは頭と頬と肩の距離として書きます。肩を並べる、頬と頬、頭を肩に預ける、互いの腕が背中にある近い抱擁、までです。このページは性的なポーズを扱いません。胸を合わせる書き方、押しつける書き方、脚を絡める書き方、またがる書き方、横になって重ねる書き方は入れません。
+
+**横並び。重ならない距離**
+
+\`\`\`
+2 adults, 1 adult woman and 1 adult man, adult,
+standing side by side, a small gap between them,
+fully clothed, coat, long skirt, shirt, long trousers,
+from side, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, missing arms, fused arms, extra hands,
+conjoined, merged bodies, ${NEGATIVE_CHILD}
+\`\`\`
+
 
 短い語では \`cheek-to-cheek\`、\`heads together\`、\`head on shoulder\`、\`mutual hug\` が使われることがあります。公式タグとしては断定しません。close mutual hug は自然な英語です。四つを同じ強さにすると、顔の位置が平均で溶けます。今日足すのは一つです。
 
