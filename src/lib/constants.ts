@@ -839,8 +839,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hug-prompt-guide',
-    title: '抱きつく・ハグのプロンプト｜抱きしめる・密着',
-    description: '抱きつく、抱き合う、抱きしめる、後ろから、腕に抱きつく、肩を抱く、密着の英語プロンプト。服を着た大人のカップル、友人、家族の書き方を解説します。',
+    title: '抱きつく・抱き合うプロンプト｜ハグ・密着の英語【コピペ】',
+    description: '抱きつく、抱き合う、抱きしめる、密着の英語と、成人2人の服を着たハグのコピペ例、腕が増えるときの崩れ対策を解説します。',
     targetKeyword: '抱きつく プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1045,6 +1045,13 @@ export const GUIDES: Guide[] = [
     title: '手のプロンプト一覧｜手の位置・手を振る・崩れ対策【コピペ】',
     description: '手のプロンプトを、手の位置、手を振る、手を伸ばす、指の崩れ対策まで英語でコピペ。腰、頬杖、ポケット、ピースと、指が増えるときや腕が短く見えるときの直し方を解説します。',
     targetKeyword: '手 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'hand-pose-prompt-guide',
+    title: '手のポーズのプロンプト｜手を振る・手を伸ばす・手の位置【コピペ】',
+    description: '手を振る、手を伸ばす、手を合わせる、手の位置を英語でコピペ。崩れにくい書き方と、服を着た成人の片手・両手・祈りの手の例を解説します。',
+    targetKeyword: '手のポーズ プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1344,8 +1351,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hat-prompt-guide',
-    title: '帽子のプロンプト一覧｜種類別の英語名・かぶり方【コピペOK】',
-    description: '帽子のプロンプトを種類別に整理。キャップ、ハット、ハンチング、キャスケット、麦わらの英語、色と飾り、かぶり方、髪との境目、二つ出るときの直し方をコピペで解説。',
+    title: '帽子のプロンプト｜キャップ・ベレー・ニット帽・サンタ帽【コピペ】',
+    description: '帽子のプロンプトを英語でコピペ。キャップ、ベレー、ニット帽、サンタ帽の書き方と、魔法使いの帽子、三角帽子、髪との境目の直し方を解説します。',
     targetKeyword: '帽子 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1421,8 +1428,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'shoes-prompt-guide',
-    title: '靴のプロンプト一覧｜ローファー・ブーツ・厚底の英語【コピペ】',
-    description: '靴のプロンプトを種類別に英語でコピペ。ローファー、パンプス、スニーカー、ブーツ、厚底まで、全身で見せる書き方と、左右が揃わないときの直し方を解説します。',
+    title: '靴のプロンプト｜ブーツ・スニーカー・パンプスの英語【コピペ】',
+    description: '靴のプロンプトを英語でコピペ。ブーツ、スニーカー、パンプスの書き方と、ロングブーツ、ショートブーツ、厚底ブーツ、冬のブーツを、長いズボンかロングスカートの成人向けに解説します。',
     targetKeyword: '靴 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1561,8 +1568,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'sitting-pose-prompt-guide',
-    title: '座り方のプロンプト一覧｜あぐら・正座・椅子の英語',
-    description: '座り方のプロンプトを、あぐらと正座の英語、椅子と床、座布団、斜め座り、膝を抱える形まで解説。体が浮くときと、足が折れるときの直し方つき。',
+    title: '座り方のプロンプト｜椅子・床・正座・横座り・並んで座る【コピペ】',
+    description: '座り方のプロンプトを英語でコピペ。椅子に座る、床に座る、正座、横座り、二人で並んで座る書き方と、足が折れるときの直し方を解説します。',
     targetKeyword: '座り方 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1923,6 +1930,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   },
   'hand-finger-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
+    categories: ['anime', 'camera'],
+  },
+  'hand-pose-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['anime', 'camera'],
   },
   'lighting-prompt-guide': {

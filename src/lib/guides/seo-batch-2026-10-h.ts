@@ -680,6 +680,8 @@ school uniform, short skirt, revealing clothes, hat, text, shadow
 
 登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。胸の前、脚の付け根、太ももの上には手を置きません。相手の体に手を置くのは、握手の節だけです。指を口に入れるポーズは書きません。
 
+動きごとのコピペは [手のポーズのプロンプト](/guides/hand-pose-prompt-guide) です。振る、伸ばす、合わせる、置く、はあちらで場面ごとに分けます。このページは、指の崩れと、位置の表を残します。
+
 立ち方の全般は [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、顔の感情は [表情プロンプト](/guides/stable-diffusion-expression-prompt)、画面に入る体の範囲は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。男性の立ち姿は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) です。作例の並びは [アニメプロンプト集](/prompts/anime) です。骨格の参照で手の位置を寄せる手順は [ControlNetの使い方](/guides/controlnet-guide) です。検出して描き直す拡張は [ADetailerの使い方](/guides/adetailer-face-fix-guide) で、手のモデルは短く触れるだけです。
 
 手を直す記録は、変えた語を一つだけ残します。ネガティブを足した枚、\`upper body\` に変えた枚、ポーズを一つに減らした枚、を同じプロンプトにまとめないでください。良くなった理由が消えます。指が多い枚と、指が溶けて境界の無い枚は、直しが違います。多いときは単純なポーズに戻し、溶けているときは持つ物を一つにするか、手を画面の端に出します。同じ失敗の枚に、同じ修正を三回重ねても、原因の語は動きません。
@@ -1017,7 +1019,7 @@ school uniform, short skirt, revealing clothes
       },
       {
         title: '手を振る',
-        content: `「手を振る プロンプト」「プロンプト 手を振る」は、合図の手です。短い語は \`waving\` です。こちらへ振るなら \`waving at viewer\` を一つ足します。公式タグとしては、長い句を断定しません。モデルによって効き方が違います。
+        content: `動きごとのコピペ → [手のポーズのプロンプト](/guides/hand-pose-prompt-guide)。「手を振る プロンプト」「プロンプト 手を振る」は、合図の手です。短い語は \`waving\` です。こちらへ振るなら \`waving at viewer\` を一つ足します。公式タグとしては、長い句を断定しません。モデルによって効き方が違います。
 
 片手か両手かを先に決めます。片手なら、もう片方は体の横か腰、と書きます。両手なら both hands waving と自然な英語にし、\`waving\` だけが片手に戻るときは both hands を前へ移します。挨拶は、笑顔と、こちらを見る、を足します。別れのバイバイは、同じ \`waving\` に、goodbye を自然な英語で一つ足すか、手を小さく横へ動かす、と書きます。挨拶と別れを同じ強さにすると、表情が平均になります。
 
@@ -1067,7 +1069,7 @@ ${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, moti
       },
       {
         title: '手を伸ばす・POV',
-        content: `手を伸ばすのは \`outstretched arm\`、こちらへ届くのは \`reaching towards viewer\`、棚や空へ上げるのは \`reaching up\` です。\`reaching\` は伸ばす動作の短い語です。\`pov\` は、カメラが手の持ち主に近い見え方です。成人の、中立な場面だけにします。例は、手を貸して立ち上がる手伝い、杯を渡す、棚の上の本へ手を伸ばす、です。
+        content: `動きごとのコピペ → [手のポーズのプロンプト](/guides/hand-pose-prompt-guide)。手を伸ばすのは \`outstretched arm\`、こちらへ届くのは \`reaching towards viewer\`、棚や空へ上げるのは \`reaching up\` です。\`reaching\` は伸ばす動作の短い語です。\`pov\` は、カメラが手の持ち主に近い見え方です。成人の、中立な場面だけにします。例は、手を貸して立ち上がる手伝い、杯を渡す、棚の上の本へ手を伸ばす、です。
 
 手前に伸びた腕は、短縮で手が巨大になり、腕が短く見えます。直すときは、手を画面の三分の一までに戻し、\`from front\` の上半身にして、\`pov\` を一度外します。外しても短いときは、\`outstretched arm\` を人数の近くへ移し、\`reaching towards viewer\` は消します。両方を同じ強さにすると、腕の長さが平均で止まります。モデルによって効き方が違います。
 

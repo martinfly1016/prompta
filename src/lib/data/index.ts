@@ -176,6 +176,8 @@ const GUIDE_COPY_WINS = [
   'kimono-prompt-guide',
   'braid-prompt-guide',
   'hand-finger-prompt-guide',
+  'hat-prompt-guide',
+  'sitting-pose-prompt-guide',
   'male-hairstyle-prompt-guide',
   'art-style-prompt-guide',
   'snow-winter-prompt-guide',

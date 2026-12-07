@@ -1440,7 +1440,7 @@ Installed から再起動
 起動したターミナルも止めて、もう一度起動
 \`\`\`
 
-手のモデル \`hand_yolov8n.pt\` は、指の文章を直したあとで試します。手のプロンプトは [手と指のプロンプト](/guides/hand-finger-prompt-guide) です。このページの本筋は顔です。
+手のモデル \`hand_yolov8n.pt\` は、指の文章を直したあとで試します。手のプロンプトは [手と指のプロンプト](/guides/hand-finger-prompt-guide) です。動作を一つへ戻す文は [手のポーズのプロンプト](/guides/hand-pose-prompt-guide) です。このページの本筋は顔です。
 
 顔のモデルを二つ同時にオンにしないでください。\`face_yolov8n.pt\` と \`face_yolov8s.pt\` を同じ生成で比べるときは、別々の一枚にします。s の方が常に良い、という順位は README の表からは読みません。表は対象の種類を書いているだけで、こちらの絵での優劣は Seed を固定した二枚で見ます。mediapipe の顔は、README が realistic の顔と書いています。アニメの線の顔に最初から mediapipe を選ぶ理由は、表にはありません。アニメの一枚は YOLO の顔から試します。
 
