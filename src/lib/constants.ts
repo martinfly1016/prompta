@@ -1589,7 +1589,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'mesh-inner-color-hair-prompt-guide',
-    title: 'インナーカラー・メッシュ｜英語・前髪・赤【コピペ】',
+    title: 'インナーカラー・メッシュのプロンプト｜前髪・赤の英語【コピペ】',
     description: 'インナーカラーとメッシュの英語（colored inner hair / streaked hair）と、前髪メッシュ・赤メッシュ・ピンクのインナーカラーのコピペ例を解説します。',
     targetKeyword: 'メッシュ プロンプト',
     monthlySearchVolume: 0,
@@ -1694,7 +1694,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'fashion-style-prompt-guide',
-    title: 'ファッション系統のプロンプト｜ストリート・Y2K【コピペ】',
+    title: 'ファッション系統のプロンプト｜ストリート・Y2K・量産型【コピペ】',
     description: 'ストリート、Y2K、パンク、ゴシック、ガーリー、量産型、韓国風などファッション系統の英語プロンプトを全身コーデでコピペ。系統が出ないときの直し方も解説します。',
     targetKeyword: 'ファッション プロンプト',
     monthlySearchVolume: 0,

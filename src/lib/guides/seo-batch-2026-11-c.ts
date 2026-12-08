@@ -240,7 +240,7 @@ revealing clothes
       },
       {
         title: '仕事着・役割の衣装',
-        content: `仕事着は、役割を一つにします。厨房と診療と鎧を同じ強さにすると、白衣と板金が溶きます。警察と軍隊は書きません。特定の衣装を部品に分ける考え方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、職業の衣装の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。
+        content: `仕事着は、役割を一つにします。厨房と診療と鎧を同じ強さにすると、白衣と板金が溶けます。警察と軍隊は書きません。特定の衣装を部品に分ける考え方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、物語の職業衣装（騎士・魔法使いなど）は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。
 
 | 英語タグ | 日本語 | メモ |
 |---|---|---|
