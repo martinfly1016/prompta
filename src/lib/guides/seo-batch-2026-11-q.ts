@@ -16,7 +16,7 @@ export const SEO_BATCH_25_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '男性の体型は、着た服の輪郭で書く',
-        content: `「男性 体型 プロンプト」「体型 プロンプト 男性」「体格 プロンプト 男性」「プロンプト 体型 男」で探しているのは、成人の男性の細さ、普通、がっしり、大柄を英語で分ける書き方です。検索では、太った男性、細身の男性、体格がいい、大きい男、痩せた男、が同じ語の近くに並びます。欲しいのは体の輪郭です。肌の露出ではありません。
+        content: `「男性 体型 プロンプト」「体型 プロンプト 男性」「体格 プロンプト 男性」「プロンプト 体型 男」で探しているのは、成人の男性の細さ、普通、がっしり、大柄を英語で分ける書き方です。検索では、マッチョ、胸筋、大男、太め、細身、が同じ語の近くに並びます。欲しいのは体の輪郭です。肌の露出ではありません。胸の厚みは、沿うシャツの張りで書きます。
 
 このページは、服を着た成人男性の体型だけを担当します。体型の入口は [体型プロンプト](/guides/body-type-prompt-guide) のままです。役割は一行で分けます。入口のページは女性も含む全体、このページは男性の階段です。一人の男性を髪と服から組み立てる入口は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) です。作例の並びは [体型プロンプト集](/prompts/body-type) です。
 
@@ -161,7 +161,7 @@ narrow shoulders, loose shirt, feminine, woman
       },
       {
         title: '年齢感は、成人の世代を一つ',
-        content: `世代は一つです。young adult man、middle-aged man、elderly man は自然な英語です。公式タグとしては断定しません。\`adult\` は消しません。年齢を下げる語は正向に置きません。
+        content: `世代は一つです。young adult man、middle-aged man、elderly man は自然な英語です。公式タグとしては断定しません。\`adult\` は消しません。年齢を下げる語は正向に置きません。年齢の段階そのものは [年齢プロンプト](/guides/age-prompt-guide) です。このページの人は成人です。
 
 若い成人と中年を同じ強さにすると、顔の年齢が平均で止まります。老年の日は、髪の色を gray hair か white hair の一方にして、黒髪の語は消します。髪の色の全体は [髪色プロンプト](/guides/hair-color-prompt-guide) です。
 
@@ -330,6 +330,108 @@ ChatGPT や Gemini では、上の自然文を使います。Stable Diffusion �
 
 年齢の語を足した日も、体型の行は動かしません。中年の顔にしたら肩が落ちた、という枚は、世代の語を一旦外して体型だけに戻します。戻った肩が元の幅なら、世代の語が体型より前に強すぎた、ということです。世代は体型のうしろへ移し、重みは付けません。`,
       },
+      {
+        title: '胸筋・胸板と、マッチョ',
+        content: `胸の厚みは、着たシャツの前が張ることで書きます。肌は出しません。\`broad chest\` は胸板が広い、\`wide chest\` は胸が広い、\`defined chest under a fitted t-shirt\` は沿う T シャツの下に胸の線がある、という自然な英語です。\`muscular build\` は全身の厚みです。四つを同じ強さにすると、胸だけが平均の位置で膨らみ、肩の線が消えます。今日は、全身の段を一つ、胸の句を一つ、です。
+
+マッチョは \`muscular male\`、運動している体は \`athletic build\`、細マッチョは \`lean muscular\` です。公式タグとしては断定しません。モデルによって効き方が違います。段階を盛る書き方の全体は [筋肉質プロンプト](/guides/muscular-prompt-guide)、体型の入口は [体型プロンプト](/guides/body-type-prompt-guide) です。このページでは、服を着た成人男性の一段までです。
+
+| 日本語 | 英語 | 服の上での見え方 |
+|---|---|---|
+| 胸板が広い | \`broad chest\` | 沿うシャツの前が張る |
+| 胸が広い | \`wide chest\` | 肩から胸にかけてシャツが張る |
+| 胸の線 | defined chest under a fitted t-shirt | 自然な英語。肌は出さない |
+| 筋肉質 | \`muscular build\` | 肩、腕、胴が厚い |
+| マッチョ | \`muscular male\` | 男性の筋肉質。一段として置く |
+| 運動している体 | \`athletic build\` | 厚みは少し。日常の服で足りる |
+| 細マッチョ | \`lean muscular\` | 細いのに肩がある |
+
+**沿う T シャツで胸板**
+
+\`\`\`
+1 adult man, adult, muscular build, defined chest under a fitted t-shirt,
+fitted t-shirt, trousers, standing, full body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+slim, skinny, feminine, woman, open clothes
+\`\`\`
+
+**細マッチョ。肩があって胴は細い**
+
+\`\`\`
+1 adult man, adult, lean muscular, athletic build,
+fitted t-shirt, trousers, standing, full body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+heavyset, obese, feminine, woman, open clothes
+\`\`\`
+
+胸の句を 1.4 以上にすると、シャツの前だけが板のように飛びます。上げるのは 1.2 までを目安にし、それでも動かなければ語の位置を人数の直後へ移します。`,
+      },
+      {
+        title: '大男・大柄',
+        content: `大男と大柄は、背の高さと、骨格の幅が混ざった検索です。\`large build\` は骨格ごと大きい、\`tall and broad\` は高くて広い、\`burly\` は骨太、\`towering\` は周囲の物より頭が高い、という自然な英語です。公式タグとしては断定しません。\`tall\` だけだと幅が変わりません。幅だけを \`large\` の一語にすると、顔まで大きくなることがあります。名詞まで書いてください。
+
+扉や天井は、大きさを比べる物です。standing in a doorway と、head near the top of the door frame を自然な英語で一つずつ足すと、背が枠との対比で残ります。天井の語と扉の語を同じ強さにすると、部屋の高さが平均で止まります。今日は扉か、天井か、一方です。高さの調整そのものは [高身長プロンプト](/guides/tall-height-prompt-guide) です。二人の差は [体格差プロンプト](/guides/body-size-difference-prompt-guide) です。
+
+| 日本語 | 英語 | 服の上での見え方 |
+|---|---|---|
+| 大柄 | \`large build\` | シャツの肩と胴が広い |
+| 高くて広い | \`tall and broad\` | 全身で、頭が枠に近い |
+| 骨太 | \`burly\` | コートの肩が張る |
+| 周囲より高い | \`towering\` | 扉の上端や天井との対比 |
+
+**扉の上端に頭が近い。全身**
+
+\`\`\`
+1 adult man, adult, large build, tall and broad, burly,
+buttoned shirt, trousers, standing in a doorway,
+head near the top of the door frame,
+full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+slim, petite, feminine, woman
+\`\`\`
+
+扉の枠が体に溶けるときは、背景を無地に戻し、door frame を一つだけ残します。街の看板を同じ日に足さないでください。`,
+      },
+      {
+        title: '太め・ふくよか',
+        content: `太めとふくよかは、服のゆとりで書く丸みです。からかう言い方は使いません。\`chubby\`、\`heavyset\`、\`stocky\`、\`plump\` が、短い語や自然な英語として使われることがあります。公式タグとしては断定しません。四つを同じ強さにすると、どれでもない平均の幅になります。今日は一つです。丸みの段階の詳細は [ぽっちゃりプロンプト](/guides/plump-body-prompt-guide) です。
+
+\`stocky\` は背の高さではなく幅です。\`heavyset\` はゆとりのある服で見える厚みです。\`plump\` と \`chubby\` は丸みの側です。筋肉の \`muscular\` と同時に強くすると、胸の張りのせいか、服のゆとりのせいかが残りません。
+
+**ゆとりのあるシャツ。太め**
+
+\`\`\`
+1 adult man, adult, heavyset, loose shirt, trousers,
+standing, full body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+slim, skinny, muscular, feminine, woman
+\`\`\`
+
+ゆとりが消えてシャツが体に張り付くときは、fitted を消して loose shirt を人数の直後へ移します。逆に細すぎる枚は、slim が正向に残っていないかを先に見ます。`,
+      },
     ],
     faq: [
       {
@@ -355,6 +457,14 @@ ChatGPT や Gemini では、上の自然文を使います。Stable Diffusion �
       {
         q: '二人の体格差はこのページですか',
         a: '一人の体型がこのページです。二人の差は体格差プロンプトと身長差メーカー、並びの確認は身長差シミュレーターです。',
+      },
+      {
+        q: '胸筋は英語で何ですか',
+        a: '胸板の広さは broad chest、胸の広さは wide chest、沿う T シャツの下の線は defined chest under a fitted t-shirt です。全身の厚みは muscular build です。肌は出さず、服の張りで書きます。モデルによって効き方が違います。',
+      },
+      {
+        q: '大男・大柄の英語は何ですか',
+        a: '骨格の大きさは large build、高くて広いのは tall and broad、骨太は burly、周囲の物より頭が高いのは towering です。扉の上端との対比は、高さを幅と分けて見るときに足します。高さだけの調整は高身長のページです。',
       },
     ],
   },

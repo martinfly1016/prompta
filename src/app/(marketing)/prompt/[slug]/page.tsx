@@ -57,7 +57,7 @@ const PROMPT_GUIDE_PINS: Record<string, string[]> = {
   'braid-sidelocks-body-markings': ['braid-prompt-guide'],
   'french-braid-blonde-long-hair': ['braid-prompt-guide'],
   'blue-braided-hair-pink-eyes': ['braid-prompt-guide', 'eye-prompt-guide'],
-  'straight-long-black-hair-glossy': ['long-hair-prompt-guide'],
+  'straight-long-black-hair-glossy': ['long-hair-prompt-guide', 'straight-hair-prompt-guide'],
   'wedding-shiromuku-japanese': ['kimono-prompt-guide'],
   'hair-color-natural-simulation': ['hair-color-prompt-guide'],
   'fantasy-swordswoman-confident': ['fantasy-outfit-prompt-guide'],
@@ -104,6 +104,11 @@ const PROMPT_GUIDE_PINS: Record<string, string[]> = {
   'business-suit-woman-8s35': ['clothing-prompt-guide'],
   'uniform-medical-doctor': ['suit-lab-coat-prompt-guide'],
   'uniform-medical-doctor-white-coat': ['suit-lab-coat-prompt-guide'],
+  'remove-mole-natural-keep': ['mole-freckles-prompt-guide'],
+  'bl-couple-rooftop-sunset': ['rooftop-prompt-guide'],
+  'chalk-blackboard-sketch': ['blackboard-prompt-guide'],
+  'height-diff-hetero-couple-classic': ['height-difference-pair-prompt'],
+  'bodytype-diff-bodybuilder-female-slim-male-extreme': ['body-size-difference-prompt-guide', 'muscular-prompt-guide'],
 }
 
 function isDoctorLabCoatPrompt(slug: string): boolean {

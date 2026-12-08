@@ -14,7 +14,7 @@ export const SEO_BATCH_3_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '髪色プロンプトの基本',
-        content: `「髪色 プロンプト」で必要なのは、色の名前を髪に結びつける書き方です。\`blonde\` だけだと服や背景まで黄色くなりやすいので、人物の直後に \`blonde hair\` のように「色名 + hair」を置きます。
+        content: `「髪色 プロンプト」で必要なのは、色の名前を髪に結びつける書き方です。\`blonde\` だけだと服や背景まで黄色くなりやすいので、人物の直後に \`blonde hair\` のように「色名 + hair」を置きます。メッシュとインナーカラーの細かい指定は [インナーカラー・メッシュのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。
 
 明るさは色名の前に足します。\`light\`、\`dark\`、\`pale\` です。\`light brown hair\` は明るい茶、\`dark blue hair\` は深い青、\`pale blonde hair\` は薄い金です。色を増やす前に、地の色を一つ決めてください。
 
@@ -186,7 +186,7 @@ blonde hair, yellow hair, elderly, wrinkles
       },
       {
         title: 'メッシュ・インナーカラー・毛先カラー',
-        content: `筋、内側の色、毛先の色は、地の色のうしろに一つだけ足します。置き方の表、前髪だけの筋、男性の筋、色が服へ移るときの分け方は、専用のページにまとめています。
+        content: `筋、内側の色、毛先の色は、地の色のうしろに一つだけ足します。メッシュとインナーカラーの細かい指定は [インナーカラー・メッシュのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。置き方の表、前髪だけの筋、男性の筋、色が服へ移るときの分け方は、専用のページにまとめています。この節は入口の一文で止めます。
 
 <a href="/guides/mesh-inner-color-hair-prompt-guide" class="text-sky-600 hover:underline">詳しくはメッシュ・インナーカラーのプロンプト</a>
 

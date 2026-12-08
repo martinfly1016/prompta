@@ -28,7 +28,7 @@ export const SEO_BATCH_11_GUIDE_CONTENT: Record<string, GuideArticle> = {
 | 形 | long | 丈や幅。膝より下を起点 |
 | 服名 | coat | 色と素材のうしろ |
 
-種類の入口は、[ドレスプロンプト](/guides/dress-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、[着物プロンプト](/guides/kimono-prompt-guide)、[ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、[マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、[メイド服プロンプト](/guides/maid-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[アクセサリープロンプト](/guides/accessory-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
+種類の入口は、[ドレスプロンプト](/guides/dress-prompt-guide)、[コートのプロンプト](/guides/coat-prompt-guide)、[パーカーのプロンプト](/guides/hoodie-prompt-guide)、[私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide)、[スーツ・白衣プロンプト](/guides/suit-lab-coat-prompt-guide)、[着物プロンプト](/guides/kimono-prompt-guide)、[ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、[マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、[メイド服プロンプト](/guides/maid-outfit-prompt-guide)、[コスプレプロンプト](/guides/cosplay-prompt-guide)、[靴のプロンプト](/guides/shoes-prompt-guide)、[帽子のプロンプト](/guides/hat-prompt-guide)、[アクセサリープロンプト](/guides/accessory-prompt-guide) です。系統（ストリート、Y2K、パンク、ガーリーなど）ごとの全身コピペは [ファッション系統のプロンプト](/guides/fashion-style-prompt-guide) です。このページは、服の全体を見渡す入口のままです。一覧の使い方は、1行に服を3〜4点までです。五点目から、袖と裾が平均になります。
 
 人物は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。動物や静物だけを描くときは人数を書きません。このページは成人の、着た服だけです。丈は膝より下を起点にします。\`long skirt\`、\`pleated long skirt\`、\`wide-leg pants\` のように、どこまで布があるかを書きます。
 
@@ -93,6 +93,8 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, revealing clothes
 | tunic | チュニック | 腰より長いトップス |
 | overshirt | オーバーシャツ | シャツの上のシャツ |
 | shirt jacket | シャツジャケット | 薄手の羽織り |
+| cable-knit sweater | ケーブルニット | 編み目が太い。顔の近くは単純に |
+| mock-neck sweater | モックネック | 折り返しの無い高い首元 |
 
 アウターは、トップスが決まってから足します。\`coat\` だけだと、トレンチにもダウンにも寄ります。
 
@@ -114,6 +116,8 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, revealing clothes
 | raincoat | レインコート | 雨。表面が光る |
 | cape | ケープ | 袖が消えやすい |
 | cloak | クローク | ファンタジーに寄る。現代なら coat |
+| field jacket | フィールドジャケット | ポケットが多い。アウトドア |
+| bomber jacket | ボンバージャケット | 短い。裾にリブが出やすい |
 
 **ブラウスとカーディガン**
 
@@ -167,6 +171,8 @@ revealing clothes
 | knee-length skirt | 膝丈スカート | 膝で止める起点 |
 | pleated long skirt | ロングプリーツ | ひだと長さを両方 |
 | a-line skirt | Aラインスカート | 裾が広がる。丈は別に書く |
+| flared skirt | フレアスカート | 裾が広がる。丈は long か knee-length |
+| fitted knee-length skirt | タイトスカート（膝下） | 膝より下で止める。短い丈にはしない |
 
 **ワイドパンツ**
 
@@ -195,6 +201,116 @@ full body, standing, simple background
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 revealing clothes
 \`\`\``,
+      },
+      {
+        title: '袖・襟・シルエット',
+        content: `袖の長さ、首元、身幅は、服の名前が決まってから一つ足します。長袖と半袖を同じ強さにすると、肘のあたりで袖が切れます。身幅の大きい語と、体に沿う語も同時に強くしません。
+
+首元の立ち方は、ボタンで前が閉じたシャツか、折り返しの無い高い首元か、を一つにします。英語の短い語はモデルによって効き方が違います。公式タグとしては断定しません。
+
+| 英語タグ | 日本語 | メモ |
+|---|---|---|
+| long sleeves | 長袖 | 手首まで布がある |
+| short sleeves | 半袖 | 夏。下は長いスカートか長いズボン |
+| puffy sleeves | パフスリーブ | 肩が丸く膨らむ。一つだけ |
+| turtleneck | タートルネック | 首まで閉じる |
+| button-down shirt | ボタンで閉じたシャツ | 首元が立つ。下は長いズボン |
+| hood | フード | 帽子と同時に強くしない |
+| oversized | オーバーサイズ | 身幅が大きい |
+| fitted | 体に沿う | ゆとりの語とは同時に強くしない |
+
+半袖の日も、下の丈は膝より下か、くるぶしまでのズボンです。身幅を変える実験は、服の名前を固定して、oversized か fitted の一方だけを差し替えます。`,
+      },
+      {
+        title: '和服・民族衣装',
+        content: `和服と、ほかの地域の民族衣装は、名前を一つにして、成人の閉じた服として書きます。衣装を仮装として雑にまとめる語や、民族をからかう語は使いません。着物、浴衣、袴の部品は [着物プロンプト](/guides/kimono-prompt-guide)、巫女の仕事着は [巫女のプロンプト](/guides/miko-prompt-guide) です。この表は入口だけです。
+
+| 英語タグ | 日本語 | メモ |
+|---|---|---|
+| kimono | 着物 | 詳細は着物のページ |
+| yukata | 浴衣 | 夏の一枚。帯は一つ |
+| hakama | 袴 | 着物かシャツの上。成人 |
+| furisode | 振袖 | 成人式の振袖。成人の長い袖 |
+| chinese clothes | チャイナ風の服 | 服の名前だけ。人物の国籍は書かない |
+| hanfu | 漢服 | 衣装の種類の名前 |
+| hanbok | 韓服 | 衣装の種類の名前 |
+| ao dai | アオザイ | 長い上下。成人 |
+
+振袖は成人式の成人の衣装として書きます。\`adult\` を残し、年齢を下げる語は置きません。チャイナ風、漢服、韓服、アオザイは、服の名前だけを一つ残します。地域の名前を人物の説明として重ねると、顔の特徴まで平均になります。`,
+      },
+      {
+        title: '仕事着・役割の衣装',
+        content: `仕事着は、役割を一つにします。厨房と診療と鎧を同じ強さにすると、白衣と板金が溶けます。警察と軍隊は書きません。特定の衣装を部品に分ける考え方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、物語の職業衣装（騎士・魔法使いなど）は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。
+
+| 英語タグ | 日本語 | メモ |
+|---|---|---|
+| chef coat | コックコート | 厨房。下は長いズボン |
+| barista apron | バリスタのエプロン | 下はシャツと長いズボン |
+| lab coat | 白衣 | 詳細は白衣のページ。下にシャツ |
+| suit | スーツ | 詳細は [スーツのプロンプト](/guides/suit-prompt-guide) |
+| nurse uniform | ナースの仕事着 | 詳細は [ナース服のプロンプト](/guides/nurse-uniform-prompt-guide) |
+| maid outfit | メイドの仕事着 | 長い丈。[メイド服プロンプト](/guides/maid-outfit-prompt-guide) |
+| armor | 鎧 | 詳細は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide) |
+
+役割の語だけだと、下に着る布が平均になります。コックコートなら長いズボン、白衣ならシャツ、を一つ残します。男性の髪と体型を足す日は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) から一つだけです。`,
+      },
+      {
+        title: 'ルームウェア・スポーツウェア',
+        content: `部屋着と運動着も、閉じた長袖か、長いズボンです。半袖の部屋着と、丈の短い運動着は書きません。ジャージは、上着とズボンを対にします。ヨガの動きを描く日も、服は \`long-sleeve sportswear\` の一語にします。動きの名前を強くすると、服より姿勢が主題になります。
+
+| 英語タグ | 日本語 | メモ |
+|---|---|---|
+| long-sleeve pajama shirt | 長袖の部屋着の上 | 下と対にする |
+| pajama pants | 部屋着の長いズボン | 上と対 |
+| track jacket | ジャージの上着 | track pants と対 |
+| track pants | ジャージのズボン | 長い丈 |
+| long-sleeve sportswear | 長袖の運動着 | ヨガの動きも、この一語で閉じた長袖 |
+
+**成人の女性。ケーブルニットとフレア**
+
+\`\`\`
+1 adult woman, adult, cable-knit sweater, flared skirt, loafers,
+full body, standing, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**成人の男性。シャツとフィールドジャケット**
+
+\`\`\`
+1 adult man, adult, button-down shirt, slacks, field jacket,
+full body, standing, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**二人。服を別々に割り当てる**
+
+\`\`\`
+2 adults, 1 adult woman, 1 adult man, adult,
+the woman wears a white blouse, a cardigan, and a long skirt,
+the man wears a button-down shirt, a jacket, and trousers,
+full body, standing side by side, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes, extra people
+\`\`\`
+
+同じ coat だけを二人に書くと、同じ外着がコピーされます。女性の行と男性の行を、文で分けてください。`,
       },
       {
         title: 'ワンピース・ドレス・セットアップ',
@@ -389,7 +505,7 @@ revealing clothes
       },
       {
         title: 'コーデ別テンプレ',
-        content: `コーデは場面を一つにします。休日とオフィスを同じプロンプトに書くと、ネクタイとスニーカーが同時に出ます。下の八つは成人の、閉じた服です。一度に一つだけ生成し、服の語以外は動かさないでください。普段着の組み合わせを詳しく分けるときは [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
+        content: `コーデは場面を一つにします。休日とオフィスを同じプロンプトに書くと、ネクタイとスニーカーが同時に出ます。下の八つは成人の、閉じた服です。一度に一つだけ生成し、服の語以外は動かさないでください。普段着の組み合わせを詳しく分けるときは [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。系統ごとのコピペは [ファッション系統のプロンプト](/guides/fashion-style-prompt-guide) です。このページは、服の全体を見渡す入口のままです。
 
 | 系統 | 英語の置き方 | メモ |
 |---|---|---|
@@ -796,6 +912,14 @@ revealing clothes, extra people
       {
         q: '服の色が髪や背景に移ります',
         a: '服の色を一つに減らし、髪の色を別に書きます。大文字の BREAK で髪と服を分けるか、色プロンプトの CutOff に戻してください。柄と特殊な髪色を同じ枚で足さないでください。',
+      },
+      {
+        q: '服装と衣装はどう違いますか',
+        a: 'このページでは、服装はブラウスやズボンのような日常の部品、衣装は着物や仕事の役割で着る一式、として分けます。部品の表で足りる日は服装、役割の名前が先に要る日は衣装の節です。系統の雰囲気はファッション系統のページです。',
+      },
+      {
+        q: '男性の服装一覧はどこですか',
+        a: '男性の服装プロンプト一覧の節です。人数は 1 adult man です。シャツ、スラックス、ジャケットから始め、髪と体型は男性キャラのページで一つずつ足してください。',
       },
     ],
   },
