@@ -1140,8 +1140,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'clothing-prompt-guide',
-    title: '服装プロンプト一覧｜女性・男性の服と服だけ変える方法',
-    description: '服装プロンプトの一覧。色・素材・柄・形・服名の組み立て、成人の女性と男性の服、顔と髪型を残して服だけ変える方法、重ね着と二人の服の割り当てをコピペで解説。',
+    title: '服装・衣装プロンプト一覧｜女性・男性の服の英語【コピペ】',
+    description: 'トップス・ボトムス・アウター・ワンピース・袖と襟・和服・仕事着まで服装と衣装の英語を一覧でコピペ。女性・男性の服、服だけ変える方法も解説します。',
     targetKeyword: 'stable diffusion 服装',
     monthlySearchVolume: 1900,
   },
@@ -1589,8 +1589,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'mesh-inner-color-hair-prompt-guide',
-    title: 'メッシュ・インナーカラーのプロンプト｜髪色の英語',
-    description: 'メッシュとインナーカラーのプロンプト。黒髪に赤メッシュ、前髪だけの筋、毛先カラー、ツートンの英語と、色が服に移るときの分け方を解説します。',
+    title: 'インナーカラー・メッシュ｜英語・前髪・赤【コピペ】',
+    description: 'インナーカラーとメッシュの英語（colored inner hair / streaked hair）と、前髪メッシュ・赤メッシュ・ピンクのインナーカラーのコピペ例を解説します。',
     targetKeyword: 'メッシュ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1603,8 +1603,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'male-body-type-prompt-guide',
-    title: '男性の体型プロンプト｜細身・がっしり・大柄の英語',
-    description: '男性の体型プロンプトを、細身、普通、がっしり、大柄、ふくよかまで、服を着た成人の輪郭として英語で解説します。身長や肩幅との分け方、二人の体格差へ渡す手順つき。',
+    title: '男性の体型プロンプト｜マッチョ・大柄・胸筋・太めの英語',
+    description: '細身・細マッチョ・マッチョ・大柄（大男）・ぽっちゃり／太めの男性と胸板・肩幅の英語を、服を着た成人男性のコピペ例で解説します。',
     targetKeyword: '男性 体型 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1690,6 +1690,13 @@ export const GUIDES: Guide[] = [
     title: 'スーツのプロンプト｜男性・女性の英語と種類一覧【コピペ】',
     description: 'スーツのプロンプトを男性・女性で書き分け。ビジネススーツ、スリーピース、パンツスーツと膝丈のスカートスーツ、色やネクタイの英語をコピペできます。',
     targetKeyword: 'スーツ プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'fashion-style-prompt-guide',
+    title: 'ファッション系統のプロンプト｜ストリート・Y2K【コピペ】',
+    description: 'ストリート、Y2K、パンク、ゴシック、ガーリー、量産型、韓国風などファッション系統の英語プロンプトを全身コーデでコピペ。系統が出ないときの直し方も解説します。',
+    targetKeyword: 'ファッション プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2297,6 +2304,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
     categories: ['camera', 'anime'],
   },
   'suit-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['clothing', 'costume'],
+  },
+  'fashion-style-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['clothing', 'costume'],
   },

@@ -38,6 +38,7 @@ import { SEO_BATCH_30_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-c'
 import { SEO_BATCH_31_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-d'
 import { SEO_BATCH_33_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-e'
 import { SEO_BATCH_34_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-f'
+import { SEO_BATCH_35_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-g'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -116,6 +117,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_31_GUIDE_CONTENT,
   ...SEO_BATCH_33_GUIDE_CONTENT,
   ...SEO_BATCH_34_GUIDE_CONTENT,
+  ...SEO_BATCH_35_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -2174,6 +2176,56 @@ walking through park, autumn leaves, golden hour,
 - リアル系（Realistic Vision / Juggernaut XL）は **\`(slender:1.2-1.3)\`** で素直に効く
 - 服装は **\`knit sweater\`** \`blouse\` \`straight jeans\` \`wool coat\` など日常着で、体格が服の形に出るようにする
 
+### くびれ（ウエストの細さ）
+
+くびれは、ウエストの位置が、着た服の上で細く見えることです。\`narrow waist\`、\`slim waist\`、\`defined waist\`、\`hourglass figure\` が使われることがあります。どれも公式タグとしては断定しません。モデルによって効き方が違います。胸や腰の部位を強調する語は足しません。ベルトを締めたコート、膝までのニットワンピース、ハイウエストのワイドパンツとベルト、のように、布の輪郭で出します。
+
+**ベルトを締めたコート。全身**
+
+\`\`\`
+1 adult woman, adult, narrow waist,
+belted coat, long skirt, boots,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature,
+child, kid, toddler, baby, loli, shota, teen, underage, baby face
+\`\`\`
+
+**膝までのニットワンピース。全身**
+
+\`\`\`
+1 adult woman, adult, defined waist,
+fitted knit dress, knee-length dress, belt,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature,
+child, kid, toddler, baby, loli, shota, teen, underage, baby face
+\`\`\`
+
+くびれヘア、くびれボブは髪型です。首のあたりで段がすぼまる、レイヤードのボブで、体のウエストではありません。
+
+\`\`\`
+1 adult woman, adult, layered bob, short hair, white blouse,
+upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature,
+child, kid, toddler, baby, loli, shota, teen, underage, baby face
+\`\`\`
+
+長さと段の詳細は [ショートヘアのプロンプト](/guides/short-hair-prompt-guide) です。
+
 **ネガティブプロンプト**: \`chubby, overweight, thick body, muscular, plus-size, fat, broad shoulders\``,
       },
       {
@@ -2591,6 +2643,10 @@ child, teenager, underage
       {
         q: '女性キャラに筋肉質を出したいけど男っぽくなってしまう',
         a: '**強度を 1 段落とす + 成人の顔立ちを併記**が解決策です。（1）`(muscular:1.3)` を `(athletic:1.2)` または `(toned:1.2)` に置き換える。`muscular` は強すぎる印象が出やすい。（2）`1 adult woman, long hair, soft face` を併記する。（3）`toned body` `fit physique` のように**控えめな筋肉表現**を選ぶ。（4）服装は `athletic t-shirt, track pants` のように運動着で覆う。（5）リアル系モデルなら `Realistic Vision` がバランスを取りやすい。サンプル: <a href="/prompt/athletic-jiu-jitsu-girl-muscles" class="text-sky-600 hover:underline">格闘技女性 × 強い腹筋</a> が参考例です。',
+      },
+      {
+        q: 'くびれは英語で何ですか',
+        a: 'narrow waist、slim waist、defined waist、hourglass figure が使われることがあります。公式タグとしては断定しません。モデルによって効き方が違います。ベルトを締めたコートや、膝までのニットワンピースなど、着た服の輪郭で書きます。くびれヘア、くびれボブは髪型で、ショートヘアのページです。',
       },
       {
         q: '体型キーワードの重み付けは何が安全圏ですか？',
@@ -6132,6 +6188,18 @@ export default async function GuidePage({ params }: Props) {
                             </div>
                           )
                         }
+                      }
+                      if (trimmed.startsWith('### ')) {
+                        const heading = trimmed.replace(/^###\s+/, '').split('\n')[0]
+                        return (
+                          <h3
+                            key={j}
+                            className="text-lg font-semibold text-gray-900 mt-6 mb-2"
+                            dangerouslySetInnerHTML={{
+                              __html: renderGuideInline(heading, GUIDE_INLINE_CODE_CLASS),
+                            }}
+                          />
+                        )
                       }
                       return (
                         <p key={j} className="mb-4" dangerouslySetInnerHTML={{

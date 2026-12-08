@@ -26,7 +26,7 @@ export const SEO_BATCH_24_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 重みは目安です。\`(streaked hair:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(streaked hair:1.2\\)\` と書きます。NovelAI の強調は \`{streaked hair}\` と \`[streaked hair]\` で、この丸括弧とは別です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。強さの数値も目安で、配布ページの推奨があればそちらです。
 
-「メッシュ プロンプト 服」は、布の網目を指す別の依頼です。このページでは服の網目は作りません。布の並びは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。髪のファイルに mesh fabric を残すと、ブラウスまで格子になります。
+「メッシュ プロンプト」のうしろに服が続くときは、髪ではなく布です。\`mesh fabric\` や、ジャケットの袖の \`mesh panel\` は、服の網目です。髪のファイルに残すと、ブラウスまで格子になります。布として書く日は、下に長袖の無地を一枚残し、網目から肌が出ない閉じた袖にします。服の並びは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
 
 検索語のうしろに、髪、髪色、髪型、前髪、赤、が続くときは、どれもこのページの髪です。服が続くときだけ、服装のページへ移ります。赤は筋の色の一例で、地の色ではありません。髪型の名前（長さ、結び、前髪の形）は、色の置き方が決まってから一つ借ります。先に髪型を三つつけると、筋の確認ができません。
 
@@ -56,6 +56,62 @@ export const SEO_BATCH_24_GUIDE_CONTENT: Record<string, GuideArticle> = {
 アンダースコアでつなぐ書き方（streaked_hair のように）は、区切りを覚えるモデル向けです。空白で分ける streaked hair は、同じ意味の短い語として使われることがあります。どちらが公式かはこのページでは断定しません。両方を同じ行に残すと、同じ指示が二回入って、筋が太くなります。今日使う区切りは一つです。
 
 ハイライトは、筋より細い明るさです。地が金のときに highlights を足すと、金がさらに明るくなって、別の色の筋にはなりません。別の色が欲しい日は highlights を消し、streaked hair と色の名前を置きます。自然な明るさだけが欲しい日は、色の名前を足しません。`,
+      },
+      {
+        title: 'streaked hair の意味、前髪・赤・白・ピンク',
+        content: `\`streaked hair\` の意味は、地の色とは別の色が、筋になって入った髪です。日本語のメッシュに近い短い語として使われることがあります。\`colored inner hair\` は、表は地のままで、内側だけが別の色です。\`two-tone hair\` は二色あることだけで、境目の鋭さはモデルによります。\`multicolored hair\` は三色以上で、増えやすいです。\`gradient hair\` は境目がにじみます。Danbooru 系のタグ名は、モデルによって効き方が違います。公式タグとしては断定しません。
+
+前髪メッシュは、\`streaked hair\` に \`colored bangs\` を一つ足します。前髪が目にかかる書き方は要りません。\`hair over one eye\` を同じ強さで残すと、筋より前髪の影が主題になります。
+
+内側の色が見えないときは、語を増やす前に、\`hair tucked behind ear\` か \`side view\` か、片側だけ耳にかける、のどれか一つです。四つを同時に強くすると、頭の向きが平均で止まります。
+
+**黒髪に赤い筋。前髪も赤**
+
+\`\`\`
+1 adult woman, adult, black hair, streaked hair, colored bangs, red streaks, long hair, adult face,
+white blouse, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+red hair, red clothes, rainbow hair
+\`\`\`
+
+**黒髪に白い筋**
+
+\`\`\`
+1 adult woman, adult, black hair, streaked hair, white streaks, long hair, adult face,
+white blouse, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+white hair, white clothes, rainbow hair
+\`\`\`
+
+**内側はピンク。片側を耳にかける**
+
+\`\`\`
+1 adult woman, adult, black hair, colored inner hair, pink inner hair, long hair,
+hair tucked behind ear, side view, adult face,
+white blouse, long skirt, upper body,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+pink hair, pink clothes, rainbow hair
+\`\`\`
+
+白い筋が服まで白い面になるときは、地の黒を人数の直後へ戻し、白の服の語が正向に残っていないかを見ます。ピンクの内側が表まで出るときは、\`colored inner hair\` を地の直後に置き、\`pink hair\` は負向へ移します。`,
       },
       {
         title: '地の色を先に置く',
@@ -323,8 +379,12 @@ NovelAI は、2026年11月時点の公式ドキュメントでは、画像生成
         a: '地とアクセントの二色に戻してください。multicolored hair を残すと色数が増えます。服や目まで同じ色になるときは、BREAK で髪と服を分け、負向にその色の服と目を入れます。',
       },
       {
+        q: 'streaked hair の意味は何ですか',
+        a: '筋状に別の色が入った髪、という読み方です。日本語のメッシュに近い短い語として使われることがあります。colored inner hair は内側の色、two-tone hair は二色、multicolored hair は三色以上、gradient hair は境目がにじむ色です。Danbooru 系のタグ名は、モデルによって効き方が違います。',
+      },
+      {
         q: '服のメッシュはどこですか',
-        a: '布の網目は別の意味です。このページでは書きません。服の並びは服装プロンプト一覧です。髪のファイルに布の語を残すと、ブラウスまで格子になります。',
+        a: '布の網目は別の意味です。mesh fabric や、ジャケットの袖の mesh panel は服の側です。下に長袖の無地を残し、網目から肌が出ない閉じた袖にしてください。髪のファイルに布の語を残すと、ブラウスまで格子になります。',
       },
     ],
   },
@@ -335,7 +395,7 @@ NovelAI は、2026年11月時点の公式ドキュメントでは、画像生成
         title: '私服は、上から下へ一つずつ',
         content: `「私服 プロンプト」「カジュアル プロンプト」「カジュアルな服装 プロンプト」「カジュアルコーデ プロンプト」「普段着 プロンプト」で探しているのは、仕事の礼服でも衣装でもない、日常の服です。検索では、カジュアルウェア、カジュアルシャツ、オフィスカジュアル、ビジネスカジュアル、が一緒に出ます。欲しいのは、閉じた普段着の組み合わせです。
 
-このページは、大人の普段着を担当します。服の全体の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) のままです。役割は一行で分けます。入口のページは服の種類を見渡す表、このページは休日と、オフィスに寄った普段着です。フードの形は [パーカーのプロンプト](/guides/hoodie-prompt-guide)、長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、足元の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。
+このページは、大人の普段着を担当します。服の全体の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) のままです。休日の系統を色と小物で分けるときは [ファッション系統のプロンプト](/guides/fashion-style-prompt-guide) です。役割は一行で分けます。入口のページは服の種類を見渡す表、このページは休日と、オフィスに寄った普段着です。フードの形は [パーカーのプロンプト](/guides/hoodie-prompt-guide)、長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、足元の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。
 
 人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服は首から下を布で閉じ、丈は膝より下か、長いズボンにします。実在の店の名前、商品名、胸の印は書きません。価格も書きません。年齢を下げる書き方は使いません。
 
