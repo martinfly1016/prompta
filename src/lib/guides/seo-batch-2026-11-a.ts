@@ -87,7 +87,17 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, cross-eyed, asymmetrical eyes
       },
       {
         title: 'カメラ目線にする',
-        content: `カメラ目線は、目と顔とカメラを同じ側に揃えます。正向は \`looking at viewer, facing viewer, eye contact\` です。上半身か胸から上にして、顔が画面の十分な面積を占めるようにします。全身のまま目線だけを指定すると、目が小さくてタグが負けます。
+        content: `カメラ目線は英語で \`looking at viewer\`。顔ごとカメラへ向けるなら \`facing viewer\`、目が合う感じなら \`eye contact\`。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| カメラ目線 | \`looking at viewer\` | 黒目がカメラを見る |
+| 顔をカメラへ | \`facing viewer\` | 目線ではなく顔の向き |
+| 目が合う | \`eye contact\` | 正面の肖像で並べてよい |
+
+カメラ目線にしないときは \`looking away\` です。外し方は次の節です。モデルによって効き方が違います。
+
+カメラ目線は、目と顔とカメラを同じ側に揃えます。正向は \`looking at viewer, facing viewer, eye contact\` です。上半身か胸から上にして、顔が画面の十分な面積を占めるようにします。全身のまま目線だけを指定すると、目が小さくてタグが負けます。
 
 Stable Diffusion や NovelAI のように括弧の重みが使える画面では、\`(looking at viewer:1.2)\` を一つだけ試します。1.4 以上にすると、黒目が寄りやすくなります。重みを上げる前に、\`facing viewer\` がプロンプトに残っているかを見てください。顔が横を向いたまま目の重みだけを上げると、目が顔の側面へずれます。
 
@@ -382,6 +392,10 @@ Gemini に自分の写真を渡す回は、新規に描く回とプロンプト�
       },
     ],
     faq: [
+      {
+        q: 'カメラ目線は英語で何と言いますか？',
+        a: '`looking at viewer` です。顔ごとカメラへ向けるなら `facing viewer`、目が合う感じなら `eye contact` です。カメラ目線にしないときは `looking away` です。モデルによって効き方が違います。',
+      },
       {
         q: 'カメラ目線になりません',
         a: '`facing viewer` と `looking at viewer` を人数の近くに置き、上半身にして顔を大きくします。Stable Diffusion と NovelAI では `(looking at viewer:1.2)` を一つだけ試してください。横顔の `profile` が残っていると、目だけがカメラを向いて崩れます。',

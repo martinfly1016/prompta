@@ -768,6 +768,27 @@ school uniform, short skirt, twintails, ponytail
 横から見る理由は、正面だと編み目が顔の前に落ちて、本数が分かりにくくなるからです。`,
       },
       {
+        title: '三つ編みは英語で？— braid',
+        content: `三つ編み・編み込みは英語で \`braid\`。本数や位置を足すと \`single braid\` / \`twin braids\` / \`side braid\` になる。カタカナで書くときはブレイドです。綴りは braid のまま、プロンプトへ置きます。
+
+下の表は、このページの本文と同じ言い方です。モデルによって効き方が違います。2026年12月時点の書き方です。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| 三つ編み・編み込み | \`braid\` | 総称。一本か二本かは次の行 |
+| 一本 | \`single braid\` | 後ろか、片方の肩 |
+| 二本・おさげ | \`twin braids\` | 低い位置は自然な英語で足す |
+| 横 | \`side braid\` | 片方の肩へ下ろす |
+| フレンチ | \`french braid\` | 後頭部から編み込む |
+| フィッシュボーン | \`fishtail braid\` | 自然な英語。公式タグとしては断定しない |
+| 頭の周り | \`crown braid\` | 輪が見える斜め |
+| 前髪を編む | \`braided bangs\` | 額だけ。長さは短くてよい |
+| 編んだお団子 | \`braided bun\` | 編んでから丸める |
+| 編んだ一本 | \`braided ponytail\` | 束の高さはポニーテールのページ |
+
+上半分だけを編んで残りを下ろす日は [ハーフアップのプロンプト](/guides/half-up-hair-prompt-guide)、編まずに一本へ結ぶ日は [ポニーテールのプロンプト](/guides/ponytail-prompt-guide)、結ぶだけのおさげは [ツインテールプロンプト](/guides/twintail-prompt-guide) です。髪型の入口は [髪型プロンプト](/guides/hairstyle-prompt-guide) のままです。低い二本のおさげは、次の節です。`,
+      },
+      {
         title: '本数で選ぶ',
         content: `本数は一つだけ書きます。\`single braid\` と \`twin braids\` を両方置くと、三本に見えることがあります。
 
@@ -793,7 +814,36 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, single braid, ponytail
 \`\`\`
 
-low と resting on the shoulders は自然な英語です。\`low twintails\` と同時に強くすると、編んだ束と結んだ束が両方出ます。`,
+low と resting on the shoulders は自然な英語です。\`low twintails\` と同時に強くすると、編んだ束と結んだ束が両方出ます。
+
+### おさげ（低い二本）
+
+おさげは、二本を低く下ろした呼び方です。編むおさげは \`twin braids\` に、low と resting on the shoulders を自然な英語で足します。束が肩の上に乗る高さです。結ぶだけで編まないおさげは [ツインテールプロンプト](/guides/twintail-prompt-guide) の \`low twintails\` です。編むなら \`twin braids\`、結ぶだけなら \`low twintails\`、と同じ日に両方を強くしないでください。
+
+**肩に乗る二本。横から見る**
+
+\`\`\`
+1 adult woman, adult, long black hair, twin braids, low, resting on the shoulders,
+white blouse, long skirt, hair ribbon, from side, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, single braid, ponytail
+\`\`\`
+
+**文章で頼むとき**
+
+\`\`\`
+成人の女性。黒い長い髪を、肩に乗る低い二本のおさげに編む。
+白いブラウスと長いスカート。横から、上半身。無地の背景、昼の柔らかい光。
+結ぶだけの二本にはしない。adult。
+入れないもの: ${NEGATIVE_AGE}、崩れた手、文字。
+\`\`\`
+
+正面のままにすると、編み目が胸の前へ落ちます。横から見て、二本が肩に乗っているかを先に確認してください。`,
       },
       {
         title: '位置で選ぶ',
@@ -958,6 +1008,10 @@ Avoid: ${NEGATIVE_AGE}
       },
     ],
     faq: [
+      {
+        q: '三つ編みは英語で何と言いますか？',
+        a: '`braid` です。編み込みも `braid` です。本数や位置を足すと `single braid`、`twin braids`、`side braid` になります。モデルによって効き方が違います。',
+      },
       {
         q: 'braid だけだと形が毎回変わります',
         a: '本数を `single braid` か `twin braids` に決めて、`braid` との二重指定をやめてください。位置は from side か from behind で見せます。',

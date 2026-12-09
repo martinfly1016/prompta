@@ -972,8 +972,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'braid-prompt-guide',
-    title: '三つ編み・編み込みのプロンプト｜英語 braid 一覧【コピペOK】',
-    description: '三つ編み・編み込みのプロンプトを英語 braid でコピペ。一本、二本、横、フレンチ、冠の違いと、前に垂れるときや消えるときの直し方を解説します。',
+    title: '三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】',
+    description: '三つ編み・編み込みの英語は braid。一本（single braid）、二本・おさげ（twin braids）、横、フレンチ、フィッシュボーンの英語を一覧でコピペ。前に垂れる・消えるときの直し方も解説します。',
     targetKeyword: '編み込み プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1070,8 +1070,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'gaze-direction-prompt-guide',
-    title: 'カメラ目線・目線のプロンプト｜上目遣い・横目の英語【コピペOK】',
-    description: 'カメラ目線の英語プロンプトを、looking at viewer から上目遣い・横目までコピペ。カメラ目線にしないときの外し方と、顔の向きとの違いも解説します。',
+    title: 'カメラ目線プロンプト｜英語 looking at viewer・上目遣い【コピペ】',
+    description: 'カメラ目線の英語は looking at viewer。facing viewer・eye contact との組み合わせ、カメラ目線にしない・外す（looking away）書き方、上目遣い・横目まで英語でコピペします。',
     targetKeyword: '目線 プロンプト',
     monthlySearchVolume: 880,
   },
@@ -1554,8 +1554,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'ponytail-prompt-guide',
-    title: 'ポニーテールのプロンプト一覧｜高い・低い・英語【コピペOK】',
-    description: 'ポニーテールのプロンプトを英語でコピペ。高い結び、低い結び、横の結び、短い束と長い束、リボンまで、成人の髪として解説します。正面で束が消えるときと、左右に分かれるときの直し方つき。',
+    title: 'ポニーテールプロンプト｜英語 ponytail・高い・低い結び【コピペ】',
+    description: 'ポニーテールの英語は ponytail。高い結び（high ponytail）、低い結び（low ponytail）、横（side ponytail）、編んだ一本の英語と、正面で束が消える・二つになるときの直し方をコピペで解説します。',
     targetKeyword: 'ポニーテール プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1680,8 +1680,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'back-view-prompt-guide',
-    title: '後ろ姿のプロンプト｜英語 from behind・振り返り【コピペ】',
-    description: '後ろ姿の英語プロンプトをコピペ。from behind、顔を見せない facing away、振り返る looking back と振り向きの違い、立つ・歩く姿勢、後ろ髪までまとめます。',
+    title: '後ろ姿・振り返るのプロンプト｜英語 looking back【コピペ】',
+    description: '後ろ姿の英語は from behind、振り返るは looking back。振り向きの途中、肩越し、顔を見せない後ろ姿（facing away）の書き分けと、前を向いてしまうときの直し方をコピペで解説します。',
     targetKeyword: '後ろ姿 英語',
     monthlySearchVolume: 0,
   },
