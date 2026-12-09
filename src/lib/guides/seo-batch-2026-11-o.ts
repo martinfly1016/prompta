@@ -30,7 +30,21 @@ export const SEO_BATCH_23_GUIDE_CONTENT: Record<string, GuideArticle> = {
       },
       {
         title: '種類と、結ぶ位置',
-        content: `位置は一つです。今日見せたいのは、頭頂に近いか、うなじのあたりか、横に寄せているか、です。三つを同じ強さにすると、結びが頭の真ん中で平均になります。
+        content: `### ポニーテールは英語で？— ponytail
+
+ポニーテールは英語で \`ponytail\`。綴りは ponytail です。意味は、髪を一つに束ねた形です。高い結びは \`high ponytail\`、低い結びは \`low ponytail\`、横は \`side ponytail\`、編んだ一本は \`braided ponytail\` です。ポニテと短く呼んでも、英語の綴りは ponytail のままです。モデルによって効き方が違います。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| ポニーテール | \`ponytail\` | 総称。高さは下の行 |
+| 高い結び | \`high ponytail\` | 頭頂に近い |
+| 低い結び | \`low ponytail\` | うなじのあたり |
+| 横 | \`side ponytail\` | 左右は一つ |
+| 編んだ一本 | \`braided ponytail\` | 編み方の細目は編み込みのページ |
+
+この節の後半の表は、ゆるい束まで含めた種類です。英語の名前だけ先に見るときは、上の五行で足ります。
+
+位置は一つです。今日見せたいのは、頭頂に近いか、うなじのあたりか、横に寄せているか、です。三つを同じ強さにすると、結びが頭の真ん中で平均になります。
 
 \`ponytail\`、\`high ponytail\`、\`low ponytail\`、\`side ponytail\` は、短い語として使われることがあります。公式タグとしては断定しません。高い位置を自然な英語で足すなら ponytail tied high、うなじの高さなら ponytail at the nape、横に寄せるなら ponytail gathered to one side、です。公式タグとしては断定しません。左右を両方書かないでください。右か左かを一つにします。
 
@@ -295,7 +309,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, twintails, hair bun
     faq: [
       {
         q: 'ポニーテールは英語で何と書きますか',
-        a: '基本は ponytail です。高い位置は high ponytail、低い位置は low ponytail、横は side ponytail と書かれることが多いです。これらは短い語として使われることがあり、公式タグとしては断定しません。長い説明は ponytail tied high のような自然な英語にします。',
+        a: '`ponytail` です。高い結びは `high ponytail`、低い結びは `low ponytail`、横は `side ponytail`、編んだ一本は `braided ponytail` です。これらは短い語として使われることがあり、公式タグとしては断定しません。長い説明は ponytail tied high のような自然な英語にします。',
       },
       {
         q: '高い結びと低い結びを同時に書けますか',

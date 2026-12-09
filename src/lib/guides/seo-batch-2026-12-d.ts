@@ -69,7 +69,24 @@ cowboy shot は、腰のあたりまで入れるショットの名前です。�
       },
       {
         title: '振り返る・振り向きのプロンプト',
-        content: `振り返りは、体が後ろを向いたまま、顔がこちらへ戻る形です。振り向きは、その途中です。肩越し、上半身を少しひねる、髪がなびく、目線がある、目線がない、を同じ文に全部置くと、首が平均の角度で止まります。今日足す動きは一つです。
+        content: `振り返るは英語で \`looking back\`。体は \`from behind\` のまま、顔だけこちらへ戻す。
+
+**こちらを振り返る**
+
+\`\`\`
+1 adult woman, adult, from behind, looking back,
+long black hair, white blouse, long skirt,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+振り返りは、体が後ろを向いたまま、顔がこちらへ戻る形です。振り向きは、その途中です。肩越し、上半身を少しひねる、髪がなびく、目線がある、目線がない、を同じ文に全部置くと、首が平均の角度で止まります。今日足す動きは一つです。
 
 肩越しは、looking over shoulder と自然な英語で一つ。\`from behind\` と \`looking back\` は残します。上半身は \`upper body\` にすると、背中と顔の両方が入ります。全身のまま顔のアップを強くすると、顔が勝って体が前を向きます。
 

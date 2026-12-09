@@ -1172,7 +1172,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 ツインテールの種類と書き方は<a href="/guides/twintail-prompt-guide">ツインテールのプロンプト</a>で詳しく解説
 
-詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みのプロンプト](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
+詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
       },
       {
         title: '女性キャラ定番ヘアスタイル 20 選とコピペ呪文',
@@ -1215,7 +1215,7 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 <a href="/guides/twintail-prompt-guide" class="text-sky-600 hover:underline">ツインテールの種類・位置・崩れ対策 → ツインテールのプロンプト</a>
 
-ロングの長さは <a href="/guides/long-hair-prompt-guide" class="text-sky-600 hover:underline">ロングヘアプロンプト</a>、三つ編み・編み込みは <a href="/guides/braid-prompt-guide" class="text-sky-600 hover:underline">三つ編み・編み込みのプロンプト</a>、前髪の形は <a href="/guides/bangs-prompt-guide" class="text-sky-600 hover:underline">前髪プロンプト</a> です。
+ロングの長さは <a href="/guides/long-hair-prompt-guide" class="text-sky-600 hover:underline">ロングヘアプロンプト</a>、三つ編み・編み込みは <a href="/guides/braid-prompt-guide" class="text-sky-600 hover:underline">三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】</a>、前髪の形は <a href="/guides/bangs-prompt-guide" class="text-sky-600 hover:underline">前髪プロンプト</a> です。
 
 **その他人気**:
 19. \`braid, french braid\` — 三つ編み
