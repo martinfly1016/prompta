@@ -793,6 +793,50 @@ standing, chair, crossed legs
 あぐらのファイルに \`seiza\` を残さないでください。足が両方の形を取ろうとして増えます。`,
       },
       {
+        title: '正座は英語で？— seiza / kneeling',
+        content: `「正座 英語」の直接の答えは、\`seiza\` です。自然な英語では、sitting on one's heels、または kneeling と書きます。kneeling だけだと片膝になることがあるので、正座の日は \`seiza\` を先にし、kneeling は補助にします。あぐらは別の形です。英語は sitting cross-legged と自然な英語で、床とセットにします。モデルによって効き方が違います。公式タグとしては断定しません。
+
+場所は和室か、道場です。畳は \`tatami\` を一つ。手は膝の上です。服は閉じた着物か、シャツと長いズボンです。
+
+**正座。道場の成人**
+
+\`\`\`
+1 adult man, adult, seiza, kneeling,
+shirt, long trousers, hands on lap,
+full body, eye level, dojo, tatami, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, crossed legs, extra legs
+\`\`\`
+
+### 床・地べたに座る
+
+床の室内は \`sitting on floor\` です。屋外の地べたは、sitting on the ground と自然な英語です。椅子の語を残すと、地面の中に脚が溶けます。
+
+膝を抱える形は、体育座りとも呼ばれます。場所はこのページでは公園か部屋にします。英語は hugging knees と自然な英語です。\`hugging own knees\` も短い語として使われることがあります。公式タグとしては断定しません。
+
+**公園の地べた。膝を抱える**
+
+\`\`\`
+1 adult woman, adult, sitting on the ground, hugging knees,
+white blouse, long skirt,
+full body, eye level, park, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+正座のファイルに、あぐらや地べたの語を残さないでください。膝が両方の形を取ります。`,
+      },
+      {
         title: '椅子、床、正座、あぐら',
         content: `場所と足の形は、別の行です。椅子に座ることと、足を組むことと、床にあぐらをかくことを同じ強さにすると、家具の中に足が溶けます。
 
@@ -1054,6 +1098,10 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, standing
       {
         q: 'カメラは下からでもよいですか',
         a: 'このページでは使いません。目の高さか、from above の上からにします。下から見上げると、足の形の確認より先に構図が別の意味へ寄ります。',
+      },
+      {
+        q: '正座とあぐらは英語で何と書きますか？',
+        a: '正座は seiza です。自然な英語では sitting on one\'s heels、または kneeling と書きます。あぐらは sitting cross-legged と自然な英語で、床とセットにします。両方を同じ強さにすると、膝の向きが平均になります。',
       },
     ],
   },

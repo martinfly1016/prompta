@@ -1309,6 +1309,39 @@ school uniform, short skirt, dress
 \`zouri\` と \`tabi\` は履物のタグです。帯が要るので \`obi\` を種類の直後に残します。`,
       },
       {
+        title: '着物は英語で？— kimono',
+        content: `「着物 英語」の直接の答えは、kimono です。英語でも、そのまま kimono と書きます。2026年に確認した Oxford Advanced Learner's Dictionary では、複数形を kimonos としています。プロンプトでは、一着なら kimono のままにします。
+
+英語で簡単に説明するなら、A kimono is a traditional Japanese garment with wide sleeves, worn with an obi sash. です。和服を種類まで決めずに説明する文は、traditional Japanese clothing と自然な英語で書きます。\`japanese clothes\` は、種類が決まる前の短い言い方です。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| 着物 | \`kimono\` | 英語でも kimono。辞書の複数形は kimonos |
+| 浴衣 | \`yukata\` | 夏の一枚。袖の長さは着物と混ぜない |
+| 振袖 | \`furisode\` | 長い袖。\`long sleeves\` と一緒に |
+| 袴 | \`hakama\` | 上の着物かブラウスと組む |
+| 帯 | \`obi\` | 着物の直後に置く |
+| 和服 | traditional Japanese clothing | 自然な英語。種類が決まったら kimono か yukata へ |
+
+モデルによって効き方が違います。公式タグとしては、長い説明文を断定しません。
+
+**着物。帯を直後に**
+
+\`\`\`
+1 adult woman, adult, black hair, hair bun, kimono, obi,
+standing, full body, indoor, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+dress, text
+\`\`\`
+
+浴衣の柄と下駄は、次の浴衣の節です。この節では、英語の名前を一つに固定します。`,
+      },
+      {
         title: '種類の一覧',
         content: `種類は一つです。\`furisode\` と \`yukata\` を同時に強くすると、袖の長さが中間になります。
 
@@ -1602,6 +1635,10 @@ Stable Diffusion や NovelAI では、上のタグ例に戻してください。
       {
         q: '袴を式典の服装にしたいです',
         a: '成人の式典として `hakama skirt` とブラウスを書きます。学校の行事の名前は使いません。ブーツは boots と自然な英語です。',
+      },
+      {
+        q: '着物は英語で何と言いますか？',
+        a: 'kimono です。英語でもそのまま kimono と書き、Oxford Advanced Learner\'s Dictionary の複数形は kimonos です。浴衣は yukata、振袖は furisode、袴は hakama、帯は obi です。和服を説明の文にするときは traditional Japanese clothing と自然な英語で書きます。',
       },
     ],
   },

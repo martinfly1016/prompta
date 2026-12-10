@@ -641,8 +641,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'negative-prompt-guide',
-    title: 'ネガティブプロンプトのテンプレ｜NovelAI・SD汎用【コピペOK】',
-    description: 'ネガティブプロンプトのテンプレと汎用のコピペ例。NovelAIの除外したい要素、Stable Diffusion、Midjourneyの--no、文字や手を短く足す書き方を解説します。',
+    title: 'ネガティブプロンプトのテンプレ｜Stable Diffusion・NovelAI汎用',
+    description: 'ネガティブプロンプトとは、画像に出したくない要素を書く欄です。Stable DiffusionとNovelAIで使える汎用テンプレ、実写・イラスト・指の数・複数人・文字を防ぐ英語と意味の一覧、効かないときの直し方をコピペで解説します。',
     targetKeyword: 'ネガティブプロンプト',
     monthlySearchVolume: 2900,
   },
@@ -987,7 +987,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'kimono-prompt-guide',
     title: '着物・浴衣のプロンプト｜振袖・袴・白無垢の英語【コピペOK】',
-    description: '着物と浴衣のプロンプトを英語でコピペ。浴衣の英語は yukata。振袖、袴、白無垢、男性の着物、髪型と髪飾り、帯や柄の書き方と、帯が消えるときの直し方をまとめます。',
+    description: '着物の英語は kimono、浴衣は yukata。振袖、袴、帯の書き方と、帯が消えるときの直し方を成人向けにまとめます。',
     targetKeyword: '着物 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1126,8 +1126,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'novelai-prompt-guide',
-    title: 'NovelAIの呪文の書き方｜強調・順番【コピペOK】',
-    description: 'NovelAI の呪文（プロンプト）の書き方を解説。品質・人物・髪・服・構図・背景の順番、{}・[] と数値強調 1.5::タグ:: の使い方、キャラクタープロンプトで2人を描き分けるコツ、除外したい要素（Undesired Content）のテンプレまでコピペ例付き。',
+    title: 'NovelAIのプロンプト・呪文の書き方｜強調・順番・抽出【コピペ】',
+    description: 'NovelAIのプロンプト（呪文）の書き方を、順番、強調の{}と[]、数値強調、除外したい要素、プロンプトガイダンスまでコピペで解説。生成画像からプロンプトを抽出・読み込む公式の方法もまとめます。',
     targetKeyword: 'novelai 呪文',
     monthlySearchVolume: 260,
   },
@@ -1428,8 +1428,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'shoes-prompt-guide',
-    title: '靴のプロンプト｜ブーツ・スニーカー・パンプスの英語【コピペ】',
-    description: '靴のプロンプトを英語でコピペ。ブーツ、スニーカー、パンプスの書き方と、ロングブーツ、ショートブーツ、厚底ブーツ、冬のブーツを、長いズボンかロングスカートの成人向けに解説します。',
+    title: '靴のプロンプト｜ローファー・ブーツ・パンプスの英語【コピペ】',
+    description: '靴のプロンプトを英語でコピペ。ローファーの英語は loafers。ブーツ、パンプス、スニーカーの書き方と、靴が切れる・左右が違うときの直し方を成人向けに解説します。',
     targetKeyword: '靴 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1568,8 +1568,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'sitting-pose-prompt-guide',
-    title: '座り方のプロンプト｜椅子・床・正座・横座り・並んで座る【コピペ】',
-    description: '座り方のプロンプトを英語でコピペ。椅子に座る、床に座る、正座、横座り、二人で並んで座る書き方と、足が折れるときの直し方を解説します。',
+    title: '座り方のプロンプト｜あぐら・正座・椅子・並んで座る【コピペ】',
+    description: '座り方のプロンプトを英語でコピペ。あぐらは cross-legged、正座は seiza。椅子に座る、床・地べたに座る、横座り、二人で並んで座る書き方と、足が折れるときの直し方を解説します。',
     targetKeyword: '座り方 プロンプト',
     monthlySearchVolume: 0,
   },

@@ -785,8 +785,10 @@ Seed を固定: WebUI または Forge
   'negative-prompt-guide': {
     sections: [
       {
-        title: 'ネガティブプロンプトとは',
-        content: `ネガティブプロンプトは、生成してほしくない条件を書く欄です。Stable Diffusion では、正向の条件へ寄せ、負向の条件から離す、という対で絵が進みます。CFG は、条件へどれだけ寄せるかの強さです。数値を大きくすれば負向が必ず消える、という関係ではありません。最適の数値は、モデルの配布ページに推奨があればそちらを優先します。このページでは倍率を発明しません。
+        title: 'ネガティブプロンプトとは？',
+        content: `ネガティブプロンプトとは、画像に出したくない要素を、英語の短い語で並べる欄です。Stable Diffusion では Negative prompt 欄、NovelAI では除外したい要素です。
+
+ネガティブプロンプトは、生成してほしくない条件を書く欄です。Stable Diffusion では、正向の条件へ寄せ、負向の条件から離す、という対で絵が進みます。CFG は、条件へどれだけ寄せるかの強さです。数値を大きくすれば負向が必ず消える、という関係ではありません。最適の数値は、モデルの配布ページに推奨があればそちらを優先します。このページでは倍率を発明しません。
 
 2026年11月時点でも、欄の名前はツールで違います。バージョンによって表示名や仕様が違うことがあります。最新の手順は公式ドキュメント・README を確認してください。
 
@@ -799,12 +801,19 @@ Seed を固定: WebUI または Forge
 CFG を上げると、条件への寄りが強くなります。寄りが強いときに負向が長いと、避けたい形の輪郭だけが残ることがあります。その日は CFG を初期値の付近へ戻し、負向は短くしてから、もう一枚だけ出します。初期値は画面とモデルで違います。A1111 の CFG Scale の初期値は 7.0 です。これは目安で、最適な倍率ではありません。`,
       },
       {
-        title: 'コピペ用テンプレ早見表',
-        content: `「ネガティブプロンプト テンプレ」「ネガティブプロンプト コピペ」で最初に要るのは、長い一覧ではなく、用途ごとの短い行です。下の五つは、Stable Diffusion の負向欄へそのまま貼る最小の行です。モデルの配布ページが別の行を指定しているときは、そちらを優先し、年齢の語だけは残します。五つを同時に連結しないでください。今日の症状は一つです。
+        title: 'Stable Diffusion のネガティブプロンプト テンプレ（コピペ）',
+        content: `「stable diffusion ネガティブプロンプト」「ネガティブプロンプト テンプレ」「ネガティブプロンプト コピペ」で最初に要るのは、長い一覧ではなく、用途ごとの短い行です。AUTOMATIC1111 の README は、Negative prompt を、見たくないものを書く別のテキスト欄だと説明しています。txt2img と img2img では、正向の下にあります。Forge は WebUI の上に載る、と Forge の README が説明しているので、同じ欄が残っていることが多いです。見出しが違うときは、今の画面の欄を使ってください。2026年12月時点の案内です。
 
-手と指の直し方の全体は [手・指のプロンプト](/guides/hand-finger-prompt-guide)、品質の語を正向へ置く場所は [品質タグ一覧](/guides/quality-tags-prompt-guide) です。
+モデルの配布ページが別の行を指定しているときは、そちらを優先し、年齢の語だけは残します。下の行を同時に連結しないでください。今日の症状は一つです。手と指の直し方の全体は [手・指のプロンプト](/guides/hand-finger-prompt-guide)、品質の語を正向へ置く場所は [品質タグ一覧](/guides/quality-tags-prompt-guide) です。
 
-汎用（最小）:
+SD 1.5 の汎用は、体と年齢に、品質の語を二つ足した行です。
+
+\`\`\`
+worst quality, low quality,
+${NEGATIVE_BODY}, ${NEGATIVE_AGE}
+\`\`\`
+
+SDXL・Illustrious 系は短くします。品質の語は正向へ置き、負向は体と年齢に留めます。
 
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
@@ -839,6 +848,40 @@ text, watermark, signature, username, logo, letters
 \`\`\`
 
 二人の絵では、extra people を残し、一人の絵では複数人の語を足しすぎないでください。背景の絵では、正向から人数を消してから、人の行を負向に置きます。`,
+      },
+      {
+        title: 'ネガティブプロンプトの英語と意味の一覧',
+        content: `「ネガティブプロンプト 一覧」で並ぶのは、英語の短い語と、それが何を抑えるかです。下は、よく使われる語だけを分けた表です。全部を一つの欄へ連結しないでください。モデルによって効き方が違います。配布ページが別の語を指定しているときは、そちらを優先し、年齢の語は残します。
+
+| 区分 | 英語 | 意味 | 防げること |
+|---|---|---|---|
+| 画質 | \`lowres\` | 解像度が低い | 粗い画面 |
+| 画質 | \`blurry\` | ぼやけ | ピントが甘い画面 |
+| 画質 | \`worst quality\` | 品質が低い | 全体の粗さ。正向の品質語と矛盾させない |
+| 手・指 | \`extra fingers\` | 指が多い | 本数が多い手 |
+| 手・指 | \`missing fingers\` | 指が無い | 本数が足りない手 |
+| 手・指 | \`fused fingers\` | 指がくっついている | 境目が溶けた手 |
+| 手・指 | \`poorly drawn hands\` | 手がうまく描けていない | 形が崩れた手 |
+| 体 | \`bad anatomy\` | 体のつながりがおかしい | 関節や胴の崩れ |
+| 体 | \`extra arms\` | 腕が多い | 袖がもう一枚出る |
+| 体 | \`extra legs\` | 脚が多い | 座った足が増える |
+| 顔 | \`deformed face\` | 顔の形が崩れている | 輪郭が平均になる顔 |
+| 顔 | \`asymmetric eyes\` | 目の大きさが揃わない | 左右で違う目 |
+| 人数 | \`extra people\` | 人が多い | 頼んでいない人 |
+| 人数 | \`duplicate\` | 同じ人が重なる | 一人が二度出る |
+| 人数 | \`multiple views\` | 角度が分かれる | 横顔ともう一人が同時に出る |
+| 文字 | \`text\` | 文字 | 看板や服の文字 |
+| 文字 | \`watermark\` | 透かし | 画面に乗る印 |
+| 文字 | \`signature\` | 署名 | 隅のサイン |
+| 構図 | \`cropped\` | 切れている | 頭や足が枠で落ちる |
+| 画風 | \`illustration\` | イラスト | 実写の日に絵の塗りの寄り |
+| 画風 | \`anime\` | アニメ | 実写の日にセルの寄り |
+| 画風 | \`cartoon\` | 漫画的な簡略 | 実写の日に線の寄り |
+| 画風 | \`3d render\` | 立体のレンダリング | 実写やイラストの日に模型の寄り |
+| 画風 | \`photo\` | 写真 | イラストの日に実写の寄り |
+| 画風 | \`realistic\` | 写実 | イラストの日に写真の肌の寄り |
+
+指の本数、二人の固定、実写とイラストの切り替えは、次の「手、文字、人数、背景」です。語の意味が分かっても、正向に同じ意味が残っていると、負向は平均になります。`,
       },
       {
         title: 'NovelAI のネガティブ（除外したい要素）',
@@ -994,6 +1037,75 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
 
 背景の絵では、people を負向に置き、正向から人数を消します。人数が正向に残った背景は、端に顔が出ます。場所の語は [背景プロンプト](/guides/background-prompt-guide) です。
 
+### 指の数
+
+指の数は、extra fingers、missing fingers、fused fingers で、多い、無い、くっついている、を分けて書きます。負向だけでは、指が五本になる保証はありません。正向の手の指示を一つに減らし、それでも溶けるときは [手・指のプロンプト](/guides/hand-finger-prompt-guide) と、顔が小さい全身なら [ADetailerの使い方](/guides/adetailer-face-fix-guide) を見てください。モデルによって効き方が違います。hands out of frame は、手を画面の外へ出す自然な英語です。
+
+**指を画面に出さない肖像**
+
+\`\`\`
+1 adult woman, adult, portrait, black hair, white blouse,
+upper body, hands out of frame, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra fingers, missing fingers, fused fingers
+\`\`\`
+
+### 複数人
+
+人が増えるときは extra people、同じ人が重なるときは duplicate、角度が分かれるときは multiple views です。二人の絵では、負向で人数を消すより、正向で人数を固定します。二人の構図は [二人構図のプロンプト](/guides/two-person-composition-prompt-guide) です。一人の絵で multiple views を強くしすぎると、横顔がもう一人に見えることがあります。
+
+**二人。人数は正向で固定**
+
+\`\`\`
+2 adults, 1 adult woman, 1 adult man, adult,
+standing side by side, coat, shirt, long trousers,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, duplicate, multiple views
+\`\`\`
+
+### 実写
+
+実写の日は、画風の語 illustration、anime、cartoon、3d render を負向に置きます。イラストの日は、逆に photo、realistic を負向に置きます。両方を同じ強さで正向に残すと、負向が平均を取ります。先に正向から、反対の画風を消してください。モデルによって効き方が違います。
+
+**実写の肖像**
+
+\`\`\`
+1 adult man, adult, photorealistic, portrait, short hair,
+buttoned shirt, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+illustration, anime, cartoon, 3d render
+\`\`\`
+
+**イラストの肖像**
+
+\`\`\`
+1 adult woman, adult, anime style, cel shading, black hair, white blouse,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+photo, realistic
+\`\`\`
+
 **手を組まない肖像**
 
 \`\`\`
@@ -1139,6 +1251,19 @@ No text. No extra people. Adults only. Do not include children.
 \`\`\``,
       },
       {
+        title: 'ネガティブプロンプトが効かないとき',
+        content: `効かない日は、語を増やす前に、欄と正向を見ます。2026年12月時点の確認順です。数値の倍率は発明しません。強調の目安は、強調の節の 1.1 から 1.4 です。モデルの配布ページに推奨があれば、そちらを優先します。
+
+1. 正向に、負向と同じ語が入っていないか。photo を両方に残すと、平均の絵になります。先に正向から消します。
+2. 語が多すぎて、一語あたりが弱くなっていないか。症状と関係ない列は外し、体と年齢の行へ戻します。
+3. 重みを上げすぎていないか。一つの語だけを包み、全部を同じ強さにしないでください。全角の括弧は、半角の \`(\` \`)\` として読まれないことがあります。
+4. モデルの配布ページが、推奨の負向を書いていないか。書いてあれば、汎用の長い列よりそちらを残し、年齢の語は足します。
+5. LoRA や、除外用の追加ファイル（埋め込み）に、推奨の行が無いか。名前だけで別系統のファイルを探さないでください。このページは配布先を書きません。
+6. 欄が違っていないか。WebUI の Negative prompt へ置く行を、NovelAI の正向へ貼ると、避けたい形が描かれます。NovelAI は除外したい要素です。
+
+空の負向で一枚、短い行で一枚、を Seed を固定して比べます。二枚が同じなら、今のモデルは短い負向をほぼ無視しています。無視しているモデルに長い列を足しても、主題は変わりません。そのときは正向の矛盾を先に直します。`,
+      },
+      {
         title: '短く戻す',
         content: `負向が正向より長くなったら、汎用の一行へ戻します。戻した一枚と、長い一枚を、Seed を固定して比べます。違いが無ければ、足した語はそのモデルでは効いていません。
 
@@ -1183,6 +1308,14 @@ NovelAI では、同じ行を Undesired Content に置きます。WebUI の括�
       {
         q: '入れすぎるとどうなりますか',
         a: '主題が負けて人が小さくなる、品質と体の語が喧嘩する、年齢の行が後ろへ押し出される、ことがあります。汎用の一行へ戻し、症状の語を一つだけ足してください。',
+      },
+      {
+        q: 'ネガティブプロンプトとは何ですか？',
+        a: '画像に出したくない要素を、英語の短い語で並べる欄です。Stable Diffusion では Negative prompt 欄、NovelAI では除外したい要素です。長くすることが品質の保証にはなりません。',
+      },
+      {
+        q: 'Stable Diffusion のネガティブプロンプトのおすすめテンプレは？',
+        a: '最初は体と年齢の短い行です。SDXL や Illustrious ではその短さを保ち、SD 1.5 では品質の語を二つまで足す、がこのページの分け方です。モデルの配布ページに推奨があればそちらを優先し、年齢の語は残します。指、人数、文字、実写は、症状が一つ出てから足してください。',
       },
     ],
   },
