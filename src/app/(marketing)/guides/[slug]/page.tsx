@@ -720,34 +720,14 @@ prompta.jp の <a href="/prompts/camera" class="text-sky-600 hover:underline">/p
 \`1 adult woman, adult, portrait, (masterpiece:1.3), golden hour lighting, soft warm tones, rim light from behind, cinematic depth of field\``,
       },
       {
-        title: 'ネガティブプロンプト完全版 — 品質と意図ズレを防ぐ',
-        content: `ネガティブプロンプトは、生成結果から**除外したい要素**を指定します。Stable Diffusion で品質を担保する**最重要テクニック**。コピペ用のテンプレ、NovelAI の除外したい要素、SDXL で短くする考え方は <a href="/guides/negative-prompt-guide" class="text-sky-600 hover:underline">ネガティブプロンプトのテンプレ</a> にまとめています。この節は Stable Diffusion 向けの入口です。
+        title: 'ネガティブプロンプト（要点）',
+        content: `<a href="/guides/negative-prompt-guide" class="text-sky-600 hover:underline">Stable Diffusion のネガティブプロンプト テンプレ</a> に、欄の位置、短い行、実写や指や人数の足し方をまとめています。この節は要点だけです。
 
-**汎用品質ネガティブ（ほぼ全プロンプトに使う）：**
+Stable Diffusion では、出したくない要素を Negative prompt 欄へ短く書きます。最初の一行は、体と年齢です。語を足すときは一つずつです。モデルによって効き方が違います。
 
-\`(worst quality:1.4), (low quality:1.4), normal quality, lowres, bad anatomy, bad hands, text, error, missing fingers, extra digit, fewer digits, cropped, jpeg artifacts, signature, watermark, username, blurry\`
-
-**人物アナトミー強化（手・顔の崩れ防止）：**
-
-\`extra arms, extra legs, extra fingers, missing arms, missing legs, fused fingers, deformed hands, ugly face, asymmetric eyes, cross-eyed, mutation, disfigured\`
-
-**スタイル不一致防止（リアル系モデルで使用）：**
-
-\`anime, illustration, painting, drawing, sketch, cartoon, manga, 3d render\`
-
-**スタイル不一致防止（アニメ系モデルで使用）：**
-
-\`photorealistic, realistic, photograph, 3d render, RAW photo\`
-
-**NSFW 防止（重要）：**
-
-\`nsfw, nude, naked, sexually suggestive, explicit content\`
-
-**フル例（リアル系・ポートレート）：**
-
-\`(worst quality:1.4), (low quality:1.4), bad anatomy, bad hands, text, watermark, signature, blurry, extra arms, fused fingers, deformed hands, anime, illustration, painting, cartoon, nsfw\`
-
-ネガティブプロンプトは**ほぼテンプレ化**できる要素。一度自分のお気に入りパターンを作って、各生成で使い回すのが効率的です。`,
+\`\`\`
+bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature, ${NEGATIVE_AGE}
+\`\`\``,
       },
       {
         title: 'ステップ数・サンプラー・CFG の推奨設定',

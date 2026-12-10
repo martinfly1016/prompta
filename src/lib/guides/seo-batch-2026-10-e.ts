@@ -1193,6 +1193,38 @@ school uniform, short skirt, asymmetrical clothes, cropped feet
 二人の成人がオフィスで並ぶ公開作例は [オフィスのスーツ](/prompt/bl-couple-business-suit-office) です。背を高く見せるなら [高身長プロンプト](/guides/tall-height-prompt-guide) の \`tall, full body\` を人数の直後に足します。礼装の公開作例として [緑のスーツ](/prompt/green-suit-gentleman-fashion) もあります。色を変えるときは \`green suit jacket\` のように名詞へ付け、他のパーツは同じ列のままにします。`,
       },
       {
+        title: '白衣は英語で？— lab coat / white coat',
+        content: `「白衣 英語」の直接の答えは、場面で二つに分かれます。研究や実験で羽織る外套は \`lab coat\` です。医師の白衣としての言い方は、white coat と自然な英語です。両方を同じ強さにすると、実験室と診察室が平均になります。今日はどちらか一方です。モデルによって効き方が違います。
+
+上下が分かれた実務着は \`scrubs\` です。このページでは \`medical scrubs\` と書きます。ケーシー型は、半袖で丈の短い医療用の上衣です。英語のタグとしては断定せず、自然な英語での言い換えを short-sleeved medical tunic とします。作品名やドラマの名前では書きません。
+
+人は成人の医師か、成人の研究者だけです。下には \`white dress shirt\` とズボンを先に書きます。書かないと、白衣がワンピースになります。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| 白衣（実験・研究） | \`lab coat\` | 下のシャツとズボンを先に書く |
+| 白衣（医師の言い方） | white coat | 自然な英語。\`lab coat\` と同時に強くしない |
+| スクラブ | \`medical scrubs\` | 上下の実務着 |
+| ケーシー型 | short-sleeved medical tunic | 自然な英語での言い換え。公式タグとしては断定しない |
+
+**医師。white coat**
+
+\`\`\`
+1 adult woman, adult, doctor, white coat,
+white dress shirt, trousers, stethoscope,
+standing, hospital corridor, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+evening gown, cropped feet, text
+\`\`\`
+
+研究者の \`lab coat\` と、聴診器の有無は、次の白衣の節です。この節では、英語の名前を一つにします。`,
+      },
+      {
         title: '白衣',
         content: `<a id="hakui"></a>白衣（医師・研究者の外套）は、この節です。\`lab coat\` は、下の服の上に羽織るコートです。\`white dress shirt\` とズボン、または膝丈のスカートを先に書き、そのあとに \`lab coat\` を置きます。聴診器は \`stethoscope\` と書きます。
 
@@ -1334,6 +1366,7 @@ Midjourney では \`business portrait of an adult woman, navy suit jacket, white
       { q: '白衣がワンピースになります', a: '`lab coat` の前に `white dress shirt` と `trousers` を書き、ネガティブに `evening gown` を入れてください。聴診器が要るときだけ `stethoscope` を一つ足します。' },
       { q: 'ネクタイの形が崩れます', a: '`necktie` をシャツの直後に置き、柄は無地から始めます。重みは `(necktie:1.2)` までです。`bowtie` と同時に強くすると、首元で二種類が混ざります。' },
       { q: '証明写真風の文はどう書きますか？', a: '成人、スーツジャケット、白いシャツ、無地の背景、正面、胸から上、均一な光、を一つの文にします。タグ列よりこの文の方が ChatGPT や Gemini 向きです。作例の集まりは [証明写真](/tag/証明写真) です。' },
+      { q: '白衣は英語で何と言いますか？', a: '研究や実験の外套は lab coat、医師の白衣としての言い方は white coat と自然な英語です。上下の実務着は medical scrubs です。ケーシー型は、自然な英語での言い換えとして short-sleeved medical tunic と書きます。公式タグとしては断定しません。' },
     ],
   },
 }

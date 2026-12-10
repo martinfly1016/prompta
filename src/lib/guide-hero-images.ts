@@ -82,7 +82,7 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
     },
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/stable-diffusion-prompt-guide/section-10-QSwMDKjSHJzn6pohTHTGnL2QrlHYTe.jpg",
-      "alt": "ネガティブプロンプト完全版 — 品質と意図ズレを防ぐ - prompta.jp ガイド挿絵"
+      "alt": "ネガティブプロンプト（要点） - prompta.jp ガイド挿絵"
     },
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/stable-diffusion-prompt-guide/section-11-KaLRnxckvUIKZweBepNWXEnPSOemqs.jpg",
@@ -149,11 +149,11 @@ export const GUIDE_HERO_IMAGES: Record<string, ({ url: string; alt: string } | n
   "negative-prompt-guide": [
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/negative-prompt-guide/section-0-NrDp4zo7OVMguUbmNP64RWIubo3vp9.jpg",
-      "alt": "ネガティブプロンプトとは - prompta.jp ガイド挿絵"
+      "alt": "ネガティブプロンプトとは？ - prompta.jp ガイド挿絵"
     },
     {
       "url": "https://rpvq9pdoasbva5wm.public.blob.vercel-storage.com/guides/negative-prompt-guide/section-1-0wBMz4LvOhFG5XOtG9gjVkntnqiYRC.jpg",
-      "alt": "汎用ネガティブプロンプト - prompta.jp ガイド挿絵"
+      "alt": "Stable Diffusion のネガティブプロンプト テンプレ - prompta.jp ガイド挿絵"
     }
   ],
   "image-aspect-ratio-916-prompt-guide": [
