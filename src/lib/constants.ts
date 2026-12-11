@@ -888,8 +888,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'princess-carry-prompt-guide',
-    title: 'お姫様抱っこプロンプト｜英語呪文と崩れ対策【コピペOK】',
-    description: 'お姫様抱っこのAIプロンプトを英語タグでコピペ。princess carry の基本形、身長差・BL・結婚式・ファンタジーの作例、腕や脚が崩れるときのネガティブと直し方を Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: 'お姫様抱っこのプロンプト｜英語と抱っこの種類【コピペOK】',
+    description: 'お姫様抱っこは英語で princess carry、bridal carry とも言います。お姫様抱っこのプロンプトと、縦抱き・片腕抱っこ・おんぶなど抱っこの種類の英語、腕や脚が崩れるときの直し方を成人二人の例で解説。',
     targetKeyword: 'お姫様抱っこ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1049,8 +1049,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hand-pose-prompt-guide',
-    title: '手のポーズのプロンプト｜手を振る・手を伸ばす・手の位置【コピペ】',
-    description: '手を振る、手を伸ばす、手を合わせる、手の位置を英語でコピペ。崩れにくい書き方と、服を着た成人の片手・両手・祈りの手の例を解説します。',
+    title: '手を振る・手を合わせるの英語｜手のポーズのプロンプト【コピペ】',
+    description: '手を振るは英語で waving。手を合わせる、手を伸ばす、手を差し伸べる、拍手など手のポーズの英語とプロンプトをコピペ。片手・両手の書き分けと崩れにくい書き方を成人の例で解説します。',
     targetKeyword: '手のポーズ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1351,8 +1351,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hat-prompt-guide',
-    title: '帽子のプロンプト｜キャップ・ベレー・ニット帽・サンタ帽【コピペ】',
-    description: '帽子のプロンプトを英語でコピペ。キャップ、ベレー、ニット帽、サンタ帽の書き方と、魔法使いの帽子、三角帽子、髪との境目の直し方を解説します。',
+    title: '帽子のプロンプト｜種類別の英語一覧・キャップ・ベレー帽【コピペ】',
+    description: '帽子のプロンプトを種類別の英語一覧でコピペ。キャップ、ベレー帽、ニット帽、麦わら帽子、つば広、魔女帽子、サンタ帽まで、かぶり方と髪との境目の直し方も解説します。',
     targetKeyword: '帽子 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1512,8 +1512,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'miko-prompt-guide',
-    title: '巫女服のプロンプト｜白衣・緋袴の英語と書き方',
-    description: '巫女服のプロンプトと巫女服の英語を、白い上衣と赤い袴、千早、足袋と草履、架空の境内まで解説。袴がスカートになるときと衿の右前の直し方つき。',
+    title: '巫女服のプロンプト｜巫女の英語・白衣と緋袴【コピペ】',
+    description: '巫女服のプロンプトと巫女の英語（miko・shrine maiden）を、白衣と緋袴、千早、足袋と草履、架空の境内までコピペで解説。袴がスカートになるときの直し方つき。',
     targetKeyword: '巫女 プロンプト',
     monthlySearchVolume: 0,
   },
