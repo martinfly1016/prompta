@@ -29,6 +29,82 @@ export const SEO_BATCH_4_GUIDE_CONTENT: Record<string, GuideArticle> = {
 このページは、意識のある大人同士の、温かい抱っこです。気絶、気を失って倒れている人、無理やり運ぶ、閉じ込めている、という書き方は使いません。学生服の場面も入れません。タグの作例一覧は [お姫様抱っこ](/tag/お姫様抱っこ)、二人の構図全般は [二人構図](/guides/two-person-composition-prompt-guide) です。`,
       },
       {
+        title: 'お姫様抱っこは英語で？',
+        content: `お姫様抱っこは、英語で princess carry です。Wiktionary では、日本語の「お姫様だっこ」からの翻訳借用で、日本語のフィクションで使われる語、と同義に bridal carry を挙げています（2026年12月時点）。
+
+bridal carry は、同じ Wiktionary の語源では、新婚の人が花嫁を家の敷居越しに抱えて入る形、と説明されています。背中と脚を前で支える抱き方、という意味です。プロンプトのタグとしては、同名の wiki ページが無く、このページでは自然な英語です。タグに使うのは \`princess carry\` です。
+
+平易な英語にするなら、carrying someone in one's arms と、膝の下と背中に腕がある、と書きます。\`princess carry\` だけだと、二人が並ぶ絵になることがあります。\`carrying\` と、腕の位置の文を一つずつ足します。モデルによって効き方が違います。
+
+このページの例は、意識のある成人二人です。会話の英語を足しても、人数の \`adult\` は残します。`,
+      },
+      {
+        title: '抱っこの種類と英語（大人二人）',
+        content: `ここでは大人二人の抱き上げだけを書きます。縦抱きや横抱きは、乳児の抱っこの名前としても使われます。このページでは、成人二人が互いに抱える形だけです。乳児の世話の言い方は使いません。肩の上に乗せる形と、肩に担ぐ形は書きません。
+
+二人とも笑顔で、服を着ています。キスは足しません。気を失った人を運ぶ書き方と、嫌がる人を運ぶ書き方は使いません。
+
+| 名前 | 英語 / タグ | 腕と体の位置 | 注意 |
+|---|---|---|---|
+| お姫様抱っこ（横抱き） | \`princess carry\` | 片方の腕が膝の下、もう片方が背中。抱かれる側の体は横 | \`carrying\` を一緒に。bridal carry は自然な英語 |
+| 縦抱き・向かい合わせ抱っこ | lifting face to face | 自然な英語。胸が向き合い、抱く側が相手を持ち上げる | \`princess carry\` と同時に強くしない |
+| 片腕抱っこ | one-arm carry | 自然な英語。支える腕は一本。もう一本は下ろす | 人数は \`2 adults\` |
+| おんぶ | \`piggyback\` | 背中。抱かれる側の腕は首か肩、脚は腰のまわり | お姫様抱っことは同時に強くしない。肩の上には乗せない |
+| 回転リフト | spinning lift | 自然な英語。抱かれる側の両足が地面から離れ、二人が回る。抱く側は立つ | 全身。笑顔。キスは書かない |
+| 座って後ろから抱える | sitting, hugging from behind | 自然な英語。足は床か椅子。腕はうしろから | 腕の位置は [抱きつく・抱き合うプロンプト](/guides/hug-prompt-guide) |
+
+\`princess carry\` と \`piggyback\` は、Danbooru の wiki にページがあります（2026年12月時点）。それ以外の行は自然な英語です。モデルによって効き方が違います。負向の floating は、抱く側の足が地面から離れるのを避けます。抱かれる側の足が浮くこと自体は、持ち上げの形です。地面か床を一つ書いて、抱く側が立っていることを残します。
+
+**縦抱き。式のあと、向かい合わせ**
+
+\`\`\`
+2 adults, 1 adult man and 1 adult woman, adult,
+lifting the woman face to face, her feet off the ground,
+both smiling, looking at another,
+wedding dress, tuxedo, chapel, full body, from side
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+floating, extra legs, fused bodies
+\`\`\`
+
+**おんぶ。公園。二人とも笑顔**
+
+\`\`\`
+2 adults, 1 adult man and 1 adult woman, adult,
+piggyback, the man carrying the woman on his back,
+her arms around his shoulders, both smiling,
+casual clothes, long skirt, park, full body, from side
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+floating, extra legs, fused bodies
+\`\`\`
+
+**回転リフト。全身**
+
+\`\`\`
+2 adults, 1 adult man and 1 adult woman, adult,
+spinning lift, the man standing and lifting the woman, her feet off the ground,
+both smiling, long dress, suit, park, full body, from side
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+floating, extra legs, fused bodies
+\`\`\`
+
+縦抱きが横抱きに戻るときは、\`princess carry\` が残っています。消して、lifting face to face だけに戻します。おんぶで足が前に出るときは、\`princess carry\` を消し、\`piggyback\` を人数の近くへ移します。回転が止まって見えるときは、\`full body\` と \`from side\` を残します。上からの角度は足が短くなるので、最初は使いません。`,
+      },
+      {
         title: '英語タグ一覧',
         content: `抱っこの名前と、腕の位置は別のタグです。名前だけだと、二人が並んでいる絵になることがあります。
 
@@ -272,11 +348,15 @@ Midjourney では、同じ英文のうしろに画角のパラメータを足せ
       },
       {
         q: '英語では何と書きますか？',
-        a: '動作の名前は `princess carry`、支えている関係は `carrying`、抱かれる側の腕は `arms around neck` です。この三つを、成人の人数のあとに置いてください。',
+        a: 'princess carry です。Wiktionary では日本語の「お姫様だっこ」からの翻訳借用で、同義に bridal carry があります。bridal carry は自然な英語で、タグとしては使いません。プロンプトでは princess carry と carrying を、成人二人の人数のあとに置いてください。',
       },
       {
         q: '顔が近すぎてキスになります',
         a: '`kiss` は入れないでください。`looking at another` か `smile` を一つにし、顔の距離は `from side, full body` で離します。キスにしたいときはキスプロンプトのページに切り替えてください。',
+      },
+      {
+        q: '抱っこの種類にはどんな名前がありますか？',
+        a: 'このページでは、お姫様抱っこ（横抱き）、縦抱き、片腕抱っこ、おんぶ、回転リフト、座って後ろから抱える、を成人二人の形として分けています。肩の上に乗せる形と、肩に担ぐ形は書きません。',
       },
       {
         q: 'おんぶとの違いは何ですか？',

@@ -29,10 +29,74 @@ export const SEO_BATCH_34_GUIDE_CONTENT: Record<string, GuideArticle> = {
 ファイル名には、動きの名前を残します。挨拶、別れ、棚、差し出す、祈る、を同じ名前で上書きすると、翌日にどれへ戻ればよいかが消えます。戻る先が無い状態で背景を足しても、手が安定した理由は残りません。比べるときは、服と背景を固定して、手の行だけを差し替えます。`,
       },
       {
+        title: '手を振る・手を合わせる・手を伸ばすは英語で？',
+        content: `手を振るは、会話では wave です。プロンプトでは \`waving\` です。手を合わせるは、英辞郎では put one's palms together と press one's hands together が並びます。プロンプトでは \`palms together\` か \`own hands together\` です。手を伸ばすは、会話では reach out と書くことが多いです。プロンプトでは \`reaching\` か \`outstretched arm\` です。2026年12月時点の確認です。モデルによって効き方が違います。
+
+Cambridge の wave は、挨拶や合図のために手を上げて左右へ動かす、という説明です。海の波とは別なので、\`waving\` を人数の近くへ置きます。英辞郎の「手を合わせる」には、両手を合わせる訳として put one's palms together と press one's hands together が並んでいました。指を絡める形とは分けます。
+
+| 日本語 | 英語（会話） | プロンプトでの書き方 | メモ |
+|---|---|---|---|
+| 手を振る | wave | \`waving\` | wiki あり。左右に動かす合図 |
+| バイバイ | wave goodbye | \`waving\` に goodbye | goodbye は自然な英語 |
+| 手を合わせる | put one's palms together | \`palms together\` | 手のひらを合わせ、指は絡めない。\`own hands together\` は自分の両手を触れる総称 |
+| 合掌・祈る | put one's palms together in prayer | \`praying\` | 祈りの日だけ。合わせると同時に強くしない |
+| 手を伸ばす | reach out | \`reaching\` | 片腕なら \`outstretched arm\`。両腕は \`outstretched arms\` |
+| こちらへ手を伸ばす | reach toward the viewer | \`reaching towards viewer\` | 画面の手前へ。\`pov\` は入れない |
+| 手を差し伸べる | offer a hand | \`offering hand\` | 空の手を見る人へ出すタグ。物を渡す枚とは分ける |
+| 拍手 | clap | \`clapping\` | 自分の両手。腰の前 |
+| 手を上げる | raise one's hand | \`arm up\` か \`hand up\` | 目より上は \`arm up\`。胸から目の高さは \`hand up\` |
+| 手を広げる | spread one's arms | \`spread arms\` | 腕を体の横へほぼ水平に開く。前へ伸ばす両腕は \`outstretched arms\` |
+| 腕を組む | cross one's arms | \`crossed arms\` | 自分の腕。相手は抱かない |
+
+表の短い語は、Danbooru の wiki にページがあるものだけをタグとして書きました（2026年12月時点）。waving at viewer、both hands waving、wave goodbye、reach out は自然な英語です。同名の wiki ページはありません。\`hands together\` は \`own hands together\` へ移された名前なので、新しいファイルでは使いません。
+
+一枚につき動作は一つです。振ると合わせるを同じ強さにすると、手が平均の位置で止まります。今日の行は一つ。もう片方の手は、下ろす、を短く一つだけ添えます。
+
+**食卓で手を合わせる。いただきますの前**
+
+画像の中に文字は書きません。食卓と、食事の前、だけを残します。社殿や祭具は書きません。信仰をからかう書き方は使いません。
+
+\`\`\`
+1 adult woman, adult, palms together,
+sitting, dining table, before a meal, smile,
+white blouse, long skirt, upper body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra digits, fused fingers
+\`\`\`
+
+祈りの絵に寄るときは、\`praying\` が残っていないかを見ます。残っていなければ、\`palms together\` を外して \`own hands together\` だけにします。食卓の語は残します。
+
+**こちらへ手を伸ばす。上半身。視点の語は入れない**
+
+\`\`\`
+1 adult man, adult, reaching towards viewer, outstretched arm,
+one arm, other arm at side, upper body, from front,
+shirt, cardigan, plain background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra digits, fused fingers, short arms
+\`\`\`
+
+手が巨大になるときは、\`pov\` が残っていないかを先に見ます。このファイルには入れません。腕の長さが平均で止まるときは、\`outstretched arm\` を消して、\`reaching towards viewer\` だけに戻します。空の手を差し出す日は、\`reaching towards viewer\` を消して \`offering hand\` を一つにします。両方を同じ強さにすると、腕の先が平均で止まります。相手の体は画面に入れません。`,
+      },
+      {
         title: '手を振る（挨拶と、別れ）',
         content: `「手を振る プロンプト」「プロンプト 手を振る」は、合図の手です。短い語は \`waving\` です。こちらへ振るなら \`waving at viewer\` を一つ足します。公式の長い句としては断定しません。モデルによって効き方が違います。
 
 片手か両手かを先に決めます。片手なら one hand と自然な英語を一つ、もう片方は other arm at side と書きます。両手なら both hands waving と自然な英語です。\`waving\` だけが片手に戻るときは、both hands を人数の近くへ移します。両手は指が二組見えるので、最初の確認は片手です。片手が三枚そろってから、両手のファイルを別名で作ります。
+
+### 片手・両手・こちらへ（書き分け）
+
+\`waving\` だけだと、片手に戻ることが多いです。こちらへ振る一文は waving at viewer と自然な英語です。同名のタグは、2026年12月時点の wiki にはありません。両手は both hands waving と自然な英語です。高さは分けます。目より上まで上げるなら \`arm up\`、胸から目の高さまでなら \`hand up\` です。振る、と上げるを同じ強さにすると、腕が二本に見えます。一枚につき動作は一つです。高さの語を足す日は、\`waving\` を主にして、\`arm up\` か \`hand up\` かを一つだけ添えます。
 
 挨拶は、笑顔と、こちらを見る、を足します。目線の層は [カメラ目線・目線のプロンプト](/guides/gaze-direction-prompt-guide) です。このページでは \`looking at viewer\` を一つ残すところまでです。別れは、同じ \`waving\` に goodbye を自然な英語で一つ。挨拶と別れを同じ強さにすると、口元が平均になります。今日の表情は一つです。
 
@@ -318,6 +382,14 @@ Midjourney では、同じ内容を短い文にし、括弧の重みは外しま
       },
     ],
     faq: [
+      {
+        q: '手を振るは英語で何と言いますか？',
+        a: '会話では wave です。Cambridge では、挨拶や合図のために手を上げて左右へ動かす、と説明されています。プロンプトでは waving です。バイバイは wave goodbye と自然な英語で添え、タグは waving のままにします。こちらへは waving at viewer と自然な英語です。モデルによって効き方が違います。',
+      },
+      {
+        q: '手を合わせるは英語で？プロンプトではどう書きますか？',
+        a: '英辞郎では put one\'s palms together と press one\'s hands together が並びます。プロンプトでは palms together か own hands together です。食卓で食事の前に合わせる枚は、社殿や祭具を書かず、palms together を一つにします。祈る日だけ praying を足してください。',
+      },
       {
         q: '手を振ると指が増えます',
         a: 'ぼかしを外し、ピースや指さしが正向に残っていないかを見ます。片手の waving だけに戻し、もう片方は体の横へ下ろします。両手は、片手が三枚そろってから別名のファイルで足してください。',

@@ -1253,13 +1253,52 @@ photorealistic, short skirt, red cross, text, logo
 
 実在の神社には、撮影や装束について、その場所ごとの決まりがあります。このページの語は、架空の境内を描くためのものです。社名、紋、実在の場所の名前は書きません。信仰をからかう書き方は使いません。
 
-人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\`、二人なら \`2 adults\` から書き、\`adult\` を残します。年齢を下げる英語は使いません。\`miko\` は装束の短い語として使われることがあります。公式タグとしては断定しません。年齢は \`adult\` で固定します。
+人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\`、二人なら \`2 adults\` から書き、\`adult\` を残します。年齢を下げる英語は使いません。\`miko\` は Danbooru の wiki にページがあります。英語の言い方と、千早のタグ名は次の節です。年齢は \`adult\` で固定します。モデルによって効き方が違います。
 
 2026年11月時点の書き方です。モデルとバージョンによって、同じ語の効きは違います。バージョンによって表示名や仕様が違うことがあります。表の長い句は自然な英語で、公式タグとしては断定しません。
 
 重みは目安です。\`(miko:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(miko:1.2\\)\` と書きます。NovelAI の強調は \`{miko}\` と \`[miko]\` で、この丸括弧とは別です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。縦長を文末の \`--ar\` で足せるツールがあります。使えるかは、そのツールの公式ドキュメントを確認してください。
 
 \`miko\` だけでも白い上衣と赤い袴に寄ることがあります。寄らないモデルでは、部品を一行ずつ足します。足す前に、今日のファイルが立ち姿か、神楽か、掃除か、を一つ決めてください。`,
+      },
+      {
+        title: '巫女服は英語で？— miko / shrine maiden',
+        content: `巫女は、英語で shrine maiden です。プロンプトの短いタグは \`miko\` です。Danbooru の wiki に miko のページがあり、神社で働く巫女と、白い上衣に赤い袴、と説明しています（2026年12月時点）。shrine maiden という名前のタグは、投稿のあるタグとしては見つかりませんでした。このページでは自然な英語です。モデルによって効き方が違います。
+
+装束を句で書くなら、shrine maiden outfit、または shrine maiden attire です。どちらも自然な英語です。句だけだと、赤いすそがスカートに寄ることがあります。白い上衣と赤い袴は、タグを分けて書いてください。
+
+| 日本語 | 書き方 | メモ |
+|---|---|---|
+| 巫女 | \`miko\` | wiki あり。2026年12月時点 |
+| 巫女の英語 | shrine maiden | 自然な英語 |
+| 巫女服 | shrine maiden outfit | 自然な英語。attire も同じ扱い |
+| 白い上衣 | \`white kimono\` | kosode は投稿が無い名前なので、自然な英語のまま |
+| 袴 | \`hakama\` | wiki あり |
+| 緋袴 | \`red hakama\` | wiki あり。赤い袴 |
+| 千早 | \`chihaya_(clothing)\` | chihaya 一語だけは曖昧なので使わない、と wiki にあります |
+| 足袋 | \`tabi\` | wiki あり |
+| 草履 | \`zouri\` | zori は自然な英語の綴り。タグ名は zouri |
+
+\`red skirt\` を足すと、袴のひだがスカートのすそになります。赤い布を skirt という英語で受けると、分かれの無いすそに寄るためです。直しは、このページの「袴がスカートになる、色が入れ替わる」です。正向から skirt を消し、\`red hakama\` を残し、負向に skirt を置きます。
+
+**架空の境内。白い上衣と緋袴**
+
+社名と紋は書きません。鳥居は一つです。
+
+\`\`\`
+1 adult woman, adult, black hair, hair tied back,
+miko, white kimono, red hakama, chihaya_\\(clothing\\), tabi, zouri,
+standing, fictional shrine grounds, torii, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+skirt, dress, short hem, text, logo, extra people
+\`\`\`
+
+千早の括弧は、重みとして読まれないように、バックスラッシュを付けています。NovelAI ではバックスラッシュを外し、chihaya_(clothing) と書きます。袴がスカートになるときは、skirt が正向に残っていないかを先に見ます。`,
       },
       {
         title: '白衣、袴、千早',
@@ -1522,6 +1561,10 @@ skirt, dress, short hem, red top, white hakama, text, logo
       },
     ],
     faq: [
+      {
+        q: '巫女服は英語で何と言いますか？',
+        a: '巫女は shrine maiden、短いタグは miko です。装束の句は shrine maiden outfit と自然な英語です。袴は hakama、赤い袴は red hakama、千早は chihaya_(clothing) です。red skirt は袴がスカートになるので使いません。',
+      },
       {
         q: 'miko だけでも白衣と赤袴になりますか',
         a: '寄るモデルはあります。寄らないときは white kosode と red hakama と long hakama を足してください。いずれも公式タグとしては断定しません。年齢は adult のままです。',

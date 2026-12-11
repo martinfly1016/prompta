@@ -33,7 +33,7 @@ const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   '暗い': { slug: 'dark-room-prompt-guide', title: '暗い部屋プロンプト｜薄暗い室内・夜の照明の英語呪文【コピペOK】' },
   '低身長': { slug: 'short-height-petite-prompt', title: '低身長・小柄プロンプト｜大人の小柄キャラの英語呪文【コピペOK】' },
   '小柄': { slug: 'short-height-petite-prompt', title: '低身長・小柄プロンプト｜大人の小柄キャラの英語呪文【コピペOK】' },
-  'お姫様抱っこ': { slug: 'princess-carry-prompt-guide', title: 'お姫様抱っこプロンプト｜英語呪文と崩れ対策【コピペOK】' },
+  'お姫様抱っこ': { slug: 'princess-carry-prompt-guide', title: 'お姫様抱っこのプロンプト｜英語と抱っこの種類【コピペOK】' },
   'ぽっちゃり': { slug: 'plump-body-prompt-guide', title: 'ぽっちゃりプロンプト｜ふくよか体型の英語呪文【コピペOK】' },
   '見上げる': { slug: 'two-person-composition-prompt-guide', title: '二人構図プロンプト完全ガイド｜見上げる構図' },
   'ローアングル': { slug: 'low-angle-prompt-guide', title: '下からのアングルプロンプト【コピペOK】' },
