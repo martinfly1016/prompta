@@ -15,6 +15,35 @@ export const SEO_BATCH_22_GUIDE_CONTENT: Record<string, GuideArticle> = {
   'straight-hair-prompt-guide': {
     sections: [
       {
+        title: 'ストレートヘアは英語で？— straight hair',
+        content: `「ストレートヘア プロンプト」「straight hair プロンプト」の直答は、\`straight hair\` です。2026年12月時点で wiki があります。癖のない直毛、というタグです。長さの語の直後に一つ置きます。\`straight\` だけだと、姿勢や服の線までまっすぐになります。
+
+| 日本語 | 英語 | 2026年12月の確認 |
+|---|---|---|
+| ストレートヘア | \`straight hair\` | wiki あり |
+| ストレートロング | long straight hair | 自然な英語の組み合わせ。\`long hair\` と \`straight hair\` は別タグ |
+| 頭に沿うツヤ | sleek hair | タグはない。自然な英語 |
+| 姫カット | \`hime cut\` | wiki あり。直毛、ぱっつん、横の毛が揃った形 |
+
+一枚につき、質感は \`straight hair\` 一つです。sleek hair を同じ強さで足すと、ツヤの実験と直毛の実験が混ざります。ツヤは、直毛が三枚そろってから一つです。長さの届く位置は [ロングヘアのプロンプト](/guides/long-hair-prompt-guide)、前髪の形は [前髪プロンプト](/guides/bangs-prompt-guide) です。
+
+**ツヤを一つ足した直毛。上半身**
+
+\`\`\`
+1 adult woman, adult, long hair, straight hair, black hair, glossy hair, adult face,
+white blouse, upper body, simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+wavy hair, curly hair, messy hair
+\`\`\`
+
+glossy hair は自然な英語です。公式タグとしては断定しません。光は soft daylight を一つにします。`,
+      },
+      {
         title: 'ストレートは、長さのうしろに一つ置く',
         content: `「ストレートヘア プロンプト」「プロンプト ストレートヘア」「stable diffusion ストレートヘア」で探しているのは、毛先までまっすぐな髪です。検索では、ツヤ、ロング、ボブ、姫カット、前髪、が一緒に出ます。欲しいのは直毛です。ウェーブの毛先が少し残った結果ではありません。
 
@@ -26,13 +55,13 @@ export const SEO_BATCH_22_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 重みは目安です。\`(straight hair:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(straight hair:1.2\\)\` と書きます。NovelAI の強調は \`{straight hair}\` と \`[straight hair]\` で、この丸括弧とは別です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide)、NovelAI の欄は [NovelAIの呪文の書き方](/guides/novelai-prompt-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。強さの数値も目安で、配布ページの推奨があればそちらです。縦長を文末の \`--ar\` で足せるツールがあります。使えるかは、そのツールの公式ドキュメントを確認してください。
 
-\`straight\` だけだと、姿勢や服の裾までまっすぐになります。髪まで書いて \`straight hair\` にしてください。\`straight hair\` は短い語として使われることがあります。公式タグとしては断定しません。長さの語の直後に一つ置きます。波の語が同じ強さで残っていると、毛先だけが別の髪型になります。`,
+\`straight\` だけだと、姿勢や服の裾までまっすぐになります。髪まで書いて \`straight hair\` にしてください。\`straight hair\` は、2026年12月時点で wiki があるタグです。長さの語の直後に一つ置きます。long straight hair と sleek hair は自然な英語で、同名の wiki はありません。波の語が同じ強さで残っていると、毛先だけが別の髪型になります。`,
       },
       {
         title: 'ロング、ミディアム、ボブ',
         content: `直毛が安定してから、長さを一つ足します。三つを同じ強さにすると、肩のあたりで平均になります。今日見せたいのは、胸より下か、肩のあたりか、顎のあたりか、です。
 
-\`long hair\` と \`very long hair\` は、短い語として使われることがあります。公式タグとしては断定しません。\`very long hair\` は、腰のあたりまで、という目安で使われることが多いです。床まで、画面の下まで、は自然な英語で足した方が、長さが残りやすいことがあります。効くとは断定しません。\`medium hair\` も短い語として使われることがあります。ボブは \`bob cut\` が短い語として使われることがあります。short bob は自然な英語です。
+\`long hair\` と \`very long hair\` は、短い語として使われることがあります。公式タグとしては断定しません。\`very long hair\` は、2026年12月時点の wiki では腰より長い髪です。床まで、画面の下まで、は自然な英語で足した方が、長さが残りやすいことがあります。効くとは断定しません。\`medium hair\` も短い語として使われることがあります。ボブは \`bob cut\` が短い語として使われることがあります。short bob は自然な英語です。
 
 | 長さ | 書き方 | 直毛の位置 |
 |---|---|---|
@@ -301,8 +330,12 @@ wavy hair, curly hair, messy hair, extra people
     ],
     faq: [
       {
+        q: 'ストレートヘアは英語で何と書きますか？',
+        a: 'straight hair です。2026年12月時点で wiki があります。長さの直後に一つ置いてください。long straight hair は long hair と straight hair を並べる自然な英語で、一つのタグではありません。sleek hair も自然な英語です。',
+      },
+      {
         q: 'straight と straight hair はどちらですか',
-        a: 'straight hair を長さの直後に置いてください。straight だけだと、姿勢や服の線までまっすぐになることがあります。長い句は自然な英語で、公式タグとしては断定しません。',
+        a: 'straight hair を長さの直後に置いてください。2026年12月時点で wiki があります。straight だけだと、姿勢や服の線までまっすぐになることがあります。',
       },
       {
         q: 'ツヤ髪はどの語を足しますか',
@@ -310,7 +343,7 @@ wavy hair, curly hair, messy hair, extra people
       },
       {
         q: 'very long hair はタグですか',
-        a: 'very long hair は短い語として使われることがあります。公式タグとしては断定しません。腰より長くしたい日は、届く位置を自然な英語で一つ足し、全身で毛先が枠に入るかを見てください。',
+        a: 'very long hair は、2026年12月時点で wiki があるタグです。腰より長い髪の目安で、身長より長い髪は absurdly long hair です。全身で毛先が枠に入るかを見てください。',
       },
       {
         q: '波と巻きを止める負向は何ですか',

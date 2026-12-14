@@ -498,19 +498,31 @@ school uniform, short skirt, short hair
 公開作例は [ストレートの黒髪ロング](/prompt/straight-long-black-hair-glossy) です。`,
       },
       {
-        title: '長さの一覧',
-        content: `長さの名前は、届く位置の目安です。どこまで描かれるかはモデルで変わります。目安を三つ重ねると、中間の長さに平均されます。一つだけ選んでください。
+        title: 'ロングヘアの種類と英語（長さ・形）',
+        content: `「ロングヘア プロンプト」「ロングヘア 種類 プロンプト」は、長さを一つ、形を一つ、に分けます。どこまで描かれるかはモデルで変わります。目安を三つ重ねると、中間の長さに平均されます。一つだけ選んでください。2026年12月時点の wiki では、届く位置は次のとおりです。モデルによって効き方が違います。
 
-| 日本語 | 英語 | 届く位置の目安 |
+| 区分 | 日本語 | 英語 | 届く位置の目安 |
+|---|---|---|---|
+| 長さ | ミディアム | \`medium hair\` | 肩のあたり。ロングではない |
+| 長さ | ロング | \`long hair\` | 肩より長く、腰まで。最初の一手 |
+| 長さ | 超ロング | \`very long hair\` | 腰より長く、足もとまで |
+| 長さ | さらに長い | \`absurdly long hair\` | 身長より長い。全身でないと切れやすい |
+
+形は、長さが決まってから一つです。同じ強さで二つ置くと、毛先が平均になります。
+
+| 形 | 英語 | 詳しいページ |
 |---|---|---|
-| ミディアム | \`medium hair\` | 肩のあたり。ロングではない |
-| ロング | \`long hair\` | 胸より下。最初の一手 |
-| 超ロング | \`very long hair\` | 腰のあたりまで、という目安 |
-| さらに長い | \`absurdly long hair\` | 画面の下まで。全身でないと切れやすい |
+| ストレート | \`straight hair\` | [ストレートヘアのプロンプト](/guides/straight-hair-prompt-guide) |
+| ウェーブ | \`wavy hair\` | このページのうしろの節 |
+| 姫カット | \`hime cut\` | [前髪プロンプト](/guides/bangs-prompt-guide) |
+| 低い結び | \`low ponytail\` | [ポニーテールプロンプト](/guides/ponytail-prompt-guide) |
+| 編み込み | \`braid\` | [編み込みプロンプト](/guides/braid-prompt-guide) |
+
+\`straight hair\`、\`wavy hair\`、\`hime cut\`、\`low ponytail\`、\`long hair\`、\`very long hair\`、\`absurdly long hair\` は、2026年12月時点で wiki があります。
 
 \`very long hair\` と \`absurdly long hair\` は、\`long hair\` に足す形でも、\`long hair\` を置き換える形でも通ります。両方を同じ強さにすると、長さがコマごとに変わります。まずは \`long hair\` だけにしてください。
 
-**腰までの長さ**
+**腰より長い**
 
 \`\`\`
 1 adult woman, very long hair, straight hair, black hair,
@@ -524,7 +536,23 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, short hair, medium hair
 \`\`\`
 
-上半身の構図では、腰までの髪は枠で切れます。長さを見せるなら full body か、自然な英語の cowboy shot にして、髪の先が画面に入るようにします。`,
+上半身の構図では、腰より長い髪は枠で切れます。長さを見せるなら full body か、自然な英語の cowboy shot にして、髪の先が画面に入るようにします。
+
+**低い位置で結ぶ。長さは残す**
+
+\`low ponytail\` を一つ足し、\`long hair\` は残します。高い結びと同時に強くしません。結びの細かい位置はポニーテールのページです。
+
+\`\`\`
+1 adult woman, adult, long hair, low ponytail, straight hair, black hair,
+white blouse, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short hair, twintails
+\`\`\``,
       },
       {
         title: 'ストレートヘア',
@@ -719,8 +747,12 @@ Do not change the person's age. Avoid: ${NEGATIVE_AGE}
     ],
     faq: [
       {
+        q: 'ロングヘアの種類は英語で？',
+        a: '長さは long hair（肩より長く腰まで）、very long hair（腰より長く足もとまで）、absurdly long hair（身長より長い）です。形は straight hair、wavy hair、hime cut、low ponytail のように一つ足します。2026年12月時点で、これらには wiki があります。長さと形は、一枚につき一つずつです。',
+      },
+      {
         q: 'long hair と very long hair の違いは何ですか？',
-        a: '`long hair` は胸より下のロング、`very long hair` は腰あたりまでの目安です。届く位置はモデルで変わります。両方を同じ強さにすると長さが揺れます。',
+        a: '2026年12月時点の wiki では、long hair は肩より長く腰まで、very long hair は腰より長く足もとまで、が目安です。届く位置はモデルで変わります。両方を同じ強さにすると長さが揺れます。',
       },
       {
         q: '髪が画面の途中で切れます',

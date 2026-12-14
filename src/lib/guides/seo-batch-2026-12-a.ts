@@ -336,7 +336,7 @@ extra moles, mole on both cheeks, freckles, dirty skin, text
         title: 'イルミネーション・夜景は英語で？',
         content: `「イルミネーション 英語」「夜景 英語」は、一つの単語に決まりません。装飾の電球は illumination と書いても通じますが、日常の英語では string lights や fairy lights の方が、連なった小さな電球に寄ります。木を明るくするときは light-up trees と自然な英語です。街を夜に見る絵は night view、建物の並びなら cityscape at night です。看板の色の光は neon、奥の光を丸い粒にするときは bokeh です。どれも公式タグとしては断定しません。モデルによって効き方が違います。
 
-クリスマスの赤い衣装と室内のツリーは [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide) です。この節は、夜の光の英語だけです。実在の催し名と店名は書きません。
+クリスマスの赤い衣装と室内のツリーは [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide) です。この節は、夜の光の英語だけです。実在の催し名と店名は書きません。
 
 | 日本語 | 英語 | 使いどころ |
 |---|---|---|
@@ -397,7 +397,7 @@ daylight, sun, text, letters
 
 昼の語は、空の色の名前だけではありません。sunlit、clear sky、bright sky、morning も、夜を昼へ戻します。風景の文をコピーしたときに、これらが残っていないかを検索してください。残った一語が、電飾より前に効くことがあります。検索して消してから、夜の空を場所の直後へ移します。移さずに光源だけを足すと、木は光っても空は午後のまま、という絵が残ります。人がいる枚では、夜の空を人数の直後、服の前に置きます。服の色より後ろだと、空が昼へ戻りやすくなります。
 
-クリスマスの小物と赤い衣装は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、通りと店の並びは [街のプロンプト](/guides/city-town-prompt-guide)、山や海を主題にする景色は [風景のプロンプト](/guides/landscape-prompt-guide)、人物のうしろに場所を短く置くときは [背景プロンプト](/guides/background-prompt-guide) です。役割は一行で分けます。このページは、夜の光の種類です。
+クリスマスの小物と赤い衣装は [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide)、通りと店の並びは [街のプロンプト](/guides/city-town-prompt-guide)、山や海を主題にする景色は [風景のプロンプト](/guides/landscape-prompt-guide)、人物のうしろに場所を短く置くときは [背景プロンプト](/guides/background-prompt-guide) です。役割は一行で分けます。このページは、夜の光の種類です。
 
 実在の都市名、店名、催しの固有名、ランドマークの商標は書きません。並木、広場、川、橋、観覧車、のように、場所の種類で書きます。看板の文字も書きません。
 
@@ -481,7 +481,7 @@ daylight, daytime, text, letters
 
 噴水は illuminated fountain、観覧車は illuminated ferris wheel です。両方を同じ強さにすると、水と鉄骨が平均になります。青い電飾は \`blue illumination\`、温かい電球色は warm white lights です。両方を強くすると、画面全体が白く濁ります。色は一つです。
 
-屋台が並ぶ市は christmas market と自然な英語です。公式タグとしては断定しません。看板の文字は書かせません。赤い衣装やサンタ帽の全体は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide) です。この節は、光の並びです。雪の降り方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) に任せ、雪を足す日は降り方を一つだけ借ります。
+屋台が並ぶ市は christmas market と自然な英語です。公式タグとしては断定しません。看板の文字は書かせません。赤い衣装やサンタ帽の全体は [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide) です。この節は、光の並びです。雪の降り方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) に任せ、雪を足す日は降り方を一つだけ借ります。
 
 電飾の色がコートに移るときは、色を一つに戻し、服の色を別に書きます。青い電飾の枚で服も青くすると、境目が消えます。服は生成りか紺のように、電飾と違う色を一つ残します。ツリーの赤とコートの赤も同じです。同じ赤が二つある日は、ツリーの色だけを次の枚で変えます。人がいない確認の枚で色が決まってから、人物のファイルへその色を一つ持っていきます。人物のファイルで色を同時に三色へ増やすと、確認が最初からになります。
 
