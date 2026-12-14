@@ -5,7 +5,7 @@
  * Adult, safe-for-work only. No example images are invented here.
  */
 
-import type { GuideArticle } from './seo-batch-2026-10'
+import { NEGATIVE_AGE, type GuideArticle } from './seo-batch-2026-10'
 
 const NEGATIVE_BODY = 'bad anatomy, bad hands, extra fingers, missing fingers, extra arms, extra legs, fused bodies, blurry, lowres, text, watermark, signature'
 const NEGATIVE_CHILD = 'child, kid, toddler, baby, loli, shota, teen, underage, baby face'
@@ -182,6 +182,65 @@ ${NEGATIVE_CHILD}, chibi, school uniform
 表情の単語は [表情プロンプト](/guides/stable-diffusion-expression-prompt)、二人の距離感は [カップルポーズ](/guides/two-person-composition-prompt-guide)、つないだ手の指は [恋人つなぎ・手をつなぐプロンプト](/guides/hand-holding-prompt-guide)、背の差で届かせる構図は [身長差プロンプト](/guides/height-difference-pair-prompt) です。タグの一覧は [キス](/tag/キス) です。このページでは口元まで寄せます。手の形は、手つなぎのガイドに残してください。`,
       },
       {
+        title: 'キス顔は英語で？',
+        content: `「キス顔 英語」「キス顔 プロンプト」の直答は、次の表です。種類は一つです。同じ強さで二つ置くと、口の形が平均になります。2026年12月時点の確認です。モデルによって効き方が違います。
+
+| 日本語 | 英語 | 2026年12月の確認 |
+|---|---|---|
+| キス顔（キス待ち） | \`puckered lips\`, \`closed eyes\` | どちらも wiki あり。口をすぼめ、目を閉じる |
+| キス待ちの短い語 | \`kissing viewer\` | wiki あり。画面のこちらへ向かうキス |
+| 投げキッス | \`blowing kiss\` | wiki あり。次の節 |
+| 頬にキス | \`kissing cheek\` | wiki あり |
+| 額にキス | \`kissing forehead\` | wiki あり |
+
+incoming kiss は、同じ時点で \`kissing viewer\` へのエイリアスです。新しいファイルでは \`kissing viewer\` を使います。air kiss と flying kiss は \`blowing kiss\` へのエイリアスで、別の弱いタグではありません。会話の訳としては自然な英語ですが、正向では \`blowing kiss\` を一つにします。
+
+一人のキス待ちは、人数を \`1 adult woman\` か \`1 adult man\` にし、\`kiss\` は置きません。\`kiss\` だけだと二人目が出ます。二人の頬や額は、下の節で場所を一つ足します。この表のタグは、ここで説明して、うしろの表では繰り返しません。`,
+      },
+      {
+        title: '投げキッスのプロンプト（blowing kiss）',
+        content: `「投げキッス プロンプト」「投げキッス 英語」は、相手がいらない一人の仕草です。\`blowing kiss\` は、自分の手に口を寄せてから、見る人へ送る動きです。2026年12月時点で wiki があります。二人は描きません。\`2 adults\` や \`couple\` や \`kiss\` は、この節の正向に置きません。
+
+手は片手です。口の近くは \`hand to own mouth\` です。2026年12月時点で wiki があり、口を覆わずに手を近づける、というタグです。もう片方の腕は下ろします。ウィンクを足す日は \`one eye closed\` を一つです。\`wink\` は \`one eye closed\` へのエイリアスです。ハートを添える日は \`heart\` を一つまでです。手の形とハートを同じ強さにすると、指が増えます。今日足す飾りは一つです。
+
+こちらを見るなら \`looking at viewer\` を一つです。顔のアップにしすぎると、手が顔を覆います。上半身にして、手のひらが画面に残るようにします。one hand と other arm at side は自然な英語です。公式タグとしては断定しません。
+
+**片手で投げキッス。上半身**
+
+\`\`\`
+1 adult woman, adult, blowing kiss, hand to own mouth,
+one eye closed, looking at viewer,
+one hand, other arm at side,
+white blouse, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hands, extra arms, covering own mouth, second person, extra person
+\`\`\`
+
+**文章で頼む（ChatGPT・Gemini）**
+
+相手は書きません。成人であることを前半に置きます。
+
+\`\`\`
+成人の女性が一人。相手はいない。
+白いブラウスを着て、片手を口元に寄せてから、見ている人へ投げキッスをする。
+もう片方の手は下ろす。上半身。背景は無地。文字は入れない。
+Avoid: ${NEGATIVE_AGE}
+\`\`\`
+
+うまくいかないときは、一つだけ直します。
+
+- 手が顔を覆う。\`hand to own mouth\` を外し、\`blowing kiss\` だけに戻します。覆う動きの語が正向に残っていたら消します。
+- 口のすぼみが強すぎる。\`puckered lips\` を正向から外します。投げキッスに、キス待ちの口は要りません。
+- 二人目が出る。\`kiss\` と \`couple\` を消し、負向に second person, extra person を残します。人数は 1 のままです。
+
+男性の枚は、\`1 adult man\` とシャツに書き換えて、手の行はそのままです。一枚につき一人です。`,
+      },
+      {
         title: '二人のキスの基本',
         content: `\`kiss\` だけでは、どちらを向いているかが決まらず、顔が横を向いたまま唇だけが近づくことがあります。向き、目、人数をセットにします。
 
@@ -203,16 +262,13 @@ ${NEGATIVE_CHILD}, chibi, school uniform
       },
       {
         title: '頬・額・手・結婚式・キスの直前',
-        content: `種類は一つだけ足します。二つ同時に強くすると、頬にキスしているのに額がくっつく、という絵になります。
+        content: `種類は一つだけ足します。二つ同時に強くすると、頬にキスしているのに額がくっつく、という絵になります。キス顔、投げキッス、頬、額の英語は上の表で一度説明しています。この表は、手、直前、結婚式です。
 
 | 英語タグ | 意味 |
 |---|---|
-| kissing cheek | 頬にキス |
-| kissing forehead | 額にキス |
 | kissing hand | 手にキス |
 | imminent kiss | 唇が触れる直前 |
 | after kiss | キスの直後。唇はすでに離れている |
-| blowing kiss | 投げキッス。接触しない |
 | double cheek kiss | 両頬への挨拶のキス |
 | wedding | 結婚式の場面 |
 | wedding dress | 婚礼衣装 |
@@ -227,14 +283,11 @@ ${NEGATIVE_CHILD}, chibi, school uniform
       },
       {
         title: 'キス顔・キス待ち・POV',
-        content: `キス顔は、二人目を描かずに「今からキスされる側」または「カメラに向かって口をすぼめた一人」を描く書き方です。\`kiss\` だけだと二人目が出現します。一人にしたいときは人数を 1 にし、ネガティブに二人目を入れます。
+        content: `キス顔は、二人目を描かずに「今からキスされる側」または「カメラに向かって口をすぼめた一人」を描く書き方です。\`kiss\` だけだと二人目が出現します。一人にしたいときは人数を 1 にし、ネガティブに二人目を入れます。口と目の英語は上の「キス顔は英語で？」です。この表は、一人に保つときの残りです。
 
 | 英語タグ | 意味 |
 |---|---|
-| incoming kiss | 画面のこちらへ向かってくるキス。POV 向き |
 | imminent kiss | 触れる直前。二人でも一人でも使われる |
-| puckered lips | 口をすぼめる |
-| closed eyes | 目を閉じる |
 | blush | 照れ |
 | looking at viewer | カメラを見る |
 | pov | 相手の目線 |
@@ -298,7 +351,7 @@ from side, full body, garden, soft daylight
 **キス待ちの顔（一人）**
 
 \`\`\`
-1 adult woman, young adult, incoming kiss, puckered lips,
+1 adult woman, adult, kissing viewer, puckered lips,
 closed eyes, blush, looking at viewer, portrait,
 closed mouth, fully clothed
 \`\`\`
@@ -306,7 +359,7 @@ closed mouth, fully clothed
 **POV**
 
 \`\`\`
-1 adult, pov, incoming kiss, leaning forward,
+1 adult, pov, kissing viewer, leaning forward,
 puckered lips, closed eyes, blush, portrait, fully clothed
 \`\`\`
 
@@ -330,13 +383,14 @@ ${NEGATIVE_CHILD}, french kiss, tongue, saliva, open mouth
 3. 人数を成人の書き方で固定する。
 4. 手は一つだけ。
 5. 上のネガティブを入れる。
-6. それでも二人目が出るキス待ちは、\`kiss\` を外して \`incoming kiss, puckered lips\` だけにする。
+6. それでも二人目が出るキス待ちは、\`kiss\` を外して \`kissing viewer, puckered lips\` だけにする。
 
 公開作例の二人構図は [カップルポーズ](/guides/two-person-composition-prompt-guide) から辿れます。`,
       },
     ],
     faq: [
-      { q: 'キス顔と、二人のキスは同じタグですか？', a: '同じではありません。二人の接触は `kiss` か `kissing cheek` のように場所を書きます。一人のキス待ちは `incoming kiss` と `puckered lips` を使い、ネガティブに二人目を入れてください。' },
+      { q: '投げキッスは英語で何と書きますか？', a: 'blowing kiss です。2026年12月時点で wiki があります。air kiss と flying kiss は blowing kiss へのエイリアスで、別の弱いタグではありません。一人にし、手は片手、もう片方は下ろします。' },
+      { q: 'キス顔と、二人のキスは同じタグですか？', a: '同じではありません。二人の接触は `kiss` か `kissing cheek` のように場所を書きます。一人のキス待ちは `kissing viewer` と `puckered lips` を使い、ネガティブに二人目を入れてください。incoming kiss は kissing viewer へのエイリアスです。' },
       { q: '目が開いたままになります', a: '`closed eyes` をキスのタグの直後に置いてください。`looking at viewer` と同時に強くすると目が開きやすいので、二人のキスでは `looking at viewer` を外します。POV の一人絵では残してかまいません。' },
       { q: 'フレンチキスはなぜ例がありませんか？', a: 'このページは頬、額、手、結婚式、キス待ち、POV のロマンチックな表現だけを扱います。舌や開いた口のキスはポジティブに書かず、閉じたキスにしたいときのネガティブに `french kiss, tongue, saliva` を入れます。' },
       { q: '背が届きません', a: '低い側に `tiptoe`、高い側がかがむことを書き、`height difference` を一つ足します。数値で組みたいときは [身長差メーカー](/tools/height-difference-maker) を使ってください。' },

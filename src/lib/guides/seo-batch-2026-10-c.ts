@@ -505,7 +505,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
       },
       {
         title: '細マッチョ（引き締まった体）',
-        content: `細マッチョは、細い腰と広い肩を同時に書くと伝わります。\`muscular\` だけだと段階が上に飛びます。
+        content: `細マッチョは、細い腰と広い肩を同時に書くと伝わります。\`muscular\` だけだと段階が上に飛びます。筋肉を足さない細身は [細身・スレンダー体型のプロンプト](/guides/slim-body-prompt-guide) です。
 
 使う語は \`lean muscular build\`、\`toned\`、\`slim waist\`、\`broad shoulders\` です。\`lean muscular build\` は一つの決まったタグというより、細い筋肉を英語で指定する句です。
 

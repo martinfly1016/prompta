@@ -1426,7 +1426,7 @@ harsh shadow, dark face, school uniform, short skirt, revealing clothes, bedroom
         title: '組み合わせテンプレ',
         content: `組み合わせは、軸を二つまでです。三つ目を足すときは、前の枚で足りないものだけにしてください。人物は成人で、服を着ています。
 
-雪の夜の電球は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、暗い部屋の一点は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) へ続きます。この節では、光の組み合わせだけを短くします。
+雪の夜の電球は [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide)、暗い部屋の一点は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) へ続きます。この節では、光の組み合わせだけを短くします。
 
 テンプレを混ぜるときは、人物の服を固定し、光の行だけを差し替えます。服まで変えると、明るさの差が服の色の差に見えます。雪の夜の電球を、室内のスポットと一つの文にしないでください。場所が平均になって、雪も部屋も中途半端になります。暗い部屋のスポットは、このページでは組み合わせの一例です。部屋の暗さの段階を細かく書くときは、暗い部屋のガイドに戻ってください。
 
@@ -1681,29 +1681,33 @@ school uniform, short skirt, revealing clothes, bedroom
 \`\`\``,
       },
       {
-        title: '衣装の一覧',
-        content: `衣装は一つです。サンタの帽子と、冬のコートを同じ強さにしても構いません。形が違うドレスとコートを同時に強くしないでください。
+        title: 'サンタコス（サンタ服）のプロンプト',
+        content: `衣装は一つです。サンタの帽子と、冬のコートを同じ強さにしても構いません。形が違うドレスとコートを同時に強くしないでください。肌を出す衣装は扱いません。袖は長く、丈は膝より下です。作例は足首までにします。
 
-\`santa hat\` は帽子、\`santa costume\` は衣装です。衣装には \`long sleeves\` と、long red coat を自然な英語で足します。赤いドレスにするときは、red dress, long sleeves, ankle-length と自然な英語で丈を書きます。公式タグとしては、丈の句は断定しません。サンタ帽以外の種類、かぶり方、髪との境目は [帽子のプロンプト](/guides/hat-prompt-guide) です。このページでは、赤い帽子を季節の衣装の一部として置きます。
+\`santa hat\` は帽子、\`santa costume\` は衣装、\`santa dress\` はドレス型です。2026年12月時点で、三つとも wiki があります。衣装には \`long sleeves\` を足します。コート型は long red coat を自然な英語で書きます。\`santa coat\` は wiki がないので使いません。丈の句 ankle-length も自然な英語です。公式タグとしては、丈の句は断定しません。サンタ帽以外の種類、かぶり方、髪との境目は [帽子のプロンプト](/guides/hat-prompt-guide) です。このページでは、赤い帽子を季節の衣装の一部として置きます。コートの丈と形は [コートのプロンプト](/guides/coat-prompt-guide)、衣装を部品に分ける考え方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、雪の街は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。
 
-\`winter coat\`、\`scarf\`、\`mittens\` は冬の防寒です。ニットは knit sweater と自然な英語です。トナカイのカチューシャは reindeer antlers headband と自然な英語です。公式タグとしては断定しません。モデルによって効きが弱いことがあります。そのときは \`santa hat\` に戻してください。耳飾りと帽子を両方強くすると、頭の上で部品が重なります。
+\`winter coat\`、\`scarf\`、\`mittens\` は冬の防寒です。ニットの総称は \`knit sweater\`、クリスマス柄は \`christmas sweater\` です。2026年12月時点でどちらも wiki があります。両方を同じ強さにすると、柄の有無が平均になります。今日は一つです。トナカイの着ぐるみは \`reindeer costume\`、角は \`reindeer antlers\` です。どちらも wiki があります。帽子と角を両方強くすると、頭の上で部品が重なります。モデルによって効き方が違います。効きが弱いときは \`santa hat\` に戻してください。
 
 丈が短くなった枚は、ankle-length の自然な英語を衣装の直後に戻します。袖が消えた枚は、\`long sleeves\` を人数の近くに戻します。コートとドレスを一枚の中で見比べないでください。別のプロンプトです。男性の枚でドレスの語が残っていたら、消してから \`winter coat\` を足します。残った語は、ネガティブに入れなくても、ポジティブから外せば消えることが多いです。
 
 帽子の色を赤以外にするときは、衣装の赤と分けて書きます。両方を赤のままにすると、帽子とコートの境目が消えます。冬のコートを主にする回は、赤い帽子を弱くするか、外します。外した方が、マフラーとコートの形は残りやすいです。
 
-男性も同じ条件です。長袖の赤いコート、または冬のコートとマフラーです。肌を出す書き方は入れません。
+男性も同じ条件です。長袖の赤いコート、または冬のコートとマフラーです。肌を出す書き方は入れません。ひげを足す日は \`beard\` を一つです。2026年12月時点で wiki があります。実在の人物としてのサンタクロースにはせず、一般的な衣装のモチーフだけにします。黒や緑にする日は、black か green を \`santa costume\` の前に自然な英語で一つ置きます。色の専用タグとしては断定しません。赤と同時に強くしないでください。
 
 アクセサリーの細かい部品は [アクセサリープロンプト](/guides/accessory-prompt-guide)、丈のあるドレスの種類は [ドレスプロンプト](/guides/dress-prompt-guide) です。このページでは、赤いか、防寒か、を先に決めます。
 
 | 衣装 | 書き方 | 条件 |
 |---|---|---|
-| サンタ帽 | \`santa hat\` | 他の帽子と同時に強くしない |
-| サンタの衣装 | \`santa costume\`, \`long sleeves\` | long red coat は自然な英語 |
-| 赤いドレス | red dress, long sleeves, ankle-length（自然な英語） | 丈は足首まで |
+| サンタ帽だけ | \`santa hat\` | 普段着に足す。他の帽子と同時に強くしない |
+| サンタ服 | \`santa costume\`, \`santa hat\`, \`fur trim\`, \`belt\`, \`boots\` | wiki あり。\`long sleeves\` を足す |
+| サンタドレス | \`santa dress\` | wiki あり。長袖。丈は膝より下。作例は足首まで |
+| ファー付きケープ | \`fur-trimmed capelet\` | wiki あり。下の服は長袖のまま |
+| コート型 | long red coat（自然な英語） | \`santa coat\` は wiki がないので使わない |
+| 男性のサンタ | \`santa costume\` | \`beard\` は任意で一つ |
+| クリスマスセーター | \`christmas sweater\` | wiki あり。\`knit sweater\` と同時に強くしない |
 | 冬コート | \`winter coat\` | \`scarf\`, \`mittens\` と一緒にしやすい |
-| ニット | knit sweater（自然な英語） | 公式タグとしては断定しない |
-| トナカイのカチューシャ | reindeer antlers headband（自然な英語） | 帽子と両方強くしない |
+| トナカイ | \`reindeer costume\` か \`reindeer antlers\` | どちらも wiki あり。一つ |
+| 黒や緑 | black か green を前に | 自然な英語。一色だけ |
 
 **長袖の赤**
 
@@ -1731,6 +1735,74 @@ standing, snow, smile, full body
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, revealing clothes, bedroom
+\`\`\`
+
+**ロング丈のサンタドレス**
+
+\`santa dress\` に、長袖と足首までの丈を足します。ケープは次の枚です。
+
+\`\`\`
+1 adult woman, adult, santa dress, santa hat, long sleeves, fur trim,
+ankle-length, belt, boots,
+standing, christmas tree, full body, soft lighting
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**ケープ付きのサンタ服**
+
+ケープは肩だけです。下は長袖のロングスカートを残します。ケープとコートを同じ強さにすると、肩が二重になります。
+
+\`\`\`
+1 adult woman, adult, santa costume, santa hat, fur-trimmed capelet,
+long sleeves, long skirt, fur trim,
+standing, christmas tree, full body
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**男性のサンタコート**
+
+ひげは足しません。コート型は long red coat を自然な英語で一つです。
+
+\`\`\`
+1 adult man, adult, santa costume, santa hat, long red coat, long sleeves,
+fur trim, belt, boots,
+standing, christmas tree, full body, smile
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+**二人でサンタコス**
+
+二人とも \`2 adults\` です。衣装は長袖のサンタ服を一つにします。丈の違うドレスとコートを同じ強さで混ぜません。
+
+\`\`\`
+2 adults, 1 adult woman and 1 adult man, adult,
+santa costume, santa hat, long sleeves, fur trim, belt,
+standing side by side, christmas tree, full body
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes, extra people
 \`\`\``,
       },
       {
@@ -1951,6 +2023,10 @@ school uniform, short skirt, revealing clothes, bedroom, extra people
       },
     ],
     faq: [
+      {
+        q: 'サンタコスは英語で何と書けばいいですか？',
+        a: '衣装一式は santa costume、帽子だけは santa hat、ドレス型は santa dress です。2026年12月時点で三つとも wiki があります。帽子だけの日は santa hat を普段着に足し、衣装の語は置きません。袖は長く、肌を出す衣装は扱いません。',
+      },
       {
         q: 'サンタの衣装はどこまで書けますか',
         a: '`santa hat` と `santa costume` に、`long sleeves` と long red coat を自然な英語で足します。赤いドレスにするときは ankle-length までを書いてください。ミニスカや肌の露出が多い衣装は使いません。',

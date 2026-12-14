@@ -39,6 +39,7 @@ import { SEO_BATCH_31_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-d'
 import { SEO_BATCH_33_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-e'
 import { SEO_BATCH_34_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-f'
 import { SEO_BATCH_35_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-g'
+import { SEO_BATCH_39_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-h'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -118,6 +119,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_33_GUIDE_CONTENT,
   ...SEO_BATCH_34_GUIDE_CONTENT,
   ...SEO_BATCH_35_GUIDE_CONTENT,
+  ...SEO_BATCH_39_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1483,7 +1485,7 @@ Stable Diffusion や NovelAI では、上のテンプレートの英語タグに
 
 **2. 衣装要素分解** — 例: \`twin teal hair, school uniform, black tie, detached sleeves\`。キャラ名を出さずに構成要素で描写する方式です。公開・販売する作品には圧倒的にこちらを推奨します。
 
-どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。魔法使いのローブとマントの部品は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide) です。
+どちらの方式でも、**構成要素を分解して並べる**スキルは欠かせません。髪色・髪型・衣装のパーツ・小物・背景を「上から下へ」順に記述すると、AI が各要素を正確に組み立てやすくなります。日常の私服やオフィスの服装タグは [服装プロンプト一覧](/guides/clothing-prompt-guide) です。魔法使いのローブとマントの部品は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide) です。季節のサンタコス（長袖のサンタ服）は [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide) です。
 
 **本ガイドで扱う 5 つの定番ジャンル + 8 種のサブジャンル**:
 
@@ -2107,7 +2109,9 @@ full body shot, (best quality:1.4)
       },
       {
         title: 'スレンダー・細身体型のコピペテンプレ集',
-        content: `スレンダー（痩せ型〜細身）は最も使用頻度が高く、AI 画像生成のデフォルトに近いカテゴリ。それゆえ「もっとスレンダーに」「モデル体型に」と**強調しないとぼやける**ことが多いです。
+        content: `細身・スレンダーだけを詳しく → <a href="/guides/slim-body-prompt-guide" class="text-sky-600 hover:underline">細身・スレンダー体型のプロンプト</a>
+
+スレンダー（痩せ型〜細身）は最も使用頻度が高く、AI 画像生成のデフォルトに近いカテゴリ。それゆえ「もっとスレンダーに」「モデル体型に」と**強調しないとぼやける**ことが多いです。
 
 **1. スレンダー × エレガント — ロングドレスでラインを出す**
 
@@ -3077,7 +3081,7 @@ AIモデルは数ヶ月ごとに新バージョンが出ます（GPT-4 → GPT-4
       },
       {
         title: '画像生成プロンプト集（Nano Banana 用）— 10 例文',
-        content: `画像モデルの現在の名前と、残す点の書き方は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) です。ここから下は、用途別の例文です。説明文で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマスのプロンプト一覧](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。同じオリジナルキャラの設定画を文章で頼むときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
+        content: `画像モデルの現在の名前と、残す点の書き方は [Nano Bananaのプロンプト](/guides/nano-banana-prompt-guide) です。ここから下は、用途別の例文です。説明文で書くのが基本です。Stable Diffusion 系のタグ羅列より、シーンを文章で描写する方が認識率が高くなります。どの公式ツールでイラストを出すかは [AIイラスト生成ツールの選び方](/guides/ai-illustration-generator-guide) です。Geminiで年賀状を作るときの作風別の文は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。クリスマスの絵は [クリスマス・サンタコスのプロンプト](/guides/christmas-prompt-guide)、証明写真風の整え方は [証明写真のAIプロンプト](/guides/id-photo-ai-prompt-guide) です。自分の写真や自作キャラをフィギュア風にする文は [フィギュア化プロンプト](/guides/figure-ai-prompt-guide) です。同じオリジナルキャラの設定画を文章で頼むときは [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide) です。
 
 **人物・キャラ系**:
 

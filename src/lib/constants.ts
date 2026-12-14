@@ -833,7 +833,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'kiss-prompt-guide',
     title: 'キスプロンプト集｜キス顔・頬キス・キス待ちの英語呪文【コピペOK】',
-    description: '大人のロマンチックなキスプロンプト。頬・額・手・結婚式・キス待ちの顔・POV の英語タグと、顔が溶けない書き方を解説します。',
+    description: '大人のロマンチックなキスプロンプト。キス顔・キス待ち・投げキッス・頬や額へのキスの英語タグと、顔が溶けない書き方をコピペで解説します。',
     targetKeyword: 'キス プロンプト',
     monthlySearchVolume: 0,
   },
@@ -908,6 +908,13 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 0,
   },
   {
+    slug: 'slim-body-prompt-guide',
+    title: '細身・スレンダー体型のプロンプト｜痩せ型・華奢の英語【コピペ】',
+    description: '細身・スレンダー体型のプロンプトを英語でコピペ。slim・slender・thin の強さの違い、痩せ型・華奢・モデル体型・細マッチョ寄りの書き分け、男性の細身、服で細さを出す書き方と、子どもっぽくなる・不健康に見えるときの直し方を解説。',
+    targetKeyword: '細身 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'plump-body-prompt-guide',
     title: 'ぽっちゃりプロンプト｜ふくよか体型の英語呪文【コピペOK】',
     description: 'ぽっちゃり・ふくよか体型のAIプロンプトを英語タグでコピペ。plump・chubby・plus-size の強さの違い、丸顔や服のシルエットで表す書き方、男性・女性・ファッション・日常シーンの作例と、細く戻るときの直し方を解説。',
@@ -965,8 +972,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'long-hair-prompt-guide',
-    title: 'ロングヘアプロンプト｜ストレート・黒髪【コピペOK】',
-    description: 'ロングヘア・ストレートヘアのAIプロンプトを英語でコピペ。long hair / very long hair の長さの違い、黒髪ロング、姫カット、ウェーブ、まとめ髪へのアレンジ、髪が途切れる・溶けるときの直し方を Stable Diffusion・NovelAI・ChatGPT 向けに解説。',
+    title: 'ロングヘアのプロンプト｜英語 long hair・超ロング・種類【コピペ】',
+    description: 'ロングヘアのプロンプトを英語でコピペ。long hair・very long hair・超ロングの長さの違い、ストレート・ウェーブ・黒髪ロング・姫カットなど種類別の書き方、まとめ髪へのアレンジと、髪が途切れるときの直し方を解説。',
     targetKeyword: 'ロングヘア プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1063,8 +1070,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'christmas-prompt-guide',
-    title: 'クリスマスのプロンプト一覧｜衣装・背景【コピペOK】',
-    description: 'クリスマスのAIプロンプトを英語でコピペ。サンタ衣装・冬コーデ、ツリーやイルミネーションの背景、プレゼントなどの小物、クリスマスカードやSNSアイコン向けの構図を一覧化し、ChatGPT・Geminiで自分の写真をクリスマス風にする指示文も解説。',
+    title: 'クリスマス・サンタコスのプロンプト｜サンタ服の英語【コピペ】',
+    description: 'クリスマスとサンタコスのAIプロンプトを英語でコピペ。サンタ服・サンタ帽・ファー付きケープ・トナカイ、男性のサンタ、ツリーやイルミネーションの背景、カードやアイコン向けの構図と、写真をクリスマス風にする指示文を解説。',
     targetKeyword: 'クリスマス プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1519,8 +1526,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'straight-hair-prompt-guide',
-    title: 'ストレートヘアのプロンプト｜ツヤ髪・ロング・ボブ',
-    description: 'ストレートヘアのプロンプトを、ツヤのある直毛、ロングとボブ、姫カット、分け目、成人の男性、波を止める負向まで解説。髪が背景に溶けるときと、顔にかかるときの直し方つき。',
+    title: 'ストレートヘアのプロンプト｜英語 straight hair・ツヤ髪【コピペ】',
+    description: 'ストレートヘアのプロンプトを英語 straight hair でコピペ。ツヤのある直毛、ロング・ボブ・姫カット、分け目、男性の直毛、波を止めるネガティブと、髪が背景に溶けるときの直し方を解説。',
     targetKeyword: 'ストレートヘア プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1858,6 +1865,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'twintail-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
     categories: ['hairstyle'],
+  },
+  'slim-body-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney'],
+    categories: ['body-type'],
   },
   'plump-body-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
