@@ -301,8 +301,8 @@ export const CATEGORY_INTROS: Record<string, CategoryIntro> = {
     ],
     faqs: [
       { question: '女性向け髪型プロンプトのおすすめは？', answer: 'ロング系（long hair, very long hair, waist-length hair）、ツインテール系（twin tails, low twin tails）、ボブ・ショート系（short bob, pixie cut）、アップスタイル（ponytail, bun, double bun）の 4 グループを覚えておくと、ほぼすべての女性キャラ髪型がカバーできます。「1 adult woman, [長さ], [スタイル], [色], [質感]」の順で書くと AI の解釈が安定します。' },
-      { question: '髪型プロンプトは ChatGPT でも使えますか？', answer: 'ChatGPT 自体は画像生成ができませんが、DALL-E 3（ChatGPT の画像生成機能）や Gemini 2.5 Flash Image、Midjourney、Stable Diffusion で使えます。本ページの英語プロンプトはすべて Stable Diffusion・NovelAI 用の構文ですが、DALL-E に渡す場合は自然な英文章に書き換えると認識率が上がります（例: "A girl with long wavy blonde hair tied in a ponytail"）。' },
-      { question: '自分に似合う髪型・髪色を AI で試せますか？', answer: 'はい。当サイトの「似合う髪色診断 AI」では、写真 1 枚で AI があなたのパーソナルカラーに合う髪色を 5 候補提案し、Nano Banana 2.1 で Before/After シミュレーション画像を生成します。ログインで 3 回無料（全ツール共通・1 回 1 ポイント）、写真は保存されません。' },
+      { question: '髪型プロンプトは ChatGPT でも使えますか？', answer: '2026年12月時点で、ChatGPT は画像の生成と編集ができます。仕様は変わることがあります。自分の写真で髪型を試す手順は<a href="/guides/chatgpt-hairstyle-prompt-guide" class="text-sky-600 hover:underline">ChatGPTの髪型プロンプト</a>です。このページの英語タグは Stable Diffusion と NovelAI の書き方です。ChatGPT や Gemini では、タグを並べず、文で書いてください。' },
+      { question: '自分に似合う髪型・髪色を AI で試せますか？', answer: '髪型そのものを自分の写真で試す手順は<a href="/guides/chatgpt-hairstyle-prompt-guide" class="text-sky-600 hover:underline">ChatGPTの髪型プロンプト</a>です。仕上がりは参考画像で、専門的な判定ではありません。似合う髪色の候補は<a href="/tools/hair-color-diagnosis" class="text-sky-600 hover:underline">似合う髪色診断</a>で試せます。' },
       { question: '前髪・もみあげ・後れ毛の細かい指定方法は？', answer: '前髪は「blunt bangs（ぱっつん）」「side-swept bangs（流し前髪）」「curtain bangs（センター分け）」「hime cut（姫カット）」など。もみあげは「sideburns, short sideburns」、後れ毛は「stray hair, hair strands」と書きます。これらは省略されがちなので (blunt bangs:1.2) のように重み付けすると確実です。' },
       { question: '髪色プロンプトと色滲み対策は？', answer: '基本色は blonde / brunette / black hair / red hair / silver hair / blue hair / pink hair。グラデーションは「gradient hair, pink to blue」、メッシュは「streaked hair, blonde with pink highlights」。複数キャラや服色と髪色が混ざる「color bleeding」を防ぐには BREAK 構文（「red hair BREAK blue dress」）または CutOff 拡張機能で領域固定が有効です。' },
       { question: 'ロング・ボブ・ショートの違いを画像で比較したい', answer: '本ページの 50+ 例文を順番にコピペして、同じプロンプトの「[hair length]」部分だけ差し替えると、AI の挙動が比較できます。Stable Diffusion・NovelAI ともにシードを固定（seed: 12345）すると、長さ以外を完全一致させて比較画像が作れます。' },
@@ -608,6 +608,8 @@ export interface Guide {
   description: string
   targetKeyword: string
   monthlySearchVolume: number
+  /** Document title stays in `title`. Set when the visible H1 should differ. */
+  headline?: string
 }
 
 export const GUIDES: Guide[] = [
@@ -1421,8 +1423,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'wedding-prompt-guide',
-    title: 'ウェディングのプロンプト｜ドレス・白無垢・タキシード',
-    description: 'ウェディングのプロンプトを、肩から裾まで布があるドレスの形、ベールや花束、白無垢と色打掛、タキシードと紋付袴、チャペルや庭や神社の成人二人の場面まで解説。会場だけの背景と、ベールや指が崩れるときの直し方、文章で頼む例つき。',
+    title: 'ウェディングドレスのプロンプト｜英語・ベール・白無垢【コピペ】',
+    description: 'ウェディングドレスのプロンプトを英語でコピペ。wedding dress・bridal veil の基本、Aライン・マーメイド・プリンセスなど形と丈の書き分け、ベールやブーケ、白無垢と色打掛、タキシードの新郎、チャペルの二人の構図と崩れの直し方を解説。',
     targetKeyword: 'ウェディングドレス プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1505,8 +1507,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'blonde-hair-prompt-guide',
-    title: '金髪のプロンプト一覧｜プラチナ・アッシュ・ハニー',
-    description: '金髪のプロンプトを、プラチナやアッシュ、ハニーなどの色味、髪型や目の色との組み合わせ、毛先と根元、成人の男性、光の当て方まで解説。黄ばむときや白く飛ぶときの直し方つき。',
+    title: '金髪のプロンプト｜英語 blonde hair・プラチナ・アッシュ【コピペ】',
+    description: '金髪のプロンプトを英語 blonde hair でコピペ。プラチナ・アッシュ・ハニーなど色味の書き分け、Stable Diffusion・NovelAIでの強さ、ロングや編み込みとの組み合わせ、金髪の男性、黄ばむ・白く飛ぶ・服まで金色になるときの直し方を解説。',
     targetKeyword: '金髪 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1540,8 +1542,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'short-hair-prompt-guide',
-    title: 'ショートヘアのプロンプト一覧｜種類と男女別',
-    description: 'ショートヘアのプロンプトを、ピクシーやボブやウルフ、成人の女性と男性の刈り込み、前髪と色、直毛と波まで解説。髪が伸びるときと、耳や首が見えないときの直し方つき。',
+    title: 'ショートヘアのプロンプト｜丸みショート・ボブ・英語【コピペ】',
+    description: 'ショートヘアのプロンプトを英語でコピペ。丸みショート・ショートボブ・ピクシー・ウルフの書き分け、前髪ありなし、成人の女性と男性の短髪、ChatGPTで自分の写真に丸みショートを試す指示文と、髪が伸びる・耳が隠れるときの直し方を解説。',
     targetKeyword: 'ショートヘア プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1620,6 +1622,14 @@ export const GUIDES: Guide[] = [
     title: '逆光・順光のプロンプト｜英語とシルエット・補正',
     description: '逆光と順光のプロンプトを、英語の向き、シルエット、顔が暗いときの補助光、逆光を防ぐ負向、明るさの輪まで解説します。成人の肖像と、人のいない景色の例つき。',
     targetKeyword: '逆光 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'chatgpt-hairstyle-prompt-guide',
+    title: 'ChatGPTの髪型プロンプト｜似合う髪型診断・シミュレーション【コピペ】',
+    headline: 'ChatGPTの髪型プロンプト｜似合う髪型診断・シミュレーション',
+    description: 'ChatGPTで似合う髪型を診断・シミュレーションするプロンプトをコピペで。顔型の分析、写真の髪型だけを変える指示、6案を並べる比較、前髪・髪色・長さの微調整、美容院へのオーダー文、顔が変わるときの直し方を解説。',
+    targetKeyword: 'チャットgpt 髪型 プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -2273,6 +2283,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'backlight-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['camera', 'color'],
+  },
+  'chatgpt-hairstyle-prompt-guide': {
+    tools: ['chatgpt', 'gemini', 'stable-diffusion'],
+    categories: ['hairstyle'],
   },
   'male-hairstyle-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],

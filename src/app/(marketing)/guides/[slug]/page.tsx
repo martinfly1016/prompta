@@ -40,6 +40,7 @@ import { SEO_BATCH_33_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-e'
 import { SEO_BATCH_34_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-f'
 import { SEO_BATCH_35_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-g'
 import { SEO_BATCH_39_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-h'
+import { SEO_BATCH_40_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-i'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -120,6 +121,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_34_GUIDE_CONTENT,
   ...SEO_BATCH_35_GUIDE_CONTENT,
   ...SEO_BATCH_39_GUIDE_CONTENT,
+  ...SEO_BATCH_40_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -1152,6 +1154,8 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 **髪型別の詳しいガイド**: <a href="/guides/twintail-prompt-guide">ツインテール</a> / <a href="/guides/ponytail-prompt-guide">ポニーテール</a> / <a href="/guides/braid-prompt-guide">三つ編み</a> / <a href="/guides/bangs-prompt-guide">前髪</a> / <a href="/guides/male-hairstyle-prompt-guide">男性の髪型</a> / <a href="/guides/short-hair-prompt-guide">ショートヘア</a>
 
+自分の写真で髪型を試すときは、タグの列ではなく文で書きます。手順は [ChatGPTの髪型プロンプト](/guides/chatgpt-hairstyle-prompt-guide) です。このページの英語タグは、Stable Diffusion と NovelAI の書き方です。
+
 ツインテールの種類と書き方は<a href="/guides/twintail-prompt-guide">ツインテールのプロンプト</a>で詳しく解説
 
 詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
@@ -1300,6 +1304,10 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
       },
     ],
     faq: [
+      {
+        q: '髪型プロンプトは ChatGPT でも使えますか？',
+        a: '2026年12月時点で、ChatGPT は画像の生成と編集ができます。仕様は変わることがあります。自分の写真で髪型を試す手順は [ChatGPTの髪型プロンプト](/guides/chatgpt-hairstyle-prompt-guide) です。このページの英語タグは Stable Diffusion と NovelAI の書き方です。ChatGPT や Gemini では、タグの列ではなく文で書いてください。',
+      },
       {
         q: '髪型が指定と違うものが出てきます',
         a: '髪型キーワードの位置をプロンプトの前方に移動し、(keyword:1.2-1.3) で重み付けしてください。それでも安定しない場合は、ネガティブに意図しない髪型を明示します（例: ロングが欲しいのにショートが出る場合は「short hair」をネガティブに追加）。モデルによっても得意な髪型が異なるため、2-3 モデルで試すのも有効です。',
@@ -6054,7 +6062,7 @@ export default async function GuidePage({ params }: Props) {
         <Breadcrumbs
           items={[
             { name: 'ガイド', href: '/guides' },
-            { name: guide.title.split('—')[0].trim(), href: `/guides/${guide.slug}` },
+            { name: (guide.headline ?? guide.title).split('—')[0].trim(), href: `/guides/${guide.slug}` },
           ]}
         />
       </div>
@@ -6091,7 +6099,7 @@ export default async function GuidePage({ params }: Props) {
           <article className="flex-1 min-w-0 max-w-3xl">
             <header className="mb-8">
               <h1 className="text-3xl font-bold text-gray-900 mb-4">
-                {guide.title}
+                {guide.headline ?? guide.title}
               </h1>
               <p className="text-gray-600 leading-relaxed">
                 {guide.description}

@@ -14,6 +14,31 @@ export const SEO_BATCH_19_GUIDE_CONTENT: Record<string, GuideArticle> = {
   "wedding-prompt-guide": {
     sections: [
       {
+        title: 'ウェディングドレスは英語で？',
+        content: `「ウェディングドレス 英語」「ウェディングドレス プロンプト」「ウェディングドレス ベール 英語」で先に欲しいのは、日本語と英語の対応です。形と丈の書き分けは、次の節です。小物の置き方、和装、新郎、二人の場面は、そのあとの節に残します。ここでは、名前を一つに決める表だけです。
+
+2026年12月時点の確認です。タグ一覧で名前があったものを「タグあり」と書きました。wiki の本文は、この時点では読めていません。モデルによって効き方が違います。仕様は変わることがあります。「自然な英語」は、公式タグとしては断定しません。
+
+| 日本語 | 書き方 | 2026年12月の確認 |
+|---|---|---|
+| ウェディングドレス | \`wedding dress\` | タグあり |
+| ベール | \`bridal veil\` | タグあり。置き方はうしろの節 |
+| ブーケ | \`bouquet\` | タグあり。手に持つときは \`holding bouquet\` もタグ |
+| ティアラ | \`tiara\` | タグあり |
+| ロンググローブ | \`elbow gloves\` | タグあり。花嫁の長い手袋は \`bridal gauntlets\` もタグ |
+| 花嫁 | \`bride\` | タグあり。人数は \`1 adult woman, adult\` を残す |
+| タキシード | \`tuxedo\` | タグあり。部品の全体は [スーツのプロンプト](/guides/suit-prompt-guide) |
+| 白無垢 | \`shiromuku\` | タグあり。white wedding kimono は自然な英語 |
+| 色打掛 | \`uchikake\` | タグあり。色は red を一つ。種類の全体は [着物プロンプト](/guides/kimono-prompt-guide) |
+| 引き裾 | long train | 自然な英語。\`train\` 単体は使わない |
+
+\`train\` は、2026年12月時点でタグ名としてはあります。ドレスの引き裾に使うと、乗り物の列車が出ることがあります。引き裾は long train を自然な英語で、床に続く布として書きます。\`dress train\` も自然な英語です。同名のタグは、この時点の一覧にはありませんでした。
+
+手首までの白い手袋は、うしろの節の white gloves です。自然な英語で、\`elbow gloves\` とは別の枚にします。花の種類は [花のプロンプト](/guides/flower-prompt-guide)、式以外のドレスは [ドレスプロンプト](/guides/dress-prompt-guide)、二人の並びの全体は [二人構図のプロンプト](/guides/two-person-composition-prompt-guide) です。このページは、式の服の名前です。
+
+このページのドレスは、肩から裾まで布がある長い丈です。肩を布で覆わない形、背中を大きく開けた形、裾の深い切れ込み、膝上の短い丈は使いません。`,
+      },
+      {
         title: '式の衣装は種類を一つ',
         content: `「ウェディングドレス プロンプト」「白無垢 プロンプト」「タキシード プロンプト」「結婚式 プロンプト」で探しているのは、式の衣装の形と、頭に載せる布と、花束と、式場です。検索では、ドレスの広がり方、ベール、ティアラ、ブーケ、手袋、引き裾、色を変えたドレス、白無垢、色打掛、角隠し、綿帽子、新郎の礼服、チャペル、庭、神社が一緒に出ます。
 
@@ -28,7 +53,7 @@ export const SEO_BATCH_19_GUIDE_CONTENT: Record<string, GuideArticle> = {
 一枚につき、衣装を一つ、場所を一つ、小物を二つまでです。ウェディングドレスと白無垢を同じ強さにすると、袖が着物で裾がドレスになります。比較は、光と立ち位置を固定して、衣装の名詞だけを差し替えます。`,
       },
       {
-        title: 'ウェディングドレスの形',
+        title: 'ドレスの形と丈（Aライン・マーメイド・プリンセス）',
         content: `ドレスは、腰から下の広がりと、袖と、首元を先に決めます。色を先に強くすると、白い面だけが残って、袖の長さが平均になります。形が三枚同じに見えてから、レースか色を一つ足してください。
 
 ここに載せる形は、肩から裾まで布が続く長いドレスです。肩を出した形、背中側が大きく開いた形、裾を深く割った形、膝より上で終わる丈は、このページでは使いません。
@@ -41,6 +66,7 @@ export const SEO_BATCH_19_GUIDE_CONTENT: Record<string, GuideArticle> = {
 | エンパイア | empire-waist wedding dress | 自然な英語。胸の下で切り替える |
 | 長袖のレース | long-sleeve lace wedding dress | 自然な英語。袖は手首まで |
 | 高い首元 | high neckline wedding dress | 自然な英語。首の付け根まで布がある |
+| 床までの丈 | floor-length | 自然な英語。裾が床に届く。膝上にはしない |
 
 マーメイドは裾の形の名前です。海の作品や、人魚のキャラクターの名前は書きません。プリンセスは、スカートの量が多い形の呼び方としてだけ使います。年齢を下げる語は入れません。
 
@@ -76,7 +102,99 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 extra people, kimono, short dress, text
 \`\`\`
 
-Aラインがボールガウンに寄るときは、スカートの量の語を外し、腰から裾への一本の広がりだけを残します。逆に布が足りないときは、ball gown を一つだけ足して、A-line は消します。二つの形の名前を残した枚は、どちらにも見えないスカートになります。その枚は保存せず、形が一つの起点へ戻してください。`,
+Aラインがボールガウンに寄るときは、スカートの量の語を外し、腰から裾への一本の広がりだけを残します。逆に布が足りないときは、ball gown を一つだけ足して、A-line は消します。二つの形の名前を残した枚は、どちらにも見えないスカートになります。その枚は保存せず、形が一つの起点へ戻してください。
+
+形の名前は、自然な英語です。2026年12月時点で、A-line や mermaid や ball gown を公式タグとしては断定しません。丈は floor-length を一つ足すか、long skirt を残すか、です。両方を強くしても、袖は伸びません。袖は long sleeves を残します。
+
+**Aライン。チャペルで立つ**
+
+場所はチャペルを一つ。歩く枚は、うしろの場面の節です。この枚は、立った全身で形を見ます。
+
+\`\`\`
+1 adult woman, adult, white A-line wedding dress, long sleeves,
+high neckline, floor-length, long skirt,
+standing, chapel, full body, soft daylight, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, kimono, short dress, text
+\`\`\`
+
+**マーメイド。庭**
+
+膝のあたりまで沿って、裾で広がる形です。裾の割れは書きません。海の作品や、人魚の名前も書きません。
+
+\`\`\`
+1 adult woman, adult, white mermaid wedding dress, long sleeves,
+high neckline, floor-length,
+standing, garden, full body, soft daylight, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, kimono, short dress, text
+\`\`\`
+
+**長袖のレースと、頭のうしろのベール**
+
+レースは袖だけです。ベールは頭のうしろです。顔の前には重ねません。
+
+\`\`\`
+1 adult woman, adult, black hair, white wedding dress, long sleeves,
+lace on the sleeves, high neckline, floor-length,
+bridal veil behind the head,
+standing, full body, soft daylight, simple background, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, veil over face, short dress, text
+\`\`\`
+
+**新郎新婦。チャペルで並ぶ**
+
+二人は \`2 adults\` です。歩く通路の枚とは別のファイルにして、今日は立った全身だけにします。並びの全体は [二人構図のプロンプト](/guides/two-person-composition-prompt-guide) です。
+
+\`\`\`
+2 adults, 1 adult woman, adult, white wedding dress, long sleeves,
+high neckline, floor-length, bridal veil,
+1 adult man, adult, black tuxedo, bow tie,
+standing side by side, chapel, full body, soft daylight, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, kimono, short dress, text
+\`\`\`
+
+**文章。成人の二人**
+
+ChatGPT や Gemini では、タグの列ではなく文にします。成人であること、肩から裾まで布があること、を同じ文に残します。2026年12月時点の頼み方です。仕様は変わることがあります。
+
+\`\`\`
+Draw 2 adults standing side by side in a chapel.
+1 adult woman wears a white floor-length wedding dress with long sleeves and a high neckline, and a veil behind her head.
+1 adult man wears a black tuxedo and a bow tie.
+Full bodies are visible. Soft daylight. No text.
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, short dress, text
+\`\`\`
+
+文章で通った形は、表の一行へ戻します。Aラインとマーメイドを両方残した翻訳は、保存しません。`,
       },
       {
         title: 'ベール、ティアラ、花束',
@@ -88,7 +206,7 @@ Aラインがボールガウンに寄るときは、スカートの量の語を�
 |---|---|---|
 | ベール | \`bridal veil\` | 顔を全部覆う指定 |
 | ティアラ | \`tiara\` | 帽子 |
-| 花束 | holding bouquet | 自然な英語。両手で別の物を持たない |
+| 花束 | \`holding bouquet\` | タグあり（2026年12月）。両手で別の物を持たない |
 | 手袋 | white gloves | 自然な英語。手首まで。花束とは別の枚 |
 | 引き裾 | dress train | 自然な英語。うしろの床に一枚 |
 
@@ -180,7 +298,7 @@ extra people, short dress, white dress, text
         title: '白無垢と色打掛',
         content: `和装の式は、白い礼服か、色のある打ち掛けかを一つにします。両方を同じ強さにすると、袖が白で裾が赤の、どちらでもない着物になります。
 
-白無垢は、自然な英語で white wedding kimono と書きます。shiromuku も自然な英語です。公式タグとしては断定しません。綿帽子は、白い帽子の形のかぶり物で、白無垢と挙式の組み合わせで書かれやすいです。wataboshi と自然な英語で一つ足します。角隠しは、額と髪を覆う白い布です。白無垢だけでなく、色打掛とも一緒に書ける場合があります。tsunokakushi と自然な英語です。綿帽子と角隠しを同じ枚に強くすると、頭に布が二枚重なります。かぶり物は一つです。
+白無垢は、\`shiromuku\` と書きます。2026年12月時点のタグ一覧にあります。white wedding kimono は自然な英語です。\`uchikake\` も、同じ時点のタグ一覧にあります。wiki の本文は、この時点では読めていません。綿帽子は、白い帽子の形のかぶり物で、白無垢と挙式の組み合わせで書かれやすいです。wataboshi と自然な英語で一つ足します。角隠しは、額と髪を覆う白い布です。白無垢だけでなく、色打掛とも一緒に書ける場合があります。tsunokakushi と自然な英語です。綿帽子と角隠しを同じ枚に強くすると、頭に布が二枚重なります。かぶり物は一つです。
 
 色打掛は、色のある打ち掛けです。赤を一つ、柄は鶴か花の一方だけにします。白無垢の上に重ねる指定と、色打掛だけの指定は、ファイルを分けます。重ねる枚では、白を下、赤を上、と順番を書き、柄は上の布だけです。
 
@@ -268,7 +386,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 extra people, tuxedo, wedding dress, text, logo
 \`\`\`
 
-蝶ネクタイが長いネクタイに戻るときは、仕事用の suit と necktie が残っています。仕事のスーツの部品はスーツのページです。このページでは bow tie をシャツの直後に置き、necktie はネガティブへ移します。モーニングの裾が普通のジャケットの長さに戻るときは、morning coat を人数の直後へ移し、tuxedo を消します。二つの礼服の名前が同じ行にある枚は、比較に使えません。
+蝶ネクタイが長いネクタイに戻るときは、仕事用の suit と necktie が残っています。仕事のスーツの部品は [スーツのプロンプト](/guides/suit-prompt-guide) です。このページでは bow tie をシャツの直後に置き、necktie はネガティブへ移します。モーニングの裾が普通のジャケットの長さに戻るときは、morning coat を人数の直後へ移し、tuxedo を消します。二つの礼服の名前が同じ行にある枚は、比較に使えません。
 
 父親の礼服としてモーニングを書くときも、人数は \`1 adult man\` です。新郎のタキシードと同じ画面に、もう一人のモーニングを足すと、礼服が平均になります。並びの枚は、次の節で二人だけにします。三人目は書きません。`,
       },
@@ -416,6 +534,10 @@ extra people, text, logo
       {
         q: 'ベールが髪と溶けます',
         a: '髪を黒に固定し、ベールは頭のうしろだけにします。白い髪の語と、顔を覆う指定を正向から消してください。ティアラとベールを同じ日に足さないでください。',
+      },
+      {
+        q: 'ウェディングドレスは英語で何と書けばいいですか？',
+        a: 'wedding dress です。2026年12月時点のタグ一覧にあります。ベールは bridal veil、花束は bouquet、手に持つときは holding bouquet、ティアラは tiara、タキシードは tuxedo、花嫁は bride、白無垢は shiromuku、色打掛は uchikake です。引き裾を train とだけ書くと、乗り物の列車になることがあります。引き裾は long train を自然な英語で書いてください。',
       },
     ],
   },
