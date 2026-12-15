@@ -683,15 +683,93 @@ long hair, grey hair, blonde hair, extra people
 
 重みは目安です。\`(short hair:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(short hair:1.2\\)\` と書きます。NovelAI の強調は \`{short hair}\` と \`[short hair]\` で、この丸括弧とは別です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。縦長を文末の \`--ar\` で足せるツールがあります。使えるかは、そのツールの公式ドキュメントを確認してください。
 
-\`short\` だけだと、服の丈まで短くなることがあります。髪まで書いて \`short hair\` にしてください。\`short hair\` は短い語として使われることがあります。公式タグとしては断定しません。種類の名前は、この長さが三枚同じになってから一つです。
+\`short\` だけだと、服の丈まで短くなることがあります。髪まで書いて \`short hair\` にしてください。\`short hair\`、\`bob cut\`、\`pixie cut\`、\`very short hair\` は、2026年12月時点のタグ一覧にあります。それ以外の種類名は、自然な英語です。種類の名前は、この長さが三枚同じになってから一つです。
 
 基準の一枚は、\`short hair\` と黒い髪と白い服だけにして残します。種類の名前を足したあとに長さが戻らなくなったら、この一枚へ戻ってから種類を一つずつ試します。基準が無いと、ピクシーが短いのか、負向のロングが効いたのかが分かりません。`,
+      },
+      {
+        title: '丸みショートのプロンプト',
+        content: `「丸みショート aiプロンプト」「丸みショート」「丸みショート 前髪あり」で欲しいのは、後頭部が丸く、襟足が短い髪です。ショートボブとは、裾の位置が違います。英語のタグで短い髪の全体を組むのは、このページのうしろの節です。自分の写真で試す文は、文のまま [ChatGPTの髪型プロンプト](/guides/chatgpt-hairstyle-prompt-guide) へ続きます。
+
+丸みショートの英語は、rounded short hair、soft rounded silhouette、volume at the back of the head です。いずれも自然な英語です。公式タグとしては断定しません。\`short hair\` は、2026年12月時点のタグ一覧にあります。モデルによって効き方が違います。
+
+| | 丸みショート | ショートボブ |
+|---|---|---|
+| 長さの基準 | 耳のまわりから、あごの上 | あごの線で裾が揃う |
+| シルエット | 後頭部に丸い量 | 裾の線が横に揃う |
+| 襟足 | 短く、丸く収まる | あごの高さまで残ることが多い |
+
+キノコの絵が出る語は使いません。後頭部の丸さは、上の自然な英語で一つだけ書きます。
+
+**前髪あり。丸い後頭部**
+
+\`\`\`
+1 adult woman, adult, short hair, black hair, blunt bangs, adult face,
+rounded short hair, soft rounded silhouette, volume at the back of the head,
+white blouse, cardigan, portrait, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+long hair, very long hair, medium hair, ponytail
+\`\`\`
+
+**前髪なし。額と襟足が見える**
+
+\`\`\`
+1 adult woman, adult, short hair, black hair, forehead, adult face,
+rounded short hair, soft rounded silhouette, volume at the back of the head,
+white blouse, cardigan, portrait, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+long hair, very long hair, medium hair, bangs, ponytail
+\`\`\`
+
+\`forehead\` と bangs を同じ強さにすると、前髪が半分だけ残ります。前髪なしの日は、bangs を正向から消し、負向に残します。
+
+**自分の写真。髪だけ丸みショート**
+
+この文は、成人の自分の写真だけに使います。顔は変えません。手順の全体は [ChatGPTの髪型プロンプト](/guides/chatgpt-hairstyle-prompt-guide) です。
+
+\`\`\`
+この写真は、成人の自分の写真です。
+顔、肌の色、表情、服、背景、カメラの角度は変えない。
+髪型だけを丸みショートにする。後頭部に丸い量を残し、襟足は短く丸く収める。
+長さの目安は、耳のまわりからあごの上。もう一人は足さない。文字は入れない。
+\`\`\`
+
+### ショートボブのプロンプト
+
+ショートボブは、裾があごの線です。丸みショートの後頭部の量は、この形では強くしません。前髪のないボブは、うしろの「成人の女性の短髪」に既にあります。ここには、前髪のある一枚だけを足します。\`bob cut\` は、2026年12月時点のタグ一覧にあります。
+
+\`\`\`
+1 adult woman, adult, bob cut, short hair, black hair, blunt bangs, adult face,
+white blouse, long skirt, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+long hair, very long hair, ponytail, wavy hair
+\`\`\`
+
+ボブが肩まで伸びるときは、\`long hair\` を消して、\`bob cut\` を人数の直後へ移します。丸みショートとショートボブを同じ強さにすると、襟足の長さが平均になります。今日の形は一つです。`,
       },
       {
         title: '種類の一覧',
         content: `種類は一つです。ピクシーとボブとウルフを同じ強さにすると、襟足の長さが平均になります。今日の輪郭を、耳が出るか、顎の線で揃うか、襟足が少し残るか、で決めてください。
 
-\`bob cut\` は短い語として使われることがあります。\`very short hair\` も短い語として使われることがあります。公式タグとしては断定しません。pixie cut、buzz cut、crew cut、wolf cut、layered short hair、short ponytail は自然な英語です。公式タグとしては断定しません。wolf cut は、狼の耳が付くことがあります。耳が要らない日は、この語を外して layered short hair に戻します。
+\`bob cut\`、\`pixie cut\`、\`very short hair\` は、2026年12月時点のタグ一覧にあります。buzz cut、crew cut、wolf cut、layered short hair、short ponytail は自然な英語です。公式タグとしては断定しません。wolf cut は、狼の耳が付くことがあります。耳が要らない日は、この語を外して layered short hair に戻します。
 
 男性の刈り込みも、自然な英語から入ります。buzz cut はさらに短い刈り込み、crew cut はそれより少し残す刈り込み、として使われることがあります。効くとは断定しません。サイドだけを短くする書き方は、次の節で男性のファイルに分けます。
 
@@ -699,8 +777,8 @@ long hair, grey hair, blonde hair, extra people
 |---|---|---|
 | ショート | \`short hair\` | 最初の一手。種類の前に置く |
 | さらに短い | \`very short hair\` | ロングと同時に強くしない |
-| ボブ | \`bob cut\` | 短い語として使われることがある |
-| ピクシー | pixie cut | 自然な英語。耳が出やすい |
+| ボブ | \`bob cut\` | タグあり（2026年12月） |
+| ピクシー | \`pixie cut\` | タグあり（2026年12月）。耳が出やすい |
 | レイヤー | layered short hair | 自然な英語。一つ |
 | 短い結び | short ponytail | 自然な英語。結びが小さいお団子になりやすい |
 | ウルフ | wolf cut | 自然な英語。動物の耳が出たら外す |
@@ -932,7 +1010,7 @@ long hair, ponytail, wavy hair, extra people
     faq: [
       {
         q: 'ショートヘアの種類はどう書き分けますか',
-        a: 'short hair を先に一つ置き、種類は pixie cut、bob cut、layered short hair、wolf cut のどれか一つです。bob cut と very short hair は短い語として使われることがあります。それ以外の長い句は自然な英語で、公式タグとしては断定しません。',
+        a: 'short hair を先に一つ置き、種類は pixie cut、bob cut、layered short hair、wolf cut のどれか一つです。short hair、bob cut、pixie cut、very short hair は、2026年12月時点のタグ一覧にあります。layered short hair と wolf cut は自然な英語で、公式タグとしては断定しません。',
       },
       {
         q: '男性のショートはどう書きますか',
@@ -949,6 +1027,10 @@ long hair, ponytail, wavy hair, extra people
       {
         q: '耳と首が出ません',
         a: '前髪を一つ減らし、顔の寄りを upper body に戻します。ピクシーの日は ears visible を自然な英語で一つ足すことがあります。効くとは断定しません。体の別の部位を強くする語は足しません。',
+      },
+      {
+        q: '丸みショートは英語で何と書けばいいですか？',
+        a: '公式タグとしては断定しません。rounded short hair、soft rounded silhouette、volume at the back of the head を、自然な英語で一つずつ書きます。長さの土台は short hair です。short hair は、2026年12月時点のタグ一覧にあります。ショートボブは bob cut で、裾があごの線です。両方を同じ強さにはしません。',
       },
     ],
   },

@@ -683,6 +683,37 @@ jewelry, necklace, pendant, choker, text, logo
         title: '金髪は色を髪に結びつける',
         content: `「金髪 プロンプト」「プロンプト 金髪」「stable diffusion 金髪」で探しているのは、金色を髪だけに残す書き方です。検索では、プラチナ、アッシュ、ハニー、明るい金、暗い金、が一緒に出ます。欲しいのは、髪の色です。服や背景まで黄色く染めた結果ではありません。
 
+### 金髪は英語で？— blonde hair
+
+「金髪 プロンプト」で先に書く英語は、\`blonde hair\` です。2026年12月時点のタグ一覧にあります。色味の長い句は、次の「色味の一覧」です。この小さな表は、検索で先に欲しい四行だけです。同じ行を、次の表から削ってはいません。
+
+| 日本語 | 書き方 | 2026年12月の確認 |
+|---|---|---|
+| 金髪 | \`blonde hair\` | タグあり。人数の直後 |
+| プラチナブロンド | platinum blonde hair | 自然な英語。同名タグは非推奨 |
+| ブロンドの男性 | \`1 adult man, adult, blonde hair\` | \`blonde hair\` はタグ。人数は成人の男性 |
+| 暗めの金 | dark blonde hair | 自然な英語。同名のタグは使われている投稿を確認できない |
+
+\`platinum blonde hair\` は、正向には置きません。プラチナの日は、次の表の platinum blonde hair を自然な英語で一つ、地の \`blonde hair\` とは同じ強さに残しません。男性の暗い金の見本は、うしろの節に既にあります。今日足すのは、地の金を一つだけ強くする枚です。
+
+**重み。地は blonde hair だけ**
+
+Stable Diffusion では、丸括弧で 1.2 を一つ。NovelAI の強調は \`{blonde hair}\` で、この丸括弧とは同時に書きません。モデルによって効き方が違います。
+
+\`\`\`
+1 adult woman, adult, (blonde hair:1.2), long hair, adult face,
+white blouse, cardigan, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yellow hair, orange hair, white hair
+\`\`\`
+
+服まで金色になるときは、重みを上げる前に、\`blonde\` が hair から離れていないかを見ます。離れていたら、\`blonde hair\` に戻して、括弧は外します。
+
 このページは、金髪の色味を担当します。黒も赤も含む色の全体は [髪色プロンプト](/guides/hair-color-prompt-guide) です。役割は一行で分けます。髪色のページは全色と、メッシュやインナーカラーの深さ、このページは金の範囲です。黒の濃さと光は [黒髪のプロンプト](/guides/black-hair-prompt-guide) です。金と黒は、地の色が違う兄弟のページです。
 
 人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服は白いブラウス、カーディガン、長いスカート、シャツ、長いズボンのように、閉じて丈のある無地です。実在の人物と、作者名は書きません。
@@ -697,7 +728,7 @@ jewelry, necklace, pendant, choker, text, logo
         title: '色味の一覧',
         content: `色味は、地の金が決まってから一つだけ足します。隣の色は負向に回すと、寄りが減ることがあります。効きはモデルで違います。
 
-\`blonde hair\` は、短い語として使われることがあります。公式タグとしては断定しません。それより長い句は、自然な英語です。
+\`blonde hair\` は、2026年12月時点のタグ一覧にあります。プラチナやアッシュなど、それより長い句は自然な英語です。\`platinum blonde hair\` というタグ名は、同じ時点で非推奨です。正向には使いません。
 
 | 色味 | 書き方 | 寄りやすい方向 |
 |---|---|---|
@@ -964,6 +995,10 @@ yellow hair, orange hair, white hair, extra people
       {
         q: '逆光で輪郭が真っ白になります',
         a: 'rim light と backlight は一方だけです。飛びすぎるときは soft daylight に戻し、白髪の語が正向に残っていないかを確認してください。',
+      },
+      {
+        q: '金髪は英語のプロンプトで何と書きますか？',
+        a: 'blonde hair を人数の直後に書きます。2026年12月時点のタグ一覧にあります。プラチナブロンドや暗めの金の長い句は自然な英語です。platinum blonde hair というタグ名は非推奨なので、正向には使いません。色味の行は、上の一覧から一つだけ足してください。',
       },
     ],
   },
