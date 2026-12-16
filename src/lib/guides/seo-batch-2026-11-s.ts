@@ -296,8 +296,10 @@ text, label, merged bodies, extra person
   'robe-cape-prompt-guide': {
     sections: [
       {
-        title: 'マント、ケープ、クローク、ローブ、ポンチョ',
-        content: `「マントは英語で？」への答えは一つではありません。短い肩掛けは \`cape\`、体を包む長い外套は \`cloak\` です。「マント プロンプト」「ローブ プロンプト」では、その名前を先に置きます。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、服の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
+        title: 'マントは英語で？— cape・cloak・mantle',
+        content: `マントは、英語のプロンプトでは一つに決まりません。短い肩掛けは \`cape\`、体を包む長い外套は \`cloak\` です。\`mantle\` は古風な英語で、格式や比喩にも使われます。2026年12月時点の Danbooru では、mantle は廃止された曖昧タグです。画像のタグには使いません。文章で古風に言うときだけ、自然な英語として残します。日本語のマントは、フランス語の manteau に由来します。
+
+「マント プロンプト」「ローブ プロンプト」では、使う名前を先に一つ置きます。名前を混ぜると、袖のある服と、袖の無い布が平均になります。このページは、その名前の差です。職業の入口は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、板金は [鎧・騎士のプロンプト](/guides/armor-knight-prompt-guide)、現代の長い外着は [コートのプロンプト](/guides/coat-prompt-guide)、スウェットのフードは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、服の入口は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
 
 人は成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。ローブもマントも、裾は長く、胴と腕と脚を布か鎧で覆います。作品名、作者名、実在の人物名は書きません。
 
@@ -305,11 +307,12 @@ text, label, merged bodies, extra person
 
 | 日本語 | 英語 | 形の目安 |
 |---|---|---|
-| ケープ | \`cape\` | 肩から背中へ短い布。袖は無い |
-| クローク | \`cloak\` | 体を大きく包む長い外套 |
+| ケープ | \`cape\` | タグ。肩から背中へ短い布。袖は無い |
+| クローク | \`cloak\` | タグ。体を包む長い外套。前も覆える |
+| マントル | mantle | 自然な英語・古風。画像タグとしては使わない |
 | マント | \`cape\` か \`cloak\` | 短いなら cape、長いなら cloak |
-| ローブ | \`robe\` | 袖があり、胴から裾まで続く一枚 |
-| ポンチョ | poncho | 頭から被る一枚布。袖は無い。自然な英語 |
+| ローブ | \`robe\` | タグ。袖があり、胴から裾まで続く一枚 |
+| ポンチョ | \`poncho\` | タグ。頭から被る一枚布。袖は無い |
 
 \`robe\` だけだと、部屋着から魔法使いの服まで幅があります。魔法使いの形が欲しいときは \`wizard robe\` を人数の直後に置きます。\`wizard robe\` も、公式タグとしては断定しません。現代のコートに戻るときは、\`coat\` が残っていないかを先に検索します。
 
@@ -334,7 +337,51 @@ standing, full body, simple background
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 dress, coat
-\`\`\``,
+\`\`\`
+
+**短いケープ。成人の男性**
+
+背中だけを覆う短い布です。タグは \`cape\` です。short cape は自然な英語です。作品の英雄の名前は書きません。下は閉じたチュニックと長いズボンです。
+
+\`\`\`
+1 adult man, adult, cape, short cape,
+closed tunic, long trousers, boots,
+standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+cloak, robe, dress, text
+\`\`\`
+
+**長いフード付きクローク。旅人**
+
+\`hooded cloak\` は、2026年12月時点で、フードの付いたクロークのタグです。顔を見せる日はフードを下ろします。
+
+\`\`\`
+1 adult woman, adult, hooded cloak, hood down,
+white blouse, long skirt, brown boots, satchel,
+standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+cape, dress, coat, text
+\`\`\`
+
+**自然文。短いケープと長いクロークを混ぜない**
+
+\`\`\`
+成人の男性が一人。背中だけを覆う短いケープ。袖は無い。
+下は閉じたチュニックと長いズボン、ブーツ。全身、白い背景。
+文字は入れない。長い外套にはしない。
+\`\`\`
+
+`,
       },
       {
         title: 'フードを上げる、下ろす',
@@ -599,6 +646,7 @@ dress, gown, coat
       },
     ],
     faq: [
+      { q: 'マントは英語で何と書けばいいですか？', a: '短い肩掛けは cape、体を包む長い外套は cloak です。どちらも2026年12月時点のタグです。mantle は古風な英語で、同じ時点では画像タグとして使いません。ローブは袖のある robe です。一つだけ選んでください。' },
       { q: 'マントとローブは同じタグですか', a: '同じにはしません。ローブは袖のある一枚の服、マントは肩から掛かる布です。短い布は cape、長い外套は cloak、と分けて書いてください。同時に強くすると、袖の有無が平均になります。' },
       { q: 'フードを被ると顔が消えました', a: '顔を見せる枚は hood down にします。被ったまま目が要るときは、胸から上にして face visible を自然な英語で一つ足します。効かなければ hood down に戻してください。' },
       { q: '白いローブと黒いローブを一枚に混ぜてよいですか', a: '混ぜません。色は一枚につき一つです。比べるときは、プロンプトを二つに分けます。' },

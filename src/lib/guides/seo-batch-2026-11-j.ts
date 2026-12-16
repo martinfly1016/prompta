@@ -966,7 +966,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, letters, text
         title: "コートは種類を一つに決める",
         content: `「コート プロンプト」「ロングコート プロンプト」で探しているのは、コートの種類と、前の開閉と、肩に掛ける着方と、風です。検索では、ロング、ファー、ダッフル、肩掛け、モッズ、ダウン、フード、閉じたコートが一緒に出ます。トレンチ、ピーコート、細身の長いコートも、同じ依頼の中に入ります。
 
-雨の日にスーツの上へ羽織る書き方は [スーツのプロンプト](/guides/suit-prompt-guide) です。このページは、大人の外着としてのコートを担当します。裏毛のパーカーは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、雪の降り方や積もり方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、ファンタジーのマントとローブは [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide) です。職業の衣装の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。役割は一行で分けます。マントのページは布の形、職業のページは騎士や魔法使いの全体、このページは現代のコートです。服の全体は [服装プロンプト一覧](/guides/clothing-prompt-guide)、コートを含まない普段着は [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。コートと一緒に履くブーツや冬の靴の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。このページは、コートの形を担当します。
+雨の日にスーツの上へ羽織る書き方は [スーツのプロンプト](/guides/suit-prompt-guide) です。このページは、大人の外着としてのコートを担当します。裏毛のパーカーは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、雪の降り方や積もり方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、ファンタジーのマントとローブは [マントのプロンプト](/guides/robe-cape-prompt-guide) です。職業の衣装の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) です。役割は一行で分けます。マントのページは布の形、職業のページは騎士や魔法使いの全体、このページは現代のコートです。服の全体は [服装プロンプト一覧](/guides/clothing-prompt-guide)、コートを含まない普段着は [私服・カジュアルのプロンプト](/guides/casual-outfit-prompt-guide) です。コートと一緒に履くブーツや冬の靴の種類は [靴のプロンプト](/guides/shoes-prompt-guide) です。このページは、コートの形を担当します。
 
 人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。コートの下は、タートルネック、セーター、シャツ、スラックス、ロングスカート、ブーツのように、閉じた服で手足を覆います。コートだけの平置きには人数を書きません。実在の人物、作品名、胸の印は書きません。
 
@@ -977,22 +977,49 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, letters, text
 一枚につき、種類を一つ、前の状態を一つ、下に着る服を一つです。トレンチとダッフルとダウンを同じ強さにすると、前の金具が平均になります。比較は、色とポーズを固定して、種類の名詞だけを差し替えます。`,
       },
       {
-        title: "コートの種類",
-        content: `種類は、丈、前の留め、フード、布の厚みで分けます。色を先に強くすると、ベージュの面だけが残って、ベルトやトグルが消えます。
+        title: "コートは英語で？— coat の種類と着方",
+        content: `コートは、英語のプロンプトでは coat です。種類は、そのあとに一つだけ足します。ロングもダッフルもファーも、全部 coat の仲間です。名前を三つ同じ強さにすると、前の金具が平均になります。
+
+2026年12月時点のタグで確認できたものと、自然な英語を、同じ表に置きます。モデルによって効き方が違います。
 
 | 種類 | 書き方 | 手がかり |
 |---|---|---|
-| ロング | \`long coat\` | 膝より下。前は閉じた見本から |
-| トレンチ | \`trench coat\` | ベルト。雨の日の布。丈は膝の前後 |
-| ダッフル | \`duffle coat\` | トグルとフード。ウール |
-| ピーコート | \`pea coat\` | 短めのウール。前が二重 |
-| ダウン | \`down coat\` | ふくらんだ区画。パファーは言い換え一つ |
-| モッズ | \`mods coat\` | フード。裾の後ろが分かれることがある |
-| チェスター | \`chester coat\` | 細身で前がまっすぐ。長い |
-| フード付き | \`hooded coat\` | フードは被るか下ろすかを書く |
-| ファーの縁 | faux fur trim | 自然な英語。縁だけ。全身の毛皮にはしない |
+| ロング | \`long coat\` | 膝より下。前は閉じた見本から。タグ |
+| トレンチ | \`trench coat\` | ベルト。雨の日の布。丈は膝の前後。タグ |
+| ダッフル | \`duffle coat\` | トグルとフード。タグは duffel coat |
+| ピーコート | \`pea coat\` | 短め。前が二重。タグは peacoat（一語） |
+| ダウン | \`down coat\` | タグ。ふくらみは puffy coat。ジャケット丈は down jacket |
+| モッズ | \`mods coat\` | 自然な英語。フード。裾の後ろが分かれることがある |
+| チェスター | \`chester coat\` | 自然な英語。細身で前がまっすぐ。長い |
+| フード付き | \`hooded coat\` | タグ。フードは被るか下ろすかを書く |
+| ファーの縁 | \`fur-trimmed coat\` | タグ。縁だけ。faux fur trim は自然な英語 |
+| オーバーコート | \`overcoat\` | タグ。長い外着。チェスターの言い換えは上の行 |
+| 冬コート | \`winter coat\` | タグ。冬の総称。形は別の行で一つ |
+| レインコート | \`raincoat\` | タグ。雨の布。雨の街は弱く |
+| ファーコート | \`fur coat\` | タグ。全体が毛。縁だけは上の行。文章では模造と書く |
+| レザー | \`leather coat\` | タグ。革のコート。銘柄は書かない |
+| パーカ | \`parka\` | タグ。フード付きの重い冬コート。モッズそのものではない |
+| ふくらみ | \`puffy coat\` | タグ。ふくらんだコート。ダウンの行と同時に最大にしない |
 
-ピーコートは腰から太ももの丈、チェスターは細身の長い前、と丈で分けます。両方を同じ強さにすると、ボタンの列が平均になります。ダウンと、ふくらみを強調する puffer coat は同じ方向です。両方を最大にすると、腕が球体になります。ふくらみは down coat を一つにしてください。
+ダッフルのタグは、2026年12月時点で duffel coat です。duffle coat は同じ意味の別綴りで、投稿は付いていません。既存の例は duffle coat のまま残し、タグとして置く日は duffel coat にします。ピーコートのタグは peacoat の一語です。pea coat と分けた綴りは、同じ時点では投稿が付いていません。自然な英語としては pea coat も残します。
+
+\`parka\` の wiki は、フード付きの重い冬のコートです。日本語のパーカー（スウェットのフード）ではない、とも書いてあります。モッズコート（裾の後ろが分かれる型）そのもののタグは、同じ時点ではありません。モッズは mods coat を自然な英語にし、パーカは \`parka\` です。同じ絵には一つです。
+
+\`puffy coat\` は、ふくらんだコートのタグです。\`down coat\` もタグです。\`down jacket\` は、羽で保温したジャケットのタグで、コートより短いことがあります。三つを最大にすると、腕が球体になります。ふくらみは一つです。
+
+着方は、閉じる、開ける、肩に掛ける、手に持つ、腕に掛ける、のどれか一つです。脱いで肌の上に残す書き方は使いません。下は、タートルネックかセーターと、スラックスかロングスカートです。
+
+| 着方 | 書き方 | 2026年12月時点 |
+|---|---|---|
+| 閉じる | \`buttoned coat\` | 自然な英語。wiki は無い |
+| 開ける | \`open coat\` | タグ。下は閉じた服 |
+| 肩に掛ける | \`coat on shoulders\` | タグ。腕はコートの袖に通さない |
+| 手に持つ | \`holding coat\` | タグ。着ていないコートを手に持つ |
+| 腕に掛ける | \`coat over the arm\` | 自然な英語。脱いだコートを腕に掛ける |
+
+種類は、丈、前の留め、フード、布の厚みで分けます。色を先に強くすると、ベージュの面だけが残って、ベルトやトグルが消えます。
+
+ピーコートは短めの丈、チェスターは細身の長い前、と丈で分けます。両方を同じ強さにすると、ボタンの列が平均になります。ダウンと、ふくらみを強調する puffer coat は同じ方向です。puffer coat は、2026年12月時点では投稿が付いていません。ふくらみのタグは puffy coat です。両方を最大にすると、腕が球体になります。ふくらみは down coat か puffy coat の一つにしてください。
 
 **閉じたロングコート**
 
@@ -1022,7 +1049,87 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 trench coat, logo, text
 \`\`\`
 
-ダッフルのトグルがボタンの列に変わるときは、trench coat か pea coat が残っています。種類を一つに戻し、トグルの語を種類の直後へ置きます。ロングコートの裾が膝上で止まるときは、long coat が後ろに落ちています。丈の語を人数の直後へ移してください。`,
+ダッフルのトグルがボタンの列に変わるときは、trench coat か pea coat が残っています。種類を一つに戻し、トグルの語を種類の直後へ置きます。ロングコートの裾が膝上で止まるときは、long coat が後ろに落ちています。丈の語を人数の直後へ移してください。
+
+**ファー付きフード。前は閉じる**
+
+縁の毛はフードのふちだけです。全身の \`fur coat\` は、この枚では負向に置きます。
+
+\`\`\`
+1 adult woman, adult, fur-trimmed coat, hooded coat, hood up, face visible,
+turtleneck, trousers, boots, standing, full body, simple outdoor background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+open coat, fur coat, logo, text
+\`\`\`
+
+**パーカ。モッズとは別ファイル**
+
+\`parka\` は重い冬コートです。スウェットのフードにはしません。
+
+\`\`\`
+1 adult man, adult, parka, hood down,
+sweater, trousers, boots, standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+open coat, hoodie, duffle coat, logo, text
+\`\`\`
+
+**キルティングのダウン。ふくらみは一つ**
+
+\`padded coat\` は、2026年12月時点で、中綿のあるコートのタグです。\`puffy coat\` は同時に強くしません。
+
+\`\`\`
+1 adult woman, adult, padded coat, hood down,
+knit sweater, trousers, boots, standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+open coat, logo, text
+\`\`\`
+
+**レインコート。雨の街は弱く**
+
+\`\`\`
+1 adult man, adult, raincoat, hood up, face visible,
+sweater, trousers, boots, standing, full body, rainy city street
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+open coat, logo, letters, text
+\`\`\`
+
+**成人男性のオーバーコート**
+
+\`overcoat\` はタグです。チェスターの形を足す日は、chester coat を自然な英語で一つだけ足します。混ざったら overcoat だけを残します。
+
+\`\`\`
+1 adult man, adult, overcoat, long coat, dark navy,
+turtleneck, trousers, boots, standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+open coat, logo, text
+\`\`\`
+
+`,
       },
       {
         title: "閉じる、開ける、肩に掛ける",
@@ -1148,7 +1255,19 @@ duffle coat, logo, letters, text
       },
       {
         title: "色、丈、下に着る服",
-        content: `色は、種類が三枚そろってから一つです。紺、黒、キャメル、ベージュ、カーキ、のどれか一つにします。二色を同じ強さにすると、袖と胴が別のコートになります。キャメルは camel と自然な英語です。公式タグとしては断定しません。ベージュのトレンチが背景に溶けるときは、背景を薄い灰色の一色に戻し、コートの色は残します。灰色の背景を柄にすると、裾の線が柄に吸われます。
+        content: `### 素材と色
+
+素材は、種類が決まってから一つです。色も一つです。\`wool\` 単体の wiki は、羊などの毛の素材で、ウールのコートそのものとは限りません。コートには wool coat を自然な英語で足します。\`leather coat\` と \`black coat\` と \`fur-trimmed coat\` は、2026年12月時点のタグです。faux fur と corduroy coat は自然な英語です。実在の毛皮の銘柄と、革の銘柄は書きません。文章では模造の毛、と分けます。
+
+| 素材・色 | 書き方 | 注記 |
+|---|---|---|
+| ウール | \`wool coat\` | 自然な英語。wool 単体は羊の毛のタグ |
+| 革 | \`leather coat\` | タグ |
+| 模造ファー | \`faux fur\` | 自然な英語。縁のタグは fur-trimmed coat |
+| コーデュロイ | \`corduroy coat\` | 自然な英語。タグは無い |
+| 黒 | \`black coat\` | タグ。色は種類の直前に一つ |
+
+色は、種類が三枚そろってから一つです。紺、黒、キャメル、ベージュ、カーキ、のどれか一つにします。二色を同じ強さにすると、袖と胴が別のコートになります。キャメルは camel と自然な英語です。公式タグとしては断定しません。ベージュのトレンチが背景に溶けるときは、背景を薄い灰色の一色に戻し、コートの色は残します。灰色の背景を柄にすると、裾の線が柄に吸われます。
 
 丈は、ロング、膝の前後、腰から太もも、の三つを混ぜません。ロングの見本で裾を短くしたい日は、ファイルをコピーして \`pea coat\` に切り替え、\`long coat\` は消します。同じ文に両方を残すと、裾が膝のところで平均になり、ボタンの位置も平均になります。チェスターの細身は、丈をロングに寄せたうえで、身幅の語は一つだけ弱く足します。身幅を先に強くすると、細身ではなく、大きいコートを着た絵になります。
 
@@ -1234,6 +1353,10 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, text
       },
     ],
     faq: [
+      {
+        q: "コートは英語のプロンプトで何と書けばいいですか？",
+        a: "まず coat です。種類は一つだけ足します。長い外着は long coat か overcoat、トグルのフードは duffel coat、短い二重の前は peacoat、縁の毛は fur-trimmed coat、革は leather coat です。2026年12月時点のタグです。モッズは mods coat、チェスターは chester coat、閉じるは buttoned coat、腕に掛けるのは coat over the arm を、自然な英語で書きます。モデルによって効き方が違います。",
+      },
       {
         q: "パーカーのページとどう分けますか",
         a: "裏毛のフード付きはパーカーのページ、膝より長い外着やトレンチやダッフルやダウンは、このページです。マウンテンパーカーは、スウェットとの違いをパーカーのページで確認してから、丈がコートならこちらへ移します。",
