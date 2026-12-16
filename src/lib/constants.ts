@@ -728,6 +728,14 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 0,
   },
   {
+    slug: 'ai-wallpaper-prompt-guide',
+    title: 'AI壁紙のプロンプト｜スマホ・iPhone・PC【ChatGPT対応コピペ】',
+    headline: 'AI壁紙のプロンプト｜スマホ・iPhone・PCの作り方',
+    description: 'AI壁紙のプロンプトをコピペで。スマホ・iPhoneは縦長9:16、PCは16:9の指定、ロック画面の時計にかからない構図、ミニマル・夜空・風景・和風・季節の作例、ChatGPTで自分の写真を壁紙にする指示文と、文字が入る・ぼやけるときの直し方を解説。',
+    targetKeyword: '壁紙 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'ai-coloring-page-prompt',
     title: 'AI塗り絵プロンプト完全ガイド｜Stable Diffusion・DALL-E で線画ぬりえを無料生成',
     description: 'AI で大人向け・子供向けの塗り絵（ぬりえ）線画を無料生成するプロンプト完全ガイド。花・マンダラ・動物・風景のテンプレート、negative prompt、Stable Diffusion / DALL-E / Midjourney の使い分け、印刷向け解像度設定まで実例つきで解説。',
@@ -862,8 +870,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hair-color-prompt-guide',
-    title: '髪色プロンプト一覧｜グラデーション・2色・メッシュ【コピペOK】',
-    description: '髪色プロンプトの一覧。ベージュ、ミルクティー、アッシュ、グレージュの英語から、グラデーション、2色、メッシュ、インナーカラー、色が目や服に移るときの分け方までコピペで解説。',
+    title: '髪色のプロンプト一覧｜英語・グラデーション・2色【コピペ】',
+    description: '髪色のプロンプト一覧を英語でコピペ。ベージュ・ミルクティー・アッシュ・グレージュ・銀髪の英語、トーンの修飾、グラデーションと2色・ツートン、毛先カラー、色が目や服に移るときの分け方を解説。メッシュとインナーカラーは専用ページへ。',
     targetKeyword: '髪色 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1409,8 +1417,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'coat-prompt-guide',
-    title: 'コートのプロンプト一覧｜ロング・ダッフル・肩掛け【英語】',
-    description: 'コートのプロンプトを、トレンチ、ロング、ダッフル、ピーコート、ダウン、ファーの縁、モッズ、チェスター、フード付き、肩掛けまで種類別に解説。前の開閉、風、冬の組み合わせ、大人の全身の例と、形が混ざるときの直し方つき。',
+    title: 'コートのプロンプト｜英語・ダッフル・ファー・ロング【コピペ】',
+    description: 'コートのプロンプトを英語でコピペ。ロング・トレンチ・ダッフル・ピーコート・ダウン・ファー付き・モッズ・レインコートの書き分け、前を閉める・開ける・肩掛け、色と素材、冬の大人の全身例と、形が混ざるときの直し方を解説。',
     targetKeyword: 'コート プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1598,8 +1606,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'mesh-inner-color-hair-prompt-guide',
-    title: 'インナーカラー・メッシュのプロンプト｜前髪・赤の英語【コピペ】',
-    description: 'インナーカラーとメッシュの英語（colored inner hair / streaked hair）と、前髪メッシュ・赤メッシュ・ピンクのインナーカラーのコピペ例を解説します。',
+    title: 'メッシュ・インナーカラーのプロンプト｜髪・前髪・英語【コピペ】',
+    description: '髪のメッシュとインナーカラーのプロンプトを英語でコピペ。メッシュは streaked hair、インナーカラーは colored inner hair、前髪メッシュ・赤メッシュ・ピンクのインナーカラー、地の色の置き方と、服や目に色が移るときの直し方を解説。',
     targetKeyword: 'メッシュ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1648,8 +1656,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'robe-cape-prompt-guide',
-    title: 'マント・ローブのプロンプト｜英語 cape・cloak【コピペOK】',
-    description: 'マント（cape / cloak）とローブの英語と違いを、短い肩掛けと長い外套、袖のある一枚の服まで解説します。フードと色、下に着る長いスカートやズボンのコピペつき。',
+    title: 'マントのプロンプト｜英語 cape・cloak・ローブの違い【コピペ】',
+    headline: 'マントのプロンプト｜英語 cape・cloak・ローブの違い',
+    description: 'マントのプロンプトを英語でコピペ。マントは英語で cape か cloak、mantle との違い、ローブ・ケープ・ポンチョの書き分け、フードの上げ下ろし、色と留め具、魔法使い・騎士・旅人の大人の全身例と、ドレスに化けるときの直し方を解説。',
     targetKeyword: 'マント プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1778,6 +1787,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   },
   'image-aspect-ratio-916-prompt-guide': {
     tools: ['gemini', 'dall-e', 'midjourney'],
+    categories: ['creative', 'camera', 'anime'],
+  },
+  'ai-wallpaper-prompt-guide': {
+    tools: ['chatgpt', 'gemini', 'stable-diffusion'],
     categories: ['creative', 'camera', 'anime'],
   },
   'height-difference-pair-prompt': {

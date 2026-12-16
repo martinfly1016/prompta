@@ -14,7 +14,24 @@ export const SEO_BATCH_3_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '髪色プロンプトの基本',
-        content: `「髪色 プロンプト」で必要なのは、色の名前を髪に結びつける書き方です。\`blonde\` だけだと服や背景まで黄色くなりやすいので、人物の直後に \`blonde hair\` のように「色名 + hair」を置きます。メッシュとインナーカラーの細かい指定は [インナーカラー・メッシュのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。
+        content: `「髪色 プロンプト」で必要なのは、色の名前を髪に結びつける書き方です。\`blonde\` だけだと服や背景まで黄色くなりやすいので、人物の直後に \`blonde hair\` のように「色名 + hair」を置きます。メッシュとインナーカラーの細かい指定は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。
+
+### 髪色は英語で？
+
+髪色は、英語では hair color と書きます。これは自然な英語です。2026年12月時点で、hair color という一つのタグはありません。プロンプトでは、色の名前に hair を足します。茶髪は \`brown hair\` で、これはタグです。ベージュ、ミルクティー、アッシュ、ブルージュは、次の小さな表です。単色の全一覧は、この次の節にあります。ここには繰り返しません。
+
+| 聞き方 | まず書く英語 | 2026年12月時点 |
+|---|---|---|
+| 髪色 | hair color | 自然な英語。一つのタグはない |
+| 茶髪 | \`brown hair\` | タグ |
+| ベージュ | \`brown hair\` | beige hair は廃止。茶に戻す |
+| ミルクティー | milk tea beige hair | 自然な英語。地は brown hair |
+| アッシュ | ash brown hair | 自然な英語。金なら ash blonde hair |
+| ブルージュ | brown hair with soft blonde tones | 自然な英語。茶と金のあいだ |
+
+銀髪を silver hair と書く例は、このページのうしろに残しています。同じ時点の wiki は、silver hair を廃止し、grey hair か white hair を使うよう案内しています。銀にしたい日は、その案内を先に読んでから、既存の例を借りてください。
+
+メッシュとインナーカラーの英語は、このページの見出しには入れていません。置き方は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。
 
 明るさは色名の前に足します。\`light\`、\`dark\`、\`pale\` です。\`light brown hair\` は明るい茶、\`dark blue hair\` は深い青、\`pale blonde hair\` は薄い金です。色を増やす前に、地の色を一つ決めてください。
 
@@ -108,6 +125,22 @@ navy shirt, portrait, looking at viewer, plain background
 white blouse, upper body, simple background, soft daylight
 \`\`\`
 
+**ミルクティー。地は茶**
+
+ベージュやミルクティーが肌と服へ散るときは、タグの \`brown hair\` を残します。色味の milk tea beige hair は自然な英語で、一つだけ足します。
+
+\`\`\`
+1 adult woman, adult, brown hair, milk tea beige hair, long hair,
+cream knit, long skirt, standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+blonde hair, pink hair
+\`\`\`
+
 ネガティブ（単色の追加例）:
 
 \`\`\`
@@ -186,7 +219,9 @@ blonde hair, yellow hair, elderly, wrinkles
       },
       {
         title: 'メッシュ・インナーカラー・毛先カラー',
-        content: `筋、内側の色、毛先の色は、地の色のうしろに一つだけ足します。メッシュとインナーカラーの細かい指定は [インナーカラー・メッシュのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。置き方の表、前髪だけの筋、男性の筋、色が服へ移るときの分け方は、専用のページにまとめています。この節は入口の一文で止めます。
+        content: `メッシュとインナーカラーの英語・置く順・前髪メッシュの作例は → [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide)。
+
+筋、内側の色、毛先の色は、地の色のうしろに一つだけ足します。メッシュとインナーカラーの細かい指定は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。置き方の表、前髪だけの筋、男性の筋、色が服へ移るときの分け方は、専用のページにまとめています。この節は入口の一文で止めます。
 
 <a href="/guides/mesh-inner-color-hair-prompt-guide" class="text-sky-600 hover:underline">詳しくはメッシュ・インナーカラーのプロンプト</a>
 
@@ -458,6 +493,10 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE}
       },
     ],
     faq: [
+      {
+        q: '髪色は英語のプロンプトでどう書きますか？',
+        a: '色の名前に hair を足します。茶髪は brown hair です。2026年12月時点のタグです。hair color は自然な英語で、一つのタグではありません。ベージュの beige hair は廃止されているので、brown hair に戻します。ミルクティーは milk tea beige hair、アッシュは ash brown hair を自然な英語で一つ足します。メッシュとインナーカラーは専用のページです。',
+      },
       {
         q: '金髪が黄色っぽくなります',
         a: '`blonde hair` を人物の直後に置き、`(blonde hair:1.2)` まで試します。ネガティブに `yellow hair, orange hair` を入れてください。それでも黄ばむときは `platinum blonde hair` に切り替えます。',

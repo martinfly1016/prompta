@@ -16,7 +16,13 @@ export const SEO_BATCH_24_GUIDE_CONTENT: Record<string, GuideArticle> = {
     sections: [
       {
         title: '筋と内側は、置き方が違う',
-        content: `「メッシュ プロンプト」「メッシュヘア プロンプト」「髪 メッシュ プロンプト」「インナーカラー プロンプト」で探しているのは、地の色とは別の色を、筋にするか、内側に隠すか、です。検索では、前髪だけの筋、赤い筋、髪色の筋、服の網目、が同じ語で並びます。欲しいのは髪の色です。布の網目ではありません。
+        content: `### メッシュは英語で？／インナーカラーは英語で？
+
+メッシュは \`streaked hair\` です。インナーカラーは \`colored inner hair\` です。毛先だけは \`colored tips\` です。三つとも、2026年12月時点のタグです。読み方の表は、次の「英語の早見」にあります。ここでは繰り返しません。
+
+服の文脈の「メッシュ」は、布の網目（mesh）です。このページは髪です。
+
+「メッシュ プロンプト」「メッシュヘア プロンプト」「髪 メッシュ プロンプト」「インナーカラー プロンプト」で探しているのは、地の色とは別の色を、筋にするか、内側に隠すか、です。検索では、前髪だけの筋、赤い筋、髪色の筋、服の網目、が同じ語で並びます。欲しいのは髪の色です。布の網目ではありません。
 
 このページは、髪の筋と内側の色を担当します。単色の全体は [髪色プロンプト](/guides/hair-color-prompt-guide) のままです。役割は一行で分けます。髪色のページは黒も金も含む入口、このページは地の色に足す二色目です。黒の濃さは [黒髪のプロンプト](/guides/black-hair-prompt-guide)、金の色味は [金髪のプロンプト](/guides/blonde-hair-prompt-guide) です。
 
@@ -111,7 +117,27 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 pink hair, pink clothes, rainbow hair
 \`\`\`
 
-白い筋が服まで白い面になるときは、地の黒を人数の直後へ戻し、白の服の語が正向に残っていないかを見ます。ピンクの内側が表まで出るときは、\`colored inner hair\` を地の直後に置き、\`pink hair\` は負向へ移します。`,
+白い筋が服まで白い面になるときは、地の黒を人数の直後へ戻し、白の服の語が正向に残っていないかを見ます。ピンクの内側が表まで出るときは、\`colored inner hair\` を地の直後に置き、\`pink hair\` は負向へ移します。
+
+**ピンクのインナーカラー。耳のうしろへ入れる**
+
+内側を見せる角度は、耳のうしろへ髪を入れる、一つです。横からの語は、この枚では足しません。\`hair tucked behind ear\` は自然な英語です。
+
+\`\`\`
+1 adult woman, adult, brown hair, long hair, colored inner hair, pink inner hair,
+hair tucked behind ear, adult face,
+white blouse, upper body, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+pink hair, pink clothes, rainbow hair
+\`\`\`
+
+`,
       },
       {
         title: '地の色を先に置く',
@@ -210,6 +236,23 @@ long hair, very long hair, blonde hair, rainbow hair
 \`\`\`
 
 前髪の筋が後頭部まで広がるときは、アクセントの重みを 1.2 より上げません。上げるのは置き方かアクセントの一方だけです。
+
+**成人男性の前髪メッシュ**
+
+前髪の筋は、成人の男性でも地を先にします。\`blunt bangs\` は、このページでは自然な英語として使います。公式タグとしては断定しません。
+
+\`\`\`
+1 adult man, adult, black hair, short hair, blunt bangs, streaked hair, red streaks, adult face,
+shirt, long trousers, portrait, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+red hair, red clothes, rainbow hair
+\`\`\`
 
 短い髪で筋が見えないときは、色を増やす前に横からの角度を一つ足します。正面の短い髪は、筋が額の影に隠れます。長い髪で内側が見えないときも、同じです。長さのページへ移ってから戻るときは、\`short hair\` か \`long hair\` の一方だけを持ってきて、このページの地の色は残します。両方の長さを残すと、肩のあたりで髪が切れます。
 
@@ -362,6 +405,10 @@ NovelAI は、2026年11月時点の公式ドキュメントでは、画像生成
       },
     ],
     faq: [
+      {
+        q: 'インナーカラーは英語で何と書きますか？',
+        a: 'colored inner hair です。2026年12月時点のタグで、表と内側で色が違う髪です。地の色を先に書き、内側の色をうしろに置きます。見えなければ、hair tucked behind ear を自然な英語で一つ足します。メッシュの筋は streaked hair で、別の置き方です。',
+      },
       {
         q: 'メッシュの英語は何ですか',
         a: '短い語では streaked hair が使われることがあります。細い筋を文で書くなら thin colored streaks in the hair です。地の色を先、筋の色を後に置いてください。公式タグとしては断定しません。ハイライトは highlights と自然な英語で、筋より弱い明るさです。',

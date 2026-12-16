@@ -41,6 +41,7 @@ import { SEO_BATCH_34_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-f'
 import { SEO_BATCH_35_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-g'
 import { SEO_BATCH_39_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-h'
 import { SEO_BATCH_40_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-i'
+import { SEO_BATCH_41_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-j'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
@@ -122,6 +123,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_35_GUIDE_CONTENT,
   ...SEO_BATCH_39_GUIDE_CONTENT,
   ...SEO_BATCH_40_GUIDE_CONTENT,
+  ...SEO_BATCH_41_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -5927,7 +5929,7 @@ Extend the background cleanly above and below, leaving space for captions.
 Do not redesign the product, do not add new objects, no text, no logo changes.
 \`\`\`
 
-\`ChatGPT 画像 縦長\` の用途では、「スマホ壁紙」「Reels 用」「TikTok cover 用」など**出力先を1語足す**だけで、中央寄せや余白設計が安定しやすくなります。`,
+\`ChatGPT 画像 縦長\` の用途では、「スマホ壁紙」「Reels 用」「TikTok cover 用」など**出力先を1語足す**だけで、中央寄せや余白設計が安定しやすくなります。スマホの待ち受けそのものの比率、時計を避ける構図、コピペ例は [AI壁紙のプロンプト](/guides/ai-wallpaper-prompt-guide) です。このページは、横長を縦長へ変える手順です。`,
       },
       {
         title: 'Midjourney・Stable Diffusion向けの考え方｜画像生成 9:16',
