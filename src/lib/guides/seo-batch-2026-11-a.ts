@@ -59,6 +59,54 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, cross-eyed, asymmetrical eyes
 自然文で通った目線は、タグに戻すときに \`looking at viewer\` か \`looking away\` のどちらだったかを残します。文のままイラスト向けのモデルへ貼ると、目線だけが正面に戻ることがあります。Midjourney では重みの括弧を外し、縦の肖像なら文の末尾で縦横を指定します。`,
       },
       {
+        title: 'looking at viewer の意味',
+        content: `カメラ目線の英語は \`looking at viewer\` です。2026年12月時点の Danbooru wiki では、目が開いて、見る人、つまりカメラをまっすぐ見ている状態です。画面の向こうを見ている、と一文で覚えます。
+
+顔の向きや、二人のあいだの目とは別です。同じ強さにすると、目が平均の位置で止まります。
+
+| タグ | 意味 | 使わないとき |
+|---|---|---|
+| \`looking at viewer\` | 開いた目がカメラを見ている | 目を閉じている、目が別の方向 |
+| \`facing viewer\` | 顔はこちらだが、目はカメラを見ていない | 目が開いてカメラを見ている |
+| \`eye contact\` | 二人の人物が、互いの目を見ている | 一人がカメラを見る肖像 |
+
+\`facing viewer\` は、顔がこちらを向いていても、目が閉じていたり、隠れていたり、別の方向を見ていたりするときの顔の向きです。目が開いてカメラを見ている肖像には使いません。\`eye contact\` は、二人のあいだの視線です。一人がカメラを見る意味にはしません。
+
+\`looking at another\` は、誰かが別の人を見ているタグです。\`looking away\` は、カメラから目を外すときの入口ですが、wiki では意味が広すぎる、とされています。方向が決まるなら、下の「目線タグ一覧」の行を一つ使います。この表の行は増やしません。
+
+2026年12月時点の話です。モデルによって効き方が違います。仕様は変わることがあります。手を振りながらこちらを見る日は [手を振るプロンプト](/guides/waving-hand-prompt-guide) です。このページは目です。
+
+**目がカメラを見る**
+
+\`\`\`
+1 adult woman, adult, black hair, white blouse, long skirt,
+upper body, looking at viewer, smile, soft daylight, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+cross-eyed, asymmetrical eyes
+\`\`\`
+
+**顔はこちら、目は横**
+
+\`\`\`
+1 adult woman, adult, black hair, cardigan, long skirt,
+upper body, facing viewer, looking to the side, soft daylight, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, eye contact, cross-eyed
+\`\`\`
+
+二つを見比べるときは、服と背景を固定して、目の行だけを差し替えます。`,
+      },
+      {
         title: '目線タグ一覧',
         content: `下の語は、目の向きとしてよく使われる書き方です。顔の向き（\`facing viewer\` や \`profile\`）や、カメラの高さ（\`from above\` や \`from below\`）とは別の列に置いてください。同時に強くしてよいのは、矛盾しない組み合わせだけです。
 
@@ -87,17 +135,17 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, cross-eyed, asymmetrical eyes
       },
       {
         title: 'カメラ目線にする',
-        content: `カメラ目線は英語で \`looking at viewer\`。顔ごとカメラへ向けるなら \`facing viewer\`、目が合う感じなら \`eye contact\`。
+        content: `カメラ目線は英語で \`looking at viewer\`。\`facing viewer\` と \`eye contact\` との違いは、上の「looking at viewer の意味」です。ここは、カメラ目線にする書き方です。
 
 | 日本語 | 英語 | メモ |
 |---|---|---|
 | カメラ目線 | \`looking at viewer\` | 黒目がカメラを見る |
-| 顔をカメラへ | \`facing viewer\` | 目線ではなく顔の向き |
-| 目が合う | \`eye contact\` | 正面の肖像で並べてよい |
+| 顔をカメラへ | \`facing viewer\` | 顔はこちら、目はカメラを見ていない |
+| 目が合う | \`eye contact\` | 二人のあいだ。一人の肖像では使わない |
 
 カメラ目線にしないときは \`looking away\` です。外し方は次の節です。モデルによって効き方が違います。
 
-カメラ目線は、目と顔とカメラを同じ側に揃えます。正向は \`looking at viewer, facing viewer, eye contact\` です。上半身か胸から上にして、顔が画面の十分な面積を占めるようにします。全身のまま目線だけを指定すると、目が小さくてタグが負けます。
+カメラ目線は、開いた目をカメラへ向けます。正向は \`looking at viewer\` です。\`facing viewer\` と \`eye contact\` は、上の節のとおり同じ強さでは足しません。下のこれまでの作例には、顔の向きと目線を同時に残した型があります。比べるときは、上の節の二枚を使ってください。上半身にして、顔が画面の十分な面積を占めるようにします。全身のまま目線だけを指定すると、目が小さくてタグが負けます。
 
 Stable Diffusion や NovelAI のように括弧の重みが使える画面では、\`(looking at viewer:1.2)\` を一つだけ試します。1.4 以上にすると、黒目が寄りやすくなります。重みを上げる前に、\`facing viewer\` がプロンプトに残っているかを見てください。顔が横を向いたまま目の重みだけを上げると、目が顔の側面へずれます。
 
@@ -144,7 +192,24 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 looking at viewer, eye contact, cross-eyed
 \`\`\`
 
-目がまだカメラを見るときは、\`looking away\` を人数の近くへ移し、\`facing viewer\` を弱めるか外します。顔まで横を向けるなら \`looking to the side\` と \`from side\` をセットにし、\`looking at viewer\` は正向から消します。振り返りでカメラを見たい場合は、この節ではなく \`looking back\` を使ってください。`,
+目がまだカメラを見るときは、\`looking away\` を人数の近くへ移し、\`facing viewer\` を弱めるか外します。顔まで横を向けるなら \`looking to the side\` と \`from side\` をセットにし、\`looking at viewer\` は正向から消します。振り返りでカメラを見たい場合は、この節ではなく \`looking back\` を使ってください。
+
+### カメラ目線じゃない、は英語で？
+
+カメラ目線にしない英語は、見てほしい先を一つ書くことです。\`looking away\` は入口です。横を見るなら \`looking to the side\`、別の人を見るなら \`looking at another\` です。\`looking at viewer\` は正向から消し、負向に残します。
+
+\`\`\`
+1 adult man, adult, short hair, coat, trousers,
+upper body, looking to the side, window, daytime, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, eye contact, cross-eyed
+\`\`\`
+`,
       },
       {
         title: '上目遣い・見下ろす・横目',
@@ -394,7 +459,7 @@ Gemini に自分の写真を渡す回は、新規に描く回とプロンプト�
     faq: [
       {
         q: 'カメラ目線は英語で何と言いますか？',
-        a: '`looking at viewer` です。顔ごとカメラへ向けるなら `facing viewer`、目が合う感じなら `eye contact` です。カメラ目線にしないときは `looking away` です。モデルによって効き方が違います。',
+        a: '`looking at viewer` です。開いた目がカメラを見ています。顔はこちらでも目が別なら `facing viewer`、二人のあいだなら `eye contact` です。カメラ目線にしないときは `looking away` か `looking to the side` です。モデルによって効き方が違います。',
       },
       {
         q: 'カメラ目線になりません',
@@ -415,6 +480,14 @@ Gemini に自分の写真を渡す回は、新規に描く回とプロンプト�
       {
         q: 'ChatGPTで視線の指示が無視されます',
         a: 'タグの列をやめ、「成人がカメラのレンズをまっすぐ見つめる」と文で書いてください。外すときは「レンズからは目をそらし、窓を見る」と先を一つ指定します。',
+      },
+      {
+        q: 'looking at viewer はどういう意味ですか？',
+        a: '開いた目が、見る人、つまりカメラをまっすぐ見ている状態です。2026年12月時点のタグです。顔はこちらでも目が別なら `facing viewer`、二人のあいだで目が合うなら `eye contact` です。',
+      },
+      {
+        q: 'facing viewer と looking at viewer の違いは？',
+        a: '`looking at viewer` は、目が開いてカメラを見ています。`facing viewer` は、顔はこちらですが、目は閉じていたり、別の方向を見ていたりします。一人のカメラ目線に `eye contact` は使いません。`eye contact` は二人のあいだです。',
       },
     ],
   },
@@ -1698,7 +1771,7 @@ extra people
 | スタジオ | \`studio lighting\` |
 | 逆光 | \`backlighting\` |
 
-詳しくは [背景プロンプト](/guides/background-prompt-guide)、[AI壁紙](/guides/ai-wallpaper-prompt-guide)、[夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide)、[逆光・順光のプロンプト](/guides/backlight-prompt-guide)、[宇宙のプロンプト](/guides/space-prompt-guide)、[雨のプロンプト](/guides/rain-prompt-guide)、[神社のプロンプト](/guides/shrine-prompt-guide)、[風景のプロンプト](/guides/landscape-prompt-guide)、[モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide)、[暗い部屋](/guides/dark-room-prompt-guide)、[光・照明](/guides/lighting-prompt-guide)、[エフェクトのプロンプト](/guides/effect-prompt-guide)、[雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、[クリスマス](/guides/christmas-prompt-guide)、[年賀状](/guides/new-year-card-ai-prompt-guide)、[証明写真](/guides/id-photo-ai-prompt-guide)、[フィギュア化](/guides/figure-ai-prompt-guide)、[ぬいぐるみのプロンプト](/guides/plush-toy-prompt-guide)、[塗り絵](/guides/ai-coloring-page-prompt)、[画像から動画](/guides/image-to-video-ai-prompt-guide) です。花を主題やアクセントにするときは [花のプロンプト](/guides/flower-prompt-guide)、毛のある動物やペットは [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide)、名前と印は [ロゴ作成のAIプロンプト](/guides/logo-prompt-guide)、SNSやアプリの枠は [アイコンのAIプロンプト](/guides/icon-prompt-guide) です。部屋の種類は [部屋のプロンプト](/guides/room-prompt-guide)、通りや街は [街のプロンプト](/guides/city-town-prompt-guide)、皿の料理は [料理・食べ物のプロンプト](/guides/food-prompt-guide) です。人型や巨大なロボットは [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。森の種類は [森のプロンプト](/guides/forest-prompt-guide)、詠唱と属性の魔法は [魔法のプロンプト](/guides/magic-prompt-guide)、車や電車は [車のプロンプト](/guides/car-vehicle-prompt-guide) です。建物の屋上は [屋上のプロンプト](/guides/rooftop-prompt-guide) です。黒板とチョークは [黒板のプロンプト](/guides/blackboard-prompt-guide) です。男性のキャラ全体は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide)、Gemini の文例は [Geminiプロンプト集](/guides/gemini-prompt-collection) です。この入口自身は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。
+詳しくは [背景プロンプト](/guides/background-prompt-guide)、[AI壁紙](/guides/ai-wallpaper-prompt-guide)、[夜景・イルミネーションのプロンプト](/guides/night-view-illumination-prompt-guide)、[逆光のプロンプト](/guides/backlight-prompt-guide)、[宇宙のプロンプト](/guides/space-prompt-guide)、[雨のプロンプト](/guides/rain-prompt-guide)、[神社のプロンプト](/guides/shrine-prompt-guide)、[風景のプロンプト](/guides/landscape-prompt-guide)、[モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide)、[暗い部屋](/guides/dark-room-prompt-guide)、[光・照明](/guides/lighting-prompt-guide)、[エフェクトのプロンプト](/guides/effect-prompt-guide)、[雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、[クリスマス](/guides/christmas-prompt-guide)、[年賀状](/guides/new-year-card-ai-prompt-guide)、[証明写真](/guides/id-photo-ai-prompt-guide)、[フィギュア化](/guides/figure-ai-prompt-guide)、[ぬいぐるみのプロンプト](/guides/plush-toy-prompt-guide)、[塗り絵](/guides/ai-coloring-page-prompt)、[画像から動画](/guides/image-to-video-ai-prompt-guide) です。花を主題やアクセントにするときは [花のプロンプト](/guides/flower-prompt-guide)、毛のある動物やペットは [動物・ペットのプロンプト](/guides/animal-pet-prompt-guide)、名前と印は [ロゴ作成のAIプロンプト](/guides/logo-prompt-guide)、SNSやアプリの枠は [アイコンのAIプロンプト](/guides/icon-prompt-guide) です。部屋の種類は [部屋のプロンプト](/guides/room-prompt-guide)、通りや街は [街のプロンプト](/guides/city-town-prompt-guide)、皿の料理は [料理・食べ物のプロンプト](/guides/food-prompt-guide) です。人型や巨大なロボットは [ロボット・メカのプロンプト](/guides/robot-mecha-prompt-guide) です。森の種類は [森のプロンプト](/guides/forest-prompt-guide)、詠唱と属性の魔法は [魔法のプロンプト](/guides/magic-prompt-guide)、車や電車は [車のプロンプト](/guides/car-vehicle-prompt-guide) です。建物の屋上は [屋上のプロンプト](/guides/rooftop-prompt-guide) です。黒板とチョークは [黒板のプロンプト](/guides/blackboard-prompt-guide) です。男性のキャラ全体は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide)、Gemini の文例は [Geminiプロンプト集](/guides/gemini-prompt-collection) です。この入口自身は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。
 
 \`\`\`
 1 adult woman, adult, white blouse, upper body,

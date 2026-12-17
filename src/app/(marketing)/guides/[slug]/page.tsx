@@ -3,7 +3,6 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { GUIDES, TOOLS, SITE_CONFIG, getRelatedGuides, GUIDE_RELATIONS } from '@/lib/constants'
 import { generateHowToSchema } from '@/lib/schema'
-import { getPromptsByTool } from '@/lib/data'
 import { GUIDE_HERO_IMAGES } from '@/lib/guide-hero-images'
 import { SEO_BATCH_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-10'
 import { SEO_BATCH_2_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-10-b'
@@ -42,7 +41,9 @@ import { SEO_BATCH_35_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-g'
 import { SEO_BATCH_39_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-h'
 import { SEO_BATCH_40_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-i'
 import { SEO_BATCH_41_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-j'
+import { SEO_BATCH_42_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-k'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
+import { getPromptsByTool, type NormalizedPrompt } from '@/lib/data'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs'
 import { CodeBlock } from '@/components/ui/CodeBlock'
@@ -124,6 +125,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_39_GUIDE_CONTENT,
   ...SEO_BATCH_40_GUIDE_CONTENT,
   ...SEO_BATCH_41_GUIDE_CONTENT,
+  ...SEO_BATCH_42_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -5996,6 +5998,27 @@ function jsonForHtmlScript(value: unknown): string {
   return JSON.stringify(value).replace(/</g, '\\u003c').replace(/>/g, '\\u003e')
 }
 
+/** Show `${name}` template slots as 〇〇. Does not change stored prompts. */
+function maskTemplatePlaceholders(value: string): string {
+  return value.replace(/\$\{[^{}]+\}/g, '〇〇')
+}
+
+function maskPromptPlaceholders(prompt: NormalizedPrompt): NormalizedPrompt {
+  return {
+    ...prompt,
+    title: maskTemplatePlaceholders(prompt.title),
+    description: maskTemplatePlaceholders(prompt.description),
+    content: maskTemplatePlaceholders(prompt.content),
+    images: prompt.images.map(image => ({
+      ...image,
+      alt: image.alt ? maskTemplatePlaceholders(image.alt) : image.alt,
+    })),
+  }
+}
+
+const TEXT_GUIDE_CATEGORIES = new Set(['writing', 'programming', 'business', 'education'])
+const IMAGE_TOOL_SLUGS = ['stable-diffusion', 'midjourney', 'dall-e']
+
 /** Bold, inline code, and internal markdown links.
  *  Escapes & < > in prose and inline code so tokens like `<lora:...>` stay visible.
  *  Author-written <a>…</a> tags are left unchanged so existing pages keep their links. */
@@ -6024,9 +6047,12 @@ export default async function GuidePage({ params }: Props) {
   const relatedGuides = getRelatedGuides(guide.slug)
   const relations = GUIDE_RELATIONS[guide.slug]
   const relatedToolSlugs = relations?.tools ?? []
-  const primaryTool = relatedToolSlugs[0]
+  const guideCategories = relations?.categories ?? []
+  const textGuide = guideCategories.some(category => TEXT_GUIDE_CATEGORIES.has(category))
+  const imageTool = relatedToolSlugs.find(slug => IMAGE_TOOL_SLUGS.includes(slug))
+  const primaryTool = !textGuide && imageTool ? imageTool : relatedToolSlugs[0]
   const relatedPrompts = primaryTool
-    ? (await getPromptsByTool(primaryTool)).slice(0, 4)
+    ? (await getPromptsByTool(primaryTool)).slice(0, 4).map(maskPromptPlaceholders)
     : []
 
   const howToSchema = generateHowToSchema(

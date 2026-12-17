@@ -13,10 +13,28 @@ export const SEO_BATCH_5_GUIDE_CONTENT: Record<string, GuideArticle> = {
   'maid-outfit-prompt-guide': {
     sections: [
       {
+        title: 'メイド服は英語で？— maid の書き方',
+        content: `「メイド服 英語」「メイド服 プロンプト」で先に欲しいのは、衣装の名前を一つにすることです。2026年12月時点の Danbooru wiki では、\`maid\` はメイドの衣装を着た人です。仕事として掃除しているかに関係なく、その衣装ならこのタグです。
+
+\`maid dress\` と \`maid uniform\` は、同じ \`maid\` への別名です。別のタグとしては残っていません。書くときは \`maid\` に戻します。クラシカルは classic maid と自然な英語です。公式タグとしては断定しません。時代の長いドレスと丸い布の帽子は \`victorian maid\` です。執事は \`butler\` です。
+
+種類の丈と袖の表は、下の「種類の一覧」です。この節では、英語の入口だけを分けます。
+
+| 日本語 | 書き方 | 2026年12月時点 |
+|---|---|---|
+| メイド服 | \`maid\` | タグ。衣装を着ている人 |
+| maid dress / maid uniform | \`maid\` への別名 | 別タグとしては残っていない |
+| クラシカル | classic maid | 自然な英語。長い丈は下の表 |
+| ヴィクトリアン | \`victorian maid\` | タグ。長いドレスと \`mob cap\` |
+| 執事 | \`butler\` | タグ。礼装。メイドのドレスとは別 |
+
+人がいる枚は大人のスタッフだけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。丈は長く、袖は長くします。2026年12月時点の話です。モデルによって効き方が違います。仕様は変わることがあります。`,
+      },
+      {
         title: 'メイド服プロンプトの基本',
         content: `「メイド服 プロンプト」「メイド プロンプト」で必要なのは、成人のスタッフとして、ドレス・エプロン・カチューシャを分けて書くことです。\`maid\` は職業と衣装の両方に付くタグです。これだけだとエプロンが消えることがあるので、\`maid apron\` か \`apron\`、\`maid headdress\` を足します。カチューシャとヘッドドレスの種類は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide) です。
 
-\`maid uniform\`、\`maid dress\` は、衣装だと伝えたいときの自然な英語です。公式タグとしてこのページでは断定しません。土台は \`maid\` と、エプロンと、カチューシャです。
+\`maid dress\` と \`maid uniform\` は、上の節のとおり \`maid\` への別名です。土台は \`maid\` と、エプロンと、カチューシャです。
 
 登場人物は大人のスタッフだけにします。人数は \`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。学生服の場面と短い丈は使いません。それらを避ける語は、各作例のネガティブに入れます。
 
@@ -46,7 +64,7 @@ school uniform, short skirt
 | 種類 | 書き方 | 固定するパーツ |
 |---|---|---|
 | クラシック | \`maid\` と白黒 | \`long skirt\`, \`long sleeves\`, \`frilled apron\`, \`maid headdress\` |
-| ヴィクトリアン | \`victorian maid\` は自然な英語。長いドレス | \`long skirt\` か床までの長いドレス、\`long sleeves\` |
+| ヴィクトリアン | \`victorian maid\` | \`long skirt\`、\`long sleeves\`、\`mob cap\` |
 | フレンチ | 自然な英語で膝丈と控えめ、と書く | \`knee-length skirt\`, \`long sleeves\`, \`frilled apron\` |
 | 和風 | \`wa maid\` は自然な英語。断定しない | \`kimono\`, \`long sleeves\`, \`apron\`, \`maid headdress\` |
 | ゴシック | 自然な英語。黒い長いドレスとレース。控えめ | \`long skirt\`, \`long sleeves\`, lace trim は自然な英語 |
@@ -83,6 +101,40 @@ holding a tea tray, cafe interior, full body, smile
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt
+\`\`\`
+
+**カフェ風。腰までのエプロン。丈は長く**
+
+腰までのエプロンは \`waist apron\` です。2026年12月時点のタグです。ドレスの丈は \`long skirt\` のままにします。
+
+\`\`\`
+1 adult woman, adult, maid, maid headdress, waist apron,
+black dress, long skirt, long sleeves,
+cafe interior, full body, standing, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short skirt
+\`\`\`
+
+**モブキャップのヴィクトリアン**
+
+\`victorian maid\` は、長いドレスと \`mob cap\` がセットのタグです。カチューシャと同時に強くしません。
+
+\`\`\`
+1 adult woman, adult, victorian maid, mob cap,
+long dress, long skirt, long sleeves, white apron,
+standing, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short skirt
 \`\`\``,
       },
       {
@@ -101,7 +153,28 @@ school uniform, short skirt
 | 盆 | 自然な英語で \`tea tray\` | 手とセット。\`holding a tea tray\` |
 | 羽根ぼうき | 自然な英語で \`feather duster\` | 掃除の小物。必須ではない |
 
-頭のリボンが要るときは [髪型プロンプト](/guides/hairstyle-prompt-guide) の髪飾りと一緒に、\`ribbon\` を一つだけ足します。カチューシャと大きなリボンを同じ強さにすると、頭の上で形が混ざります。`,
+頭のリボンが要るときは [髪型プロンプト](/guides/hairstyle-prompt-guide) の髪飾りと一緒に、\`ribbon\` を一つだけ足します。カチューシャと大きなリボンを同じ強さにすると、頭の上で形が混ざります。
+
+### カチューシャ・ヘッドドレスの英語
+
+2026年12月時点では、頭の布を四つに分けます。\`maid headdress\` は、上に立つフリルが目立つカチューシャです。フリルが横へ広がる帯は \`frilled hairband\` です。一本だけ上に立つフリルは、横広がりの帯ではなく \`maid headdress\` です。\`mob cap\` は、髪を包む丸い布の帽子で、縁にひだがあります。\`bonnet\` は、額を出して、あごの紐で留める柔らかい被り物です。四つを同じ強さにすると、頭の上で形が平均になります。今日替えるのは一つです。
+
+**カチューシャの土台。ここから一つだけ替える**
+
+\`\`\`
+1 adult woman, adult, maid, maid headdress, maid apron, frilled apron,
+black dress, long skirt, long sleeves, hair bun,
+full body, standing, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short skirt
+\`\`\`
+
+\`maid headdress\` を \`frilled hairband\` か \`mob cap\` か \`bonnet\` のどれか一つに差し替えます。差し替える前の語は消します。`,
       },
       {
         title: '色と素材',
@@ -227,6 +300,22 @@ standing side by side, mansion parlor, full body, from side
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt
+\`\`\`
+
+**男性の執事服。一人**
+
+\`butler\` は成人の男性の給仕の衣装です。尾の長い礼装、白いシャツ、ネクタイ、長いズボンにします。メイドのドレスとは混ぜません。
+
+\`\`\`
+1 adult man, adult, butler, tailcoat, white shirt, necktie, trousers,
+standing, full body, mansion hallway, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short skirt
 \`\`\``,
       },
       {
@@ -289,9 +378,26 @@ school uniform, short skirt
 | 長い髪 | \`long hair\` | 短い髪の語 |
 | 靴 | \`mary janes\` | ブーツと同時に強くしない |
 | ブーツ | \`boots\` | カチューシャは残してよい |
-| 頭の布 | mob cap | 自然な英語。\`maid headdress\` と一方 |
+| 頭の布 | \`mob cap\` | タグ。\`maid headdress\` と一方 |
 
-\`mary janes\` と \`boots\` と \`hair bun\` は短い語として使われることがあります。公式タグとしては断定しません。mob cap は自然な英語です。
+\`mary janes\` と \`boots\` は短い語として使われることがあります。\`hair bun\` と \`mob cap\` は 2026年12月時点のタグです。
+
+### クラシカルな髪型の名前
+
+クラシカルなまとめ髪は \`hair bun\` です。髪を編んでから丸めるのは \`braided bun\` です。耳より下で二本に編むのは \`low twin braids\` です。高い位置の \`twin braids\` とは高さが違います。成人の髪型です。カチューシャと、布の帽子は、同時に強くしません。
+
+\`\`\`
+1 adult woman, adult, maid, braided bun, maid headdress,
+long skirt, long sleeves, white apron,
+full body, standing, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+short skirt
+\`\`\`
 
 **お団子と、甲にストラップのある靴**
 
@@ -360,6 +466,8 @@ ChatGPT や Gemini の画像生成にネガティブ欄が無いときは、同�
       { q: 'エプロンが消えます', a: '`apron` だけでなく `frilled apron` を足し、色を `white apron` のように名詞へ付けます。重みは `(frilled apron:1.2)` から一つです。小物を同時に増やすと、エプロンより小物が優先されることがあります。' },
       { q: '男性のメイドと執事は同じですか？', a: '同じにしません。メイドは `maid` とエプロンとカチューシャです。執事は `butler` と `tailcoat`、シャツ、`necktie`、ズボンです。二人で並べるときは [二人構図](/guides/two-person-composition-prompt-guide) と組み合わせ、どちらも adult と書きます。' },
       { q: '自然文のツールでも同じタグを並べますか？', a: '並べなくても伝わります。成人、長い丈か膝丈、白いエプロン、カチューシャ、場所、全身を一つの文にしてください。Stable Diffusion や NovelAI に戻すときだけ、このページのタグ列を使います。' },
+      { q: 'メイド服は英語のプロンプトで何と書けばいいですか？', a: '`maid` です。2026年12月時点で `maid dress` と `maid uniform` は `maid` への別名です。クラシカルは classic maid と自然な英語、長いドレスと丸い布の帽子は `victorian maid` です。エプロンと頭の布は別に足します。' },
+      { q: 'カチューシャは英語で？', a: '上に立つフリルが目立つものは `maid headdress` です。横にフリルが広がる帯は `frilled hairband`、髪を包む丸い布は `mob cap`、額を出してあご紐で留める被り物は `bonnet` です。四つを同時に強くしないでください。' },
     ],
   },
 

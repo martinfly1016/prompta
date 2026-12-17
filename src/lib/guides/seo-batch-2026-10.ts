@@ -735,7 +735,9 @@ long neck, twisted neck, extra knees
       },
       {
         title: '室内',
-        content: `| 英語タグ | 意味 |
+        content: `壁そのものの素材と色は [壁のプロンプト](/guides/wall-background-prompt-guide) です。
+
+| 英語タグ | 意味 |
 |---|---|
 | bedroom | 寝室 |
 | kitchen | キッチン |

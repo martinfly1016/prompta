@@ -472,6 +472,65 @@ slim, skinny, muscular, feminine, woman
   'backlight-prompt-guide': {
     sections: [
       {
+        title: '逆光は英語で？— backlighting と backlit',
+        content: `「逆光 英語」「逆光 プロンプト」の直接の答えは、\`backlighting\` です。2026年12月時点の Danbooru wiki では、光源が被写体のうしろにあり、縁が明るく、ほかの面は暗くなりやすい、という向きです。
+
+\`backlit\` は、同じ \`backlighting\` への別名です。別のタグとしては残っていません。写真の英語では、backlight、backlit、against the light、と言います。カタカナではバックライトと読むことがあります。タグに戻すときは \`backlighting\` 一つです。
+
+半逆光、順光、縁の光の早見は、下の「向きの早見」です。この節では表を繰り返しません。光の質や時間の入口は [光・照明のプロンプト一覧](/guides/lighting-prompt-guide) です。このページは逆光の向きです。
+
+人がいる枚は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はコート、ブラウス、シャツ、長いスカート、長いズボンのように、閉じて丈のあるものです。布を透かす書き方は使いません。2026年12月時点の話です。モデルによって効き方が違います。仕様は変わることがあります。
+
+**うしろから光。コートの輪郭**
+
+\`\`\`
+1 adult man, adult, backlighting, long coat, trousers,
+upper body, looking at viewer, bright background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+front lighting, flat lighting
+\`\`\`
+
+### 強い逆光とレンズフレア
+
+強い光がレンズに入って、画面に光のしみが出るのは \`lens flare\` です。空気中に筋が見えるのは \`light rays\` です。昼に、雲や物の隙間から差す筋は \`sunbeam\` です。三つとも 2026年12月時点のタグです。今日足す効果は一つです。顔の上にしみを乗せ続けると、目が白く飛びます。
+
+**強い逆光と、光のしみを一つ**
+
+\`\`\`
+1 adult woman, adult, backlighting, lens flare,
+white blouse, long skirt, upper body, looking at viewer,
+bright sky, sunset
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+text, dark face
+\`\`\`
+
+**昼の筋。人はコートのまま**
+
+\`\`\`
+1 adult woman, adult, backlighting, sunbeam,
+long coat, standing, upper body, outdoors, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+text, dark face
+\`\`\`
+
+\`light rays\` に替える日は、\`sunbeam\` を消してから一つ足します。両方を同じ強さにすると、筋が二重になります。`,
+      },
+      {
         title: '逆光と順光は、光の向きが違う',
         content: `「逆光 プロンプト」「逆光 英語 プロンプト」「順光 プロンプト」「逆光 補正 プロンプト」「プロンプト 逆光 シルエット」「後光 プロンプト」で探しているのは、光が前から来るか、後ろから来るか、です。検索では、英語、ネガティブ、補正、防ぐ、シルエット、が同じ語の近くに並びます。欲しいのは向きです。肌の透けではありません。
 
@@ -497,7 +556,7 @@ slim, skinny, muscular, feminine, woman
 | サイド光 | side lighting | light from the side | 自然な英語。顔の半分に影 |
 | 輪郭の縁 | \`rim lighting\` | rim light | 縁だけ。顔の明るさは別 |
 
-\`backlighting\` は短い語として使われることがあります。front lighting は自然な英語です。公式タグとしては断定しません。\`rim lighting\` を逆光と同じ強さにすると、縁は出ても、後ろからの光の広がりが平均になります。縁だけが欲しい日は \`backlighting\` を弱めるか、消します。
+\`backlighting\` は 2026年12月時点のタグです。\`backlit\` はその別名です。front lighting は自然な英語です。公式タグとしては、順光の句は断定しません。\`rim lighting\` を逆光と同じ強さにすると、縁は出ても、後ろからの光の広がりが平均になります。縁だけが欲しい日は \`backlighting\` を弱めるか、消します。
 
 **順光。顔が見える肖像**
 
@@ -664,14 +723,14 @@ backlighting, silhouette
       },
       {
         title: '光の筋と、明るさの輪',
-        content: `レンズの光点は lens flare、筋は light rays、頭のうしろの明るさの輪は halo of light と自然な英語です。公式タグとしては断定しません。後光という言葉で探している明るさは、この輪です。宗教の図像や、特定の作品の輪には書きません。輪の中に模様や文字は書かせません。
+        content: `レンズの光点は \`lens flare\`、筋は \`light rays\` です。2026年12月時点のタグです。頭のうしろの明るさの輪は halo of light と自然な英語です。公式タグとしては、輪の句は断定しません。後光という言葉で探している明るさは、この輪です。宗教の図像や、特定の作品の輪には書きません。輪の中に模様や文字は書かせません。
 
 三つを同じ強さにすると、画面が白い斑点で埋まります。今日足す効果は一つです。効果の入口は [エフェクトのプロンプト](/guides/effect-prompt-guide) です。
 
 | 効果 | 書き方 | 注意 |
 |---|---|---|
-| 光点 | lens flare | 自然な英語。顔に乗せすぎない |
-| 筋 | light rays | 自然な英語。森や窓と一緒に一つ |
+| 光点 | \`lens flare\` | タグ。顔に乗せすぎない |
+| 筋 | \`light rays\` | タグ。森や窓と一緒に一つ |
 | 明るさの輪 | halo of light | 自然な英語。宗教の図像にはしない |
 
 **夕日と、髪の縁の光**
@@ -796,7 +855,11 @@ ChatGPT や Gemini では、この自然文です。Stable Diffusion では \`ba
     faq: [
       {
         q: '逆光の英語は何ですか',
-        a: '短い語では backlighting が最初の一手です。backlit や light from behind は自然な英語です。公式タグとしては断定しません。順光は front lighting と自然な英語で、同じ強さにしないでください。',
+        a: '短い語では `backlighting` です。2026年12月時点で `backlit` は `backlighting` への別名です。light from behind と against the light は自然な英語です。順光は front lighting と自然な英語で、同じ強さにしないでください。',
+      },
+      {
+        q: '逆光は英語で何と書けばいいですか？',
+        a: '`backlighting` です。2026年12月時点で `backlit` は `backlighting` への別名です。写真の英語では backlight、backlit、against the light と言います。半逆光と順光の分けは、このページの向きの早見です。',
       },
       {
         q: '逆光で顔が暗くなります',
