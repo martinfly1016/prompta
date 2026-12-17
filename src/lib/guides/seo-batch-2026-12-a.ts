@@ -559,7 +559,7 @@ daylight, text, letters, logo, watermark, signage text
 
 反射は、水面か、濡れた路面か、一つです。light reflections on wet pavement は路面、reflections on water は水面、です。両方を残すと、地面が水になります。\`lens flare\` は、光源がレンズで尾を引く表現です。一つ、弱く、です。電飾の枚に強くすると、木の形が白に溶けます。使わない枚では書きません。
 
-光の向きの一覧は [光・照明のプロンプト一覧](/guides/lighting-prompt-guide)、顔を影にするか照らすかは [逆光・順光のプロンプト](/guides/backlight-prompt-guide) です。このページでは、夜の光源が画面のどこで光るかだけを担当します。
+光の向きの一覧は [光・照明のプロンプト一覧](/guides/lighting-prompt-guide)、顔を影にするか照らすかは [逆光のプロンプト](/guides/backlight-prompt-guide) です。このページでは、夜の光源が画面のどこで光るかだけを担当します。
 
 **粒とにじみ。反射は路面だけ**
 
@@ -584,7 +584,7 @@ daylight, lens flare, text, letters
         title: '人物を入れる',
         content: `人を置くときは成人です。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服は冬のコートとマフラーのように、閉じた服です。コートの丈は [コートのプロンプト](/guides/coat-prompt-guide)、雪の降り方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。このページでは、光が顔に届いているかだけを足します。
 
-顔を電飾で照らすときは、face lit by the string lights と自然な英語です。シルエットにするときは \`backlighting\` と silhouette を一つにし、顔の目の色は書きません。目を残す枚と、影の枚を混ぜると、顔が半分だけ暗くなります。逆光の補正は [逆光・順光のプロンプト](/guides/backlight-prompt-guide) です。
+顔を電飾で照らすときは、face lit by the string lights と自然な英語です。シルエットにするときは \`backlighting\` と silhouette を一つにし、顔の目の色は書きません。目を残す枚と、影の枚を混ぜると、顔が半分だけ暗くなります。逆光の補正は [逆光のプロンプト](/guides/backlight-prompt-guide) です。
 
 二人は \`2 adults\` と、\`1 adult woman, 1 adult man\` を書きます。服は一人ずつです。並びと距離は [二人の構図プロンプト](/guides/two-person-composition-prompt-guide)、手のつなぎ方は [手をつなぐプロンプト](/guides/hand-holding-prompt-guide) です。このページに、手の形の語を三つ足さないでください。
 

@@ -109,6 +109,7 @@ function stripMarkdownForSchema(text: string): string {
     .replace(/\[([^\]]+)\]\(\/[^)]+\)/g, '$1') // [label](/path) → label
     .replace(/\*\*(.+?)\*\*/g, '$1')            // **bold** → bold
     .replace(/`(.+?)`/g, '$1')                  // `code` → code
+    .replace(/^#{1,6}\s+/gm, '')                // ### heading → heading
     .replace(/\n{3,}/g, '\n\n')                 // collapse 3+ blanks
     .trim()
 }

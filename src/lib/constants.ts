@@ -827,6 +827,14 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 1300,
   },
   {
+    slug: 'wall-background-prompt-guide',
+    title: '壁のプロンプト｜背景の英語・コンクリート・レンガ【コピペ】',
+    headline: '壁のプロンプト｜背景の英語・コンクリート・レンガの書き方',
+    description: '壁の背景プロンプトを英語でコピペ。コンクリート・レンガ・白い壁・タイル・木・石・ガラスの書き分け、色と汚れ、部屋の壁と外壁、人物を壁の前に立たせる距離と光、壁が主役になるときの直し方を解説。',
+    targetKeyword: '壁 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'age-prompt-guide',
     title: '年齢プロンプトの書き方【大人・コピペOK】',
     description: '大人の年齢プロンプトの書き方。20代から高齢まで、years old と mature、elderly の使い分けをコピペ例で解説。未成年の表現は扱っていません。',
@@ -933,8 +941,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'maid-outfit-prompt-guide',
-    title: 'メイド服のプロンプト一覧｜パーツ名称・英語・クラシカル',
-    description: 'メイド服のプロンプトを、パーツ名称と英語でコピペ。クラシカルな長い丈の成人スタッフとして、給仕のポーズ、髪型、靴、帽子を解説します。',
+    title: 'メイド服のプロンプト｜英語・パーツ名称・カチューシャ【コピペ】',
+    description: 'メイド服のプロンプトを英語でコピペ。maid の書き方、エプロン・カチューシャ・袖・襟のパーツ名称と英語、クラシカルとヴィクトリアン、カフェ風の違い、髪型と靴、長い丈の成人スタッフの作例と崩れたときの直し方を解説。',
     targetKeyword: 'メイド服 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1065,6 +1073,14 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 0,
   },
   {
+    slug: 'waving-hand-prompt-guide',
+    title: '手を振るプロンプト｜英語 waving・両手・バイバイ【コピペ】',
+    headline: '手を振るプロンプト｜英語 waving・両手・バイバイの書き方',
+    description: '手を振るプロンプトを英語でコピペ。waving、片手と両手、こちらに手を振る、バイバイ・別れの手、挙手との違い、手を振りながら笑う・振り返る作例と、指が増える・腕が消えるときの直し方を解説。',
+    targetKeyword: '手を振る プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'hand-pose-prompt-guide',
     title: '手を振る・手を合わせるの英語｜手のポーズのプロンプト【コピペ】',
     description: '手を振るは英語で waving。手を合わせる、手を伸ばす、手を差し伸べる、拍手など手のポーズの英語とプロンプトをコピペ。片手・両手の書き分けと崩れにくい書き方を成人の例で解説します。',
@@ -1073,8 +1089,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'lighting-prompt-guide',
-    title: '光・照明のプロンプト一覧｜逆光・影の呪文【コピペOK】',
-    description: '光・照明のAIプロンプトを英語でコピペ。逆光・リムライト・サイド光などの光の向き、柔らかい光と硬い光、夕焼け・木漏れ日・ネオンなどの光源、影の付け方と消し方を一覧化し、Stable Diffusion・NovelAI・Midjourney・ChatGPT 向けに解説。',
+    title: '光・照明のプロンプト一覧｜英語・影・リムライト【コピペOK】',
+    description: '光・照明のAIプロンプトを英語でコピペ。光の向き・光の質・光源・影の付け方と消し方を一覧化。逆光とシルエットは専用ページへ。リムライト・サイド光、柔らかい光と硬い光、夕焼け・木漏れ日・ネオンを Stable Diffusion・NovelAI・Midjourney・ChatGPT 向けに解説。',
     targetKeyword: '光 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1087,8 +1103,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'gaze-direction-prompt-guide',
-    title: 'カメラ目線プロンプト｜英語 looking at viewer・上目遣い【コピペ】',
-    description: 'カメラ目線の英語は looking at viewer。facing viewer・eye contact との組み合わせ、カメラ目線にしない・外す（looking away）書き方、上目遣い・横目まで英語でコピペします。',
+    title: 'カメラ目線の英語｜looking at viewerの意味・プロンプト【コピペ】',
+    description: 'カメラ目線の英語は looking at viewer。意味と facing viewer・eye contact との違い、カメラ目線にしない・外す書き方、上目遣い・横目・振り返りまで英語でコピペ。成人の作例つき。',
     targetKeyword: '目線 プロンプト',
     monthlySearchVolume: 880,
   },
@@ -1627,8 +1643,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'backlight-prompt-guide',
-    title: '逆光・順光のプロンプト｜英語とシルエット・補正',
-    description: '逆光と順光のプロンプトを、英語の向き、シルエット、顔が暗いときの補助光、逆光を防ぐ負向、明るさの輪まで解説します。成人の肖像と、人のいない景色の例つき。',
+    title: '逆光のプロンプト｜英語 backlighting・シルエット・順光【コピペ】',
+    description: '逆光のプロンプトを英語でコピペ。逆光は backlighting、順光・半逆光・リムライトとの違い、シルエット、強い逆光とレンズフレア、顔が暗いときの補助光、逆光を防ぐネガティブまで成人の作例で解説。',
     targetKeyword: '逆光 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1837,6 +1853,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
     tools: ['stable-diffusion', 'midjourney'],
     categories: ['camera', 'color'],
   },
+  'wall-background-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney'],
+    categories: ['camera', 'color'],
+  },
   'age-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
     categories: ['anime', 'body-type'],
@@ -1970,6 +1990,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
     categories: ['photo-edit'],
   },
   'hand-finger-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney'],
+    categories: ['anime', 'camera'],
+  },
+  'waving-hand-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
     categories: ['anime', 'camera'],
   },
