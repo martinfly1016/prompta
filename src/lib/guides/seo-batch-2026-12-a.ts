@@ -17,6 +17,65 @@ export const SEO_BATCH_28_GUIDE_CONTENT: Record<string, GuideArticle> = {
   'mole-freckles-prompt-guide': {
     sections: [
       {
+        title: 'ほくろは英語で？— mole の位置タグと「消す」書き方',
+        content: `「ほくろ プロンプト」「ホクロ プロンプト」「mole プロンプト」で先に欲しいのは、点の英語と、消すときの書き方です。2026年12月時点の Danbooru wiki では、\`mole\` は肌の小さな暗い点です。位置を書かないと、頬にも首にも付きます。泣きぼくろは \`mole under eye\` です。口の下は \`mole under mouth\`、頬は \`mole on cheek\`、首は \`mole on neck\` です。そばかすは \`freckles\` で、一つの点ではなく斑の集まりです。\`mole\` と \`freckles\` を同時に強くすると、点が散ります。
+
+ほくろを消すときは、正向から \`mole\` と位置の語を消し、ネガティブへ同じ語を移します。自然文では、「ほくろを一つ消す。顔の形と年齢は変えない」と書きます。診断は医療機関です。このページは画像の点だけです。
+
+既存の表では、頬を \`mole on the cheek\` と書いています。2026年12月時点のタグは \`mole on cheek\` です。\`mole on the cheek\` は自然な英語として残っている書き方です。効かなければ、the を外したタグへ戻します。モデルによって効き方が違います。
+
+| したいこと | 書き方 | 2026年12月時点 |
+|---|---|---|
+| ほくろ一般 | \`mole\` | タグ。位置は決まらない |
+| 泣きぼくろ | \`mole under eye\` | タグ。目の下に一つ |
+| 口元 | \`mole under mouth\` | タグ。口の下 |
+| 頬 | \`mole on cheek\` | タグ |
+| 首 | \`mole on neck\` | タグ |
+| そばかす | \`freckles\` | タグ。斑の集まり |
+| 消す | 正向から mole を外し、ネガティブへ | 自然文でも指定できる |
+
+**泣きぼくろを際立たせるポートレート**
+
+\`\`\`
+1 adult woman, adult, mole under eye, one small mole,
+black hair, white blouse, portrait, looking at viewer,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+freckles, extra moles, dirty skin, text
+\`\`\`
+
+**口元のほくろと眼鏡の成人**
+
+\`\`\`
+1 adult man, adult, mole under mouth, glasses,
+short hair, shirt, cardigan, portrait,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+freckles, mole under eye, extra moles, text
+\`\`\`
+
+**写真・イラストからほくろを自然に消す自然文**
+
+\`\`\`
+添付した成人の本人の写真、または自分で作った成人のイラストを編集してください。
+顔の形、年齢、髪型、服、背景は変えないでください。
+指定したほくろを一つだけ消し、まわりの肌をなじませてください。
+そばかすや別の点は足さないでください。健康の判断はしないでください。
+\`\`\`
+
+他人の顔は素材にしません。ChatGPT と Gemini では、タグの列よりこの自然文が通りやすいです。`,
+      },
+      {
         title: '英語では、点の種類を先に分ける',
         content: `「ほくろ プロンプト」「プロンプト ほくろ」「stable diffusion ほくろ」で先に欲しいのは、点を一つか、細かい斑かを分ける英語です。検索の一覧は、\`mole\`、\`mole under eye\`、\`mole under mouth\`、\`beauty mark\`、\`freckles\` を一行で並べて終わります。位置、数の代わりの密度、同じ顔への残し方、消すときの負向は、そこにはありません。このページはその差です。
 
@@ -326,6 +385,14 @@ extra moles, mole on both cheeks, freckles, dirty skin, text
       {
         q: 'このページでほくろの良し悪しは分かりますか',
         a: '分かりません。ここは画像の点の書き方だけです。ほくろの診断は医療機関で行ってください。',
+      },
+      {
+        q: 'ほくろは英語のプロンプトで何と書きますか？',
+        a: '一般は mole です。泣きぼくろは mole under eye、口元は mole under mouth、頬は mole on cheek、首は mole on neck です。そばかすは freckles で、点の語とは同時に強くしません。',
+      },
+      {
+        q: 'AI画像生成でほくろを消すプロンプトはどう書きますか？',
+        a: '正向から mole と位置の語を消し、ネガティブへ移します。自然文では、成人の顔はそのまま、指定したほくろを一つ消す、と書きます。顔全体を描き直すと、別人になります。',
       },
     ],
   },

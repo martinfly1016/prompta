@@ -1025,9 +1025,17 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'composition-angle-prompt-guide',
-    title: '構図・アングル・顔の向きプロンプト｜横顔・斜め45度【コピペOK】',
-    description: '構図とアングルのプロンプトを、顔の向き（正面・斜め・横顔・後ろ姿）と斜め45度までコピペ。全身・上半身・カメラの高さの英語と、見切れるときの直し方を解説します。',
+    title: '構図・アングルプロンプト一覧｜全身・上半身・視点【コピペOK】',
+    description: '構図とアングルのプロンプトを英語でコピペ。全身・上半身・アップのショット、俯瞰・煽りのカメラ視点、見切れるときの直し方を解説。正面・横顔・斜め前など顔の向きは専用ガイドへ。',
     targetKeyword: '構図 プロンプト 一覧',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'face-direction-prompt-guide',
+    title: '顔の向きプロンプト一覧｜正面・横顔・斜めの英語【コピペ】',
+    headline: '顔の向きプロンプト一覧｜正面・横顔・斜め前・見上げる英語の書き方',
+    description: '顔の向きプロンプトを英語でコピペ。正面・斜め前（three-quarter view）・横顔（profile）・見上げる・見下ろす・振り向きの書き分け、体の向きとの組み合わせ、目線とケンカするときの直し方を成人の作例で解説。',
+    targetKeyword: '顔の向き プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1078,6 +1086,14 @@ export const GUIDES: Guide[] = [
     headline: '手を振るプロンプト｜英語 waving・両手・バイバイの書き方',
     description: '手を振るプロンプトを英語でコピペ。waving、片手と両手、こちらに手を振る、バイバイ・別れの手、挙手との違い、手を振りながら笑う・振り返る作例と、指が増える・腕が消えるときの直し方を解説。',
     targetKeyword: '手を振る プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'reaching-hand-prompt-guide',
+    title: '手を伸ばすプロンプト｜英語 reaching・差し伸べる【コピペ】',
+    headline: '手を伸ばす・手を差し伸べるプロンプト｜英語 reaching の書き方と作例',
+    description: '手を伸ばす・手を差し伸べるプロンプトを英語でコピペ。reaching、reaching towards viewerの意味、片手・両手、POV視点、空や光へ手を伸ばす作例と、遠近感で指が崩れるときの直し方を成人の例で解説。',
+    targetKeyword: '手を伸ばす プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1496,8 +1512,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'thick-paint-prompt-guide',
-    title: '厚塗りのプロンプト｜英語タグと塗りの例【コピペOK】',
-    description: '厚塗りは英語で impasto、thick painting、painterly と書きます。効き方はモデルによって違います。NovelAIとStable Diffusion向けのコピペ例と、筆の厚みを文章で頼む書き方を解説します。',
+    title: '厚塗りプロンプト｜英語 impasto・NovelAI対応【コピペOK】',
+    description: '厚塗りは英語で impasto・painterly・thick painting。アニメ系厚塗り・半写実・油絵風の書き分け、NovelAIとStable Diffusionでそのまま使えるコピペ例、アニメ塗りに戻るときの直し方を成人の作例で解説。',
     targetKeyword: '厚塗り プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1687,8 +1703,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'mole-freckles-prompt-guide',
-    title: 'ほくろ・そばかすのプロンプト｜泣きぼくろ・口元の英語【コピペOK】',
-    description: 'ほくろとそばかすのプロンプト。泣きぼくろ、口元、頬、首の英語、密度、アニメ塗りと実写の違い、同じ顔に残す書き方、消すときのネガティブと部分修正をコピペで解説。診断は医療機関で。',
+    title: 'ほくろプロンプト｜英語 mole・泣きぼくろ・消す方法【コピペOK】',
+    description: 'ほくろは英語で mole。泣きぼくろ（mole under eye）・口元・頬・首の位置タグとそばかすの書き分け、同じ顔に固定するコツ、ほくろを自然に消すネガティブとChatGPT/Gemini自然文を成人の例でコピペ解説。',
     targetKeyword: 'ほくろ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1708,8 +1724,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'two-side-up-prompt-guide',
-    title: 'ツーサイドアップのプロンプト｜英語・ツインテールとの違い',
-    description: 'ツーサイドアップのプロンプトを英語でコピペ。two side up とツインテール、ハーフツイン、ハーフアップの違い、結びの高さと残す髪、ツインテールに寄るときの直し方を成人の髪で解説します。',
+    title: 'ツーサイドアップ・ハーフツインの英語｜two side up【コピペ】',
+    description: 'ツーサイドアップ・ハーフツインの英語プロンプトは two side up。ツインテールやハーフアップとの違い、耳の高さ・結びの位置、残す髪の長さ、ツインテールに寄るときの直し方を成人の作例でコピペ解説。',
     targetKeyword: 'ツーサイドアップ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1977,6 +1993,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
     tools: ['stable-diffusion', 'midjourney'],
     categories: ['camera'],
   },
+  'face-direction-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera', 'anime'],
+  },
   'new-year-card-ai-prompt-guide': {
     tools: ['chatgpt', 'gemini', 'stable-diffusion'],
     categories: ['color', 'anime'],
@@ -1995,6 +2015,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   },
   'waving-hand-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney'],
+    categories: ['anime', 'camera'],
+  },
+  'reaching-hand-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['anime', 'camera'],
   },
   'hand-pose-prompt-guide': {

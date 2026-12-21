@@ -581,6 +581,65 @@ photorealistic, blurry, smooth, text, letters, people, person
   'thick-paint-prompt-guide': {
     sections: [
       {
+        title: '厚塗りは英語で？— impasto・painterly・oil painting の違い',
+        content: `「厚塗り 英語」「novelai 厚塗り」「impasto プロンプト」で先に欲しいのは、英語を役割で分けることです。2026年12月時点の Danbooru wiki では、\`impasto\` は絵の具を厚く置き、筆やナイフの跡が見える技法です。別名に厚塗りがあります。\`painterly\` は、絵の具で描いたような見え方です。水彩やアクリルの模倣も含み、厚い塊そのものではありません。\`oil painting (medium)\` は、画面そのものが油絵である、という媒体のタグです。絵の中に油絵が描いてある、という意味ではありません。
+
+thick painting は、2026年12月時点でタグとしては見当たりません。自然な英語です。塗り方の説明として足せますが、効かなければ \`painterly\` か \`impasto\` に戻します。モデルによって効き方が違います。
+
+アニメ系の厚塗りは、輪郭を残したまま、影の境目だけを溶かします。半写実は、筆を残したまま立体を少し写真へ寄せます。油絵風は、媒体の \`oil painting (medium)\` を一つ足します。NovelAI では、画風の語を前の方へ置きます。品質の語が別の絵柄へ引っ張る日は、品質を減らしてから塗りの語を見ます。
+
+| したい厚塗り | 書き方 | 外すもの |
+|---|---|---|
+| アニメ系厚塗り | \`painterly\`, anime coloring は弱める | \`flat color\`, \`cel shading\` |
+| 半写実厚塗り | \`painterly\`, semi-realistic | \`photorealistic\` を同じ強さにしない |
+| 油絵風厚塗り | \`oil painting (medium)\`, \`impasto\` | 平塗りの語 |
+| NovelAI向け | \`painterly\` を前の方へ。厚い塊は \`impasto\` | 品質の語を並べすぎない |
+
+**NovelAI向け厚塗りポートレート**
+
+\`\`\`
+1 adult woman, adult, painterly, impasto,
+black hair, white blouse, portrait, simple background, soft lighting
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+flat color, cel shading, extra people, text
+\`\`\`
+
+**重厚なファンタジー衣装の厚塗り**
+
+\`\`\`
+1 adult man, adult, painterly, oil painting (medium),
+long robe, closed coat, full body, simple background, dramatic lighting
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+flat color, cel shading, photorealistic, extra people, text
+\`\`\`
+
+**光と影の筆致を残す厚塗り**
+
+\`\`\`
+1 adult woman, adult, painterly, visible brush strokes,
+window light, brown hair, cardigan, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+flat color, cel shading, smooth skin, extra people, text
+\`\`\`
+
+visible brush strokes と dramatic lighting は自然な英語です。一枚の塗りの語は二つまでです。`,
+      },
+      {
         title: '厚塗りは境目を溶かす',
         content: `「厚塗りは英語で？」への短い答えは、一つに決まりません。絵の具の厚い塊は \`impasto\`、塗り方の説明は thick painting、筆の跡が残る描き方は \`painterly\` です。どれもモデルによって効き方が違います。NovelAI でも Stable Diffusion でも、平らな塗りに戻る日があります。
 
@@ -840,6 +899,14 @@ rich shading を足して色が濁ったときは、その語を外し、\`paint
       {
         q: '色が茶色く濁ります',
         a: '色の名前を二つまでに減らします。光の色をさらに二色足さないでください。muddy colors は自然な英語で、効かなければ色名を減らす方が先です。',
+      },
+      {
+        q: '厚塗りは英語のプロンプトで何と言いますか？',
+        a: '厚い絵の具は impasto、絵のような塗りは painterly、画面そのものを油絵にするなら oil painting (medium) です。thick painting は自然な英語です。モデルによって効き方が違います。',
+      },
+      {
+        q: 'NovelAIで厚塗りにするプロンプトのコツは？',
+        a: 'painterly を前の方へ置きます。厚い塊が欲しい日は impasto を一つ足します。品質の語が別の絵柄へ引っ張るときは、品質を減らしてから塗りの語を見てください。flat color と cel shading は外します。',
       },
     ],
   },
