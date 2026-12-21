@@ -1023,6 +1023,8 @@ school uniform, short skirt, revealing clothes
         title: '手を振る',
         content: `片手・両手・バイバイ・こちらに手を振る作例は → [手を振るプロンプト](/guides/waving-hand-prompt-guide)
 
+片手・両手で手を伸ばす・差し伸べる作例は → [手を伸ばすプロンプト](/guides/reaching-hand-prompt-guide)
+
 手を振る、手を合わせる、手を伸ばすの英語とコピペは、[手を振る・手を合わせる・手を伸ばすの英語とプロンプト](/guides/hand-pose-prompt-guide) にまとめました。動きごとのコピペ → [手のポーズのプロンプト](/guides/hand-pose-prompt-guide)。「手を振る プロンプト」「プロンプト 手を振る」は、合図の手です。短い語は \`waving\` です。こちらへ振るなら \`waving at viewer\` を一つ足します。公式タグとしては、長い句を断定しません。モデルによって効き方が違います。
 
 片手か両手かを先に決めます。片手なら、もう片方は体の横か腰、と書きます。両手なら both hands waving と自然な英語にし、\`waving\` だけが片手に戻るときは both hands を前へ移します。挨拶は、笑顔と、こちらを見る、を足します。別れのバイバイは、同じ \`waving\` に、goodbye を自然な英語で一つ足すか、手を小さく横へ動かす、と書きます。挨拶と別れを同じ強さにすると、表情が平均になります。

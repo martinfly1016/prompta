@@ -398,6 +398,69 @@ hand merged with wall, extra arms, floating, sinking into wall
   'two-side-up-prompt-guide': {
     sections: [
       {
+        title: 'ツーサイドアップ・ハーフツインは英語で？— two side up の意味と違い',
+        content: `「ツーサイドアップ 英語」「ハーフツイン プロンプト」「ハーフツイン 英語」で先に欲しいのは、英語を一つに決めることです。2026年12月時点の Danbooru wiki では、\`two side up\` は、頭の左右で二房を結び、後ろの髪は下ろしたままの髪型です。結ぶ量は問いません。後ろの髪が落ちていれば、このタグです。同じ wiki の別名に、ツーサイドアップとハーフツインが並んでいます。呼び方が二つでも、英語のタグは \`two side up\` 一つです。
+
+\`twintails\` は、前髪と sidelocks 以外の髪を、全部二本の束に入れる形です。落ちる髪が残っていれば、wiki は \`two side up\` の側だと書いています。\`half updo\` は、こめかみの髪を後ろで一つにまとめ、残りを下ろす形です。左右に二つではありません。
+
+ハーフツインは、日本語の呼び名です。ツーサイドアップと同じ絵を指す人もいれば、耳の高さの短い束に限る人もいます。生成の欄では、日本語を残さず \`two side up\` にします。\`twintails\` を正向に残すと、下ろすはずの後ろ髪が二本へ吸い込まれます。ツーサイドアップの日は、\`twintails\` を正向から外します。
+
+| 呼び方 | 英語 | 後ろの髪 |
+|---|---|---|
+| ツーサイドアップ / ハーフツイン | \`two side up\` | 下ろしたまま |
+| ツインテール | \`twintails\` | 二本の中。下ろした髪は残らない |
+| ハーフアップ | \`half updo\` | 後ろで一つ。左右の束ではない |
+
+**耳の高さのハーフツイン**
+
+\`\`\`
+1 adult woman, adult, long hair, two side up,
+knots at ear height, brown hair, white blouse,
+upper body, from front, looking at viewer, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, ponytail, half updo
+\`\`\`
+
+knots at ear height は自然な英語です。公式タグとしては断定しません。
+
+**ゆる巻きロングの大人ツーサイドアップ**
+
+\`\`\`
+1 adult woman, adult, long hair, wavy hair, two side up,
+small tufts, black hair, cardigan, long skirt,
+upper body, from front, looking at viewer, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, ponytail, half updo, short hair
+\`\`\`
+
+**後ろ姿から見せるツーサイドアップ**
+
+\`\`\`
+1 adult woman, adult, long hair, two side up,
+from behind, black hair, coat, long skirt,
+upper body, simple background, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, ponytail, half updo, facing viewer
+\`\`\`
+
+後ろ姿では結びが見えにくいことがあります。形が正面で三枚そろってから、後ろへ一度だけ回します。`,
+      },
+      {
         title: 'ツーサイドアップは、上の一部だけを左右で結ぶ',
         content: `「ツーサイドアップ プロンプト」「ツーサイドアップ 英語」「プロンプト ツーサイドアップ」で欲しいのは、左右の上だけを小さな束にし、残りの髪は下ろしたままの髪型です。全部の髪を左右二本に結ぶツインテールとは違います。検索の短い説明は、タグを一行で終えます。結び目の高さ、残す髪の長さ、ツインテールに寄ったときの直しは、そこにはありません。
 
@@ -721,6 +784,14 @@ twintails, short twintails, ponytail, half updo, one side up
       {
         q: '自分の写真で試すと顔が変わります',
         a: '顔、肌、表情、背景は変えない、髪だけ、を文の先頭に書きます。結果はイメージ確認です。実際の髪質とは違うことがあります。他人の写真は使いません。',
+      },
+      {
+        q: 'ハーフツインは英語のプロンプトで何と書きますか？',
+        a: 'two side up です。2026年12月時点の wiki では、ハーフツインは two side up の別名です。half twin は自然な英語として試せますが、通らないときは two side up に戻してください。',
+      },
+      {
+        q: 'two side up と twintails の違いは何ですか？',
+        a: 'two side up は左右で結んでも、後ろの髪は下ろしたままです。twintails は髪のほとんどを二本に入れます。ツーサイドアップの日は twintails を正向から外してください。',
       },
     ],
   },

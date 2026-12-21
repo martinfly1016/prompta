@@ -136,7 +136,9 @@ extra digits, fused fingers, motion blur
       },
       {
         title: '手を伸ばす（届ける、上げる、POV）',
-        content: `「手を伸ばす プロンプト」「プロンプト 手を伸ばす」は、腕の長さを見せる動きです。\`reaching\` は伸ばす動作の短い語です。腕を前へ出すのは \`outstretched arm\`、棚や空へ上げるのは \`reaching up\`、こちらへ届けるのは \`reaching towards viewer\` です。四つを同じ強さにすると、腕の長さが平均で止まります。今日は一つを主にして、補助は一つまでです。
+        content: `片手・両手で手を伸ばす・差し伸べる・POV視点の作例は → [手を伸ばすプロンプト](/guides/reaching-hand-prompt-guide)
+
+「手を伸ばす プロンプト」「プロンプト 手を伸ばす」は、腕の長さを見せる動きです。\`reaching\` は伸ばす動作の短い語です。腕を前へ出すのは \`outstretched arm\`、棚や空へ上げるのは \`reaching up\`、こちらへ届けるのは \`reaching towards viewer\` です。四つを同じ強さにすると、腕の長さが平均で止まります。今日は一つを主にして、補助は一つまでです。
 
 手前に伸びた腕は、短縮で手が巨大になり、腕が短く見えます。直すときは、手を画面の三分の一までに戻し、\`from front\` の上半身にして、\`pov\` を一度外します。外しても短いときは、\`outstretched arm\` を人数の近くへ移し、\`reaching towards viewer\` は消します。両方を同じ強さにすると、腕の長さが平均で止まります。モデルによって効き方が違います。
 
