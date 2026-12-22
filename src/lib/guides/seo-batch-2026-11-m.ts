@@ -696,6 +696,8 @@ jewelry, necklace, pendant, choker, text, logo
 
 \`platinum blonde hair\` は、正向には置きません。プラチナの日は、次の表の platinum blonde hair を自然な英語で一つ、地の \`blonde hair\` とは同じ強さに残しません。男性の暗い金の見本は、うしろの節に既にあります。今日足すのは、地の金を一つだけ強くする枚です。
 
+銀髪・白髪とプラチナの境界の作例は → [銀髪・白髪プロンプト一覧](/guides/silver-hair-prompt-guide)
+
 **重み。地は blonde hair だけ**
 
 Stable Diffusion では、丸括弧で 1.2 を一つ。NovelAI の強調は \`{blonde hair}\` で、この丸括弧とは同時に書きません。モデルによって効き方が違います。

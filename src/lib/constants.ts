@@ -976,8 +976,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'suit-lab-coat-prompt-guide',
-    title: '白衣・スーツのプロンプト｜医師・研究者の英語【コピペOK】',
-    description: '白衣のプロンプトを、医師と研究者の英語でコピペ。スーツ、スリーピース、パンツスーツと、ネクタイや襟が崩れるときの直し方もまとめます。成人の仕事着だけです。',
+    title: '白衣プロンプト一覧｜英語 lab coat・医師・研究員【コピペ】',
+    description: '白衣のプロンプトを英語でコピペ。lab coat・doctor・scientistの基本から、前開きで羽織る、聴診器・クリップボード・メガネの組み合わせ、医師・研究員・薬剤師の描き分け、襟やスーツが崩れる直し方まで成人の作例で解説。',
     targetKeyword: '白衣 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -997,8 +997,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'braid-prompt-guide',
-    title: '三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】',
-    description: '三つ編み・編み込みの英語は braid。一本（single braid）、二本・おさげ（twin braids）、横、フレンチ、フィッシュボーンの英語を一覧でコピペ。前に垂れる・消えるときの直し方も解説します。',
+    title: '三つ編み・おさげプロンプト｜編み込みの英語 braid【コピペ】',
+    description: '三つ編み・編み込み・おさげのプロンプトを英語でコピペ。braid・twin braids・side braid・french braidの違い、フィッシュボーンやハーフアップ編み込み、おさげの長さ別指定、髪が崩れる・消える直し方まで成人の作例で解説。',
     targetKeyword: '編み込み プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1097,6 +1097,30 @@ export const GUIDES: Guide[] = [
     monthlySearchVolume: 0,
   },
   {
+    slug: 'novelai-prompt-extraction-guide',
+    title: 'NovelAI呪文抽出の方法｜画像からプロンプト確認・公式手順',
+    headline: 'NovelAIの呪文抽出・プロンプト確認方法｜公式Inspect Imageの使い方と抽出できない原因',
+    description: 'NovelAIで生成した画像からプロンプト（呪文）を抽出・確認する公式手順を解説。Inspect Imageやドラッグ＆ドロップでの読み込み方、ステルスPNG（PNG Info）の仕組み、JPEG変換やSNS圧縮で抽出できない原因と対処法をまとめます。',
+    targetKeyword: 'novelai 呪文抽出',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'closed-eyes-prompt-guide',
+    title: '目を閉じるプロンプト一覧｜英語 closed eyes・ウィンク【コピペ】',
+    headline: '目を閉じる・ウィンクのプロンプト一覧｜笑顔・下向き・自然な閉じ目の英語【コピペ】',
+    description: '目を閉じるプロンプトを英語でコピペ。closed eyesの基本、笑顔で目を閉じる（^_^）、強く閉じる（><）、ウィンク（one eye closed）、伏し目・下向き、GeminiやChatGPTで自然に目を閉じさせる書き方まで成人の作例で解説。',
+    targetKeyword: '目を閉じる プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'silver-hair-prompt-guide',
+    title: '銀髪・白髪プロンプト一覧｜英語 silver hair・プラチナ【コピペ】',
+    headline: '銀髪・白髪・プラチナブロンドのプロンプト一覧｜英語の使い分けと質感【コピペ】',
+    description: '銀髪・白髪のプロンプトを英語でコピペ。silver hair・white hair・grey hair・platinum blondeの違い、透け感やハイライトの出し方、髪型・瞳の色との組み合わせ、灰色にくすむ・金髪に寄るときの直し方を成人の作例で解説。',
+    targetKeyword: '銀髪 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
     slug: 'hand-pose-prompt-guide',
     title: '手を振る・手を合わせるの英語｜手のポーズのプロンプト【コピペ】',
     description: '手を振るは英語で waving。手を合わせる、手を伸ばす、手を差し伸べる、拍手など手のポーズの英語とプロンプトをコピペ。片手・両手の書き分けと崩れにくい書き方を成人の例で解説します。',
@@ -1175,8 +1199,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'novelai-prompt-guide',
-    title: 'NovelAIのプロンプト・呪文の書き方｜強調・順番・抽出【コピペ】',
-    description: 'NovelAIのプロンプト（呪文）の書き方を、順番、強調の{}と[]、数値強調、除外したい要素、プロンプトガイダンスまでコピペで解説。生成画像からプロンプトを抽出・読み込む公式の方法もまとめます。',
+    title: 'NovelAIプロンプト・呪文の書き方｜強調{}・順番・UC【コピペ】',
+    description: 'NovelAIのプロンプト（呪文）の書き方をコピペで解説。基本の順番、強調の{}と[]、数値強調、Undesired Content（UC・除外要素）、プロンプトガイダンスの調整方法まで成人の作例つきでまとめます。',
     targetKeyword: 'novelai 呪文',
     monthlySearchVolume: 260,
   },
@@ -2020,6 +2044,18 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'reaching-hand-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['anime', 'camera'],
+  },
+  'novelai-prompt-extraction-guide': {
+    tools: ['stable-diffusion', 'chatgpt', 'gemini'],
+    categories: ['anime'],
+  },
+  'closed-eyes-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['anime', 'camera'],
+  },
+  'silver-hair-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['hairstyle', 'anime', 'color'],
   },
   'hand-pose-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],

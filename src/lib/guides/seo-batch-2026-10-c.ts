@@ -31,6 +31,8 @@ export const SEO_BATCH_3_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 銀髪を silver hair と書く例は、このページのうしろに残しています。同じ時点の wiki は、silver hair を廃止し、grey hair か white hair を使うよう案内しています。銀にしたい日は、その案内を先に読んでから、既存の例を借りてください。
 
+銀髪・白髪・プラチナブロンドの使い分けと作例は → [銀髪・白髪プロンプト一覧](/guides/silver-hair-prompt-guide)
+
 メッシュとインナーカラーの英語は、このページの見出しには入れていません。置き方は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。
 
 明るさは色名の前に足します。\`light\`、\`dark\`、\`pale\` です。\`light brown hair\` は明るい茶、\`dark blue hair\` は深い青、\`pale blonde hair\` は薄い金です。色を増やす前に、地の色を一つ決めてください。

@@ -1204,11 +1204,13 @@ Midjourney では人の例から重みを外し、\`close-up portrait, gold neck
     sections: [
       {
         title: 'スーツと白衣の基本',
-        content: `スーツの種類と、男性・女性の書き分けは [スーツの種類・男女別はこちら](/guides/suit-prompt-guide) です。このページは白衣を主にし、スーツは部品の確認だけに残します。「スーツ プロンプト」「白衣 プロンプト」は、服の名前が一語だと形が決まりません。\`suit\` だけだとジャケットで止まり、ネクタイやズボンが平均的な服に溶けます。\`business suit\` も同様で、パーツを続けて書いてください。
+        content: `スーツの種類と、男性・女性の書き分けは [スーツの種類・男女別はこちら](/guides/suit-prompt-guide) です。スーツだけを探している場合は [スーツのプロンプト](/guides/suit-prompt-guide) を見てください。このページは白衣を主にし、スーツは部品の確認だけに残します。「スーツ プロンプト」「白衣 プロンプト」は、服の名前が一語だと形が決まりません。\`suit\` だけだとジャケットで止まり、ネクタイやズボンが平均的な服に溶けます。\`business suit\` も同様で、パーツを続けて書いてください。
+
+白衣の基本は \`lab coat\` です。医師なら \`doctor\`、研究員なら scientist か researcher を自然な英語で一つ足します。前を開けて羽織る日は \`open lab coat\`、聴診器は \`stethoscope\`、クリップボードは \`clipboard\` です。バリエーションの表と追加の作例は、白衣の節のあとに置きます。
 
 成人の仕事着として、\`suit jacket, white dress shirt, necktie, trousers\` までを一組にします。\`formal\` はフォーマルさのタグです。これだけで袖の長さや襟の左右は決まりません。
 
-白衣は \`lab coat\` です。下に着るシャツを書かないと、白衣自体がワンピースになります。コスプレ全般の衣装の分け方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、背の高さで全身を見せるときは [高身長プロンプト](/guides/tall-height-prompt-guide) です。ドレスの種類は [ドレスプロンプト](/guides/dress-prompt-guide) です。挙式のタキシード、モーニング、花嫁と並ぶ場面は [ウェディングのプロンプト](/guides/wedding-prompt-guide) です。このページは、仕事のスーツと白衣の部品を担当します。男性キャラのスーツ・私服の並べ方は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) です。私服やコートを含む服装全般は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
+白衣は \`lab coat\` です。下に着るシャツを書かないと、白衣自体がワンピースになります。前を開けて羽織るなら \`open lab coat\`、聴診器は \`stethoscope\`、手元の板は \`clipboard\` です。コスプレ全般の衣装の分け方は [コスプレプロンプト](/guides/cosplay-prompt-guide)、背の高さで全身を見せるときは [高身長プロンプト](/guides/tall-height-prompt-guide) です。ドレスの種類は [ドレスプロンプト](/guides/dress-prompt-guide) です。挙式のタキシード、モーニング、花嫁と並ぶ場面は [ウェディングのプロンプト](/guides/wedding-prompt-guide) です。このページは、仕事のスーツと白衣の部品を担当します。男性キャラのスーツ・私服の並べ方は [男性キャラのプロンプト一覧](/guides/male-character-prompt-guide) です。私服やコートを含む服装全般は [服装プロンプト一覧](/guides/clothing-prompt-guide) です。
 
 **パーツを書いたスーツ**
 
@@ -1368,7 +1370,100 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, evening gown, cropped feet
 \`\`\`
 
-薬剤師は研究者の例の \`researcher, laboratory\` を、自然な英語の \`pharmacist\` と薬局のカウンターに替えます。白衣とシャツとズボンは同じです。背景の部屋の選び方は [背景プロンプト](/guides/background-prompt-guide) です。`,
+薬剤師は研究者の例の \`researcher, laboratory\` を、自然な英語の \`pharmacist\` と薬局のカウンターに替えます。白衣とシャツとズボンは同じです。背景の部屋の選び方は [背景プロンプト](/guides/background-prompt-guide) です。
+
+### 白衣のバリエーション
+
+白衣の日は、外套の形と小物を一つずつ足します。職業名を三つ同時に強くすると、部屋が混ざります。
+
+| したい形 | 書き方 | 一緒に書くもの |
+|---|---|---|
+| 基本の白衣 | \`lab coat\` | \`white dress shirt, trousers\` |
+| 前開きで羽織る | \`open lab coat\` | 下のシャツが見える |
+| 聴診器 | \`stethoscope\` | 医師の日。研究者には足さない |
+| クリップボード | \`clipboard\` | 手元。両手の持ち物は一つ |
+| 試験管・フラスコ | \`test tube\` / \`flask\` | 研究室。病院の廊下とは分ける |
+| 眼鏡・保護メガネ | \`glasses\` / \`safety goggles\` | 日常の眼鏡か、実験用か一方 |
+| スクラブ＋白衣 | \`medical scrubs, lab coat\` | 上下の実務着の上に外套 |
+| 研究室・病院 | laboratory / hospital corridor | 場所は一つ |
+
+**医師。聴診器と白衣**
+
+\`\`\`
+1 adult woman, adult, doctor, lab coat, white dress shirt, trousers, stethoscope,
+standing, hospital corridor, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+evening gown, cropped feet, clipboard
+\`\`\`
+
+**研究員。試験管と保護メガネ**
+
+\`\`\`
+1 adult man, adult, scientist, lab coat, white dress shirt, trousers,
+safety goggles, test tube, laboratory, full body, bright even lighting
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+stethoscope, hospital corridor, cropped feet
+\`\`\`
+
+**薬剤師。クリップボード**
+
+\`\`\`
+1 adult woman, adult, pharmacist, lab coat, white dress shirt, trousers,
+clipboard, pharmacy counter, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+stethoscope, laboratory, cropped feet
+\`\`\`
+
+**白衣を羽織る成人男性。前開き**
+
+\`\`\`
+1 adult man, adult, open lab coat, white dress shirt, trousers,
+standing, laboratory, upper body, bright even lighting
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+evening gown, closed coat, cropped feet
+\`\`\`
+
+**眼鏡と白衣の成人女性**
+
+\`\`\`
+1 adult woman, adult, glasses, lab coat, white dress shirt, trousers,
+clipboard, hospital corridor, upper body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+safety goggles, evening gown, cropped feet
+\`\`\`
+
+**ChatGPT / Gemini。成人の白衣**
+
+\`\`\`
+成人の女性の医師。白い白衣を閉じたシャツとズボンの上に着る。聴診器を首にかける。
+病院の廊下、全身、柔らかい昼の光。adult。白衣をワンピースにしない。
+\`\`\`
+`,
       },
       {
         title: 'スクラブと看護の制服',
@@ -1475,6 +1570,9 @@ Midjourney では \`business portrait of an adult woman, navy suit jacket, white
       { q: 'ネクタイの形が崩れます', a: '`necktie` をシャツの直後に置き、柄は無地から始めます。重みは `(necktie:1.2)` までです。`bowtie` と同時に強くすると、首元で二種類が混ざります。' },
       { q: '証明写真風の文はどう書きますか？', a: '成人、スーツジャケット、白いシャツ、無地の背景、正面、胸から上、均一な光、を一つの文にします。タグ列よりこの文の方が ChatGPT や Gemini 向きです。作例の集まりは [証明写真](/tag/証明写真) です。' },
       { q: '白衣は英語で何と言いますか？', a: '研究や実験の外套は lab coat、医師の白衣としての言い方は white coat と自然な英語です。上下の実務着は medical scrubs です。ケーシー型は、自然な英語での言い換えとして short-sleeved medical tunic と書きます。公式タグとしては断定しません。' },
+      { q: '白衣は英語のプロンプトで何と書きますか？', a: '基本は lab coat です。下に white dress shirt と trousers を書き、医師なら doctor、研究員なら scientist を一つ足します。スーツだけが欲しい日はスーツのプロンプトのページです。' },
+      { q: '白衣の前を開けて羽織るプロンプトは？', a: 'open lab coat です。下の white dress shirt を残し、lab coat と同時に強くしないでください。閉じた白衣に戻す日は open を外します。' },
+      { q: '医師と研究員の白衣を描き分ける小物は？', a: '医師は stethoscope と病院の廊下、研究員は test tube か flask、safety goggles、laboratory です。小物と場所を両方同時に混ぜると、部屋が平均になります。' },
     ],
   },
 }
