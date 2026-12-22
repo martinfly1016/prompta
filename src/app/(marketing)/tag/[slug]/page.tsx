@@ -43,7 +43,7 @@ const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   'ブロンド': { slug: 'blonde-hair-prompt-guide', title: '金髪のプロンプト｜英語 blonde hair・プラチナ・アッシュ【コピペ】' },
   '黒髪': { slug: 'black-hair-prompt-guide', title: '黒髪のプロンプト一覧｜黒髪ロング・ボブ・マッシュ' },
   '赤髪': { slug: 'hair-color-prompt-guide', title: '髪色のプロンプト一覧｜英語・グラデーション・2色【コピペ】' },
-  '銀髪': { slug: 'hair-color-prompt-guide', title: '髪色のプロンプト一覧｜英語・グラデーション・2色【コピペ】' },
+  '銀髪': { slug: 'silver-hair-prompt-guide', title: '銀髪・白髪プロンプト一覧｜英語 silver hair・プラチナ【コピペ】' },
   'ハーフアップ': { slug: 'half-up-hair-prompt-guide', title: 'ハーフアップのプロンプト｜英語・お団子【コピペOK】' },
   'お団子': { slug: 'half-up-hair-prompt-guide', title: 'ハーフアップのプロンプト｜英語・お団子【コピペOK】' },
   'マルチカラー': { slug: 'hair-color-prompt-guide', title: '髪色のプロンプト一覧｜英語・グラデーション・2色【コピペ】' },
@@ -64,9 +64,9 @@ const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   'ストレート': { slug: 'long-hair-prompt-guide', title: 'ロングヘアのプロンプト｜英語 long hair・超ロング・種類【コピペ】' },
   'ストレートヘア': { slug: 'long-hair-prompt-guide', title: 'ロングヘアのプロンプト｜英語 long hair・超ロング・種類【コピペ】' },
   '黒髪ロング': { slug: 'long-hair-prompt-guide', title: 'ロングヘアのプロンプト｜英語 long hair・超ロング・種類【コピペ】' },
-  '編み込み': { slug: 'braid-prompt-guide', title: '三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】' },
-  '三つ編み': { slug: 'braid-prompt-guide', title: '三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】' },
-  'おさげ': { slug: 'braid-prompt-guide', title: '三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】' },
+  '編み込み': { slug: 'braid-prompt-guide', title: '三つ編み・おさげプロンプト｜編み込みの英語 braid【コピペ】' },
+  '三つ編み': { slug: 'braid-prompt-guide', title: '三つ編み・おさげプロンプト｜編み込みの英語 braid【コピペ】' },
+  'おさげ': { slug: 'braid-prompt-guide', title: '三つ編み・おさげプロンプト｜編み込みの英語 braid【コピペ】' },
   '前髪': { slug: 'bangs-prompt-guide', title: '前髪プロンプト一覧｜ぱっつん・分け目の英語呪文【コピペOK】' },
   'ぱっつん': { slug: 'bangs-prompt-guide', title: '前髪プロンプト一覧｜ぱっつん・分け目の英語呪文【コピペOK】' },
   '姫カット': { slug: 'bangs-prompt-guide', title: '前髪プロンプト一覧｜ぱっつん・分け目の英語呪文【コピペOK】' },
@@ -153,7 +153,7 @@ const TAG_TO_GUIDE: Record<string, { slug: string; title: string }> = {
   '服装': { slug: 'clothing-prompt-guide', title: '服装・衣装プロンプト一覧｜女性・男性の服の英語【コピペ】' },
   'ファッション': { slug: 'fashion-style-prompt-guide', title: 'ファッション系統のプロンプト｜ストリート・Y2K・量産型【コピペ】' },
   '薄暗い': { slug: 'dark-room-prompt-guide', title: '暗い部屋プロンプト｜薄暗い室内・夜の照明の英語呪文【コピペOK】' },
-  '白衣': { slug: 'suit-lab-coat-prompt-guide', title: '白衣・スーツのプロンプト｜医師・研究者の英語【コピペOK】' },
+  '白衣': { slug: 'suit-lab-coat-prompt-guide', title: '白衣プロンプト一覧｜英語 lab coat・医師・研究員【コピペ】' },
 }
 
 const TAG_ALSO_GUIDES: Record<string, { slug: string; title: string; description: string }> = {

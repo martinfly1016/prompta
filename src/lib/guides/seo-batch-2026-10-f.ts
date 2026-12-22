@@ -875,7 +875,101 @@ twintails, single braid, ponytail
 入れないもの: ${NEGATIVE_AGE}、崩れた手、文字。
 \`\`\`
 
-正面のままにすると、編み目が胸の前へ落ちます。横から見て、二本が肩に乗っているかを先に確認してください。`,
+正面のままにすると、編み目が胸の前へ落ちます。横から見て、二本が肩に乗っているかを先に確認してください。
+
+### おさげ（twin braids）と三つ編みの違い・使い分け
+
+おさげは、二本を下ろした呼び方です。英語の出発点は \`twin braids\` です。一本の三つ編みは \`single braid\`、横は \`side braid\`、後頭部から編む編み込みは \`french braid\` です。同じ \`braid\` でも、本数と位置を書かないと形が毎回変わります。
+
+| 日本語 | 英語 | 使い分け |
+|---|---|---|
+| おさげ・二本三つ編み | \`twin braids\` | 左右に二本。結ぶだけならツインテールのページ |
+| 低いおさげ | low twin braids | 自然な英語。肩に乗る高さ |
+| 一本の三つ編み | \`single braid\` | 後ろか片方の肩 |
+| 横の一本 | \`side braid\` | 片方だけ |
+| 編み込み | \`french braid\` | 後頭部から地肌に沿って編む |
+| フィッシュボーン | \`fishtail braid\` | 自然な英語。一本の細い編み |
+| 頭の周りの輪 | \`crown braid\` | 斜めから輪を見せる |
+| 編んだ一本結び | \`braided ponytail\` | 編んでから結ぶ |
+| 編み込みハーフアップ | half up braid | 自然な英語。上だけ編む |
+
+**成人の二本おさげ。長さは腰まで**
+
+\`\`\`
+1 adult woman, adult, long hair, twin braids, low twin braids,
+black hair, white blouse, long skirt, upper body, from side, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, single braid, ponytail
+\`\`\`
+
+**大人っぽいサイドブレイド**
+
+\`\`\`
+1 adult woman, adult, long hair, side braid, brown hair,
+white blouse, cardigan, from side, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twin braids, twintails
+\`\`\`
+
+**編み込みハーフアップ**
+
+\`\`\`
+1 adult woman, adult, long hair, half up braid, french braid,
+black hair, white blouse, from side, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+ponytail, twin braids
+\`\`\`
+
+**フィッシュボーンとロングヘア**
+
+\`\`\`
+1 adult woman, adult, long hair, fishtail braid, brown hair,
+white blouse, from behind, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twin braids, ponytail
+\`\`\`
+
+**銀髪の三つ編み**
+
+\`\`\`
+1 adult woman, adult, silver hair, long hair, single braid,
+white blouse, from side, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twin braids, blonde hair
+\`\`\`
+
+**ChatGPT / Gemini。おさげの成人女性**
+
+\`\`\`
+成人の女性。黒い長い髪を、肩に乗る低い二本のおさげに編む。
+白いブラウスと長いスカート。横から上半身。結ぶだけの二本にはしない。adult。
+\`\`\`
+`,
       },
       {
         title: '位置で選ぶ',
@@ -1063,6 +1157,18 @@ Avoid: ${NEGATIVE_AGE}
       {
         q: '一本のはずが二本になります',
         a: '`twin braids` と `twintails` をネガティブに入れ、ポジティブは `single braid` だけにしてください。',
+      },
+      {
+        q: 'おさげは英語のプロンプトで何と書きますか？',
+        a: '編むおさげは twin braids です。低い位置なら low twin braids と自然な英語を足します。結ぶだけで編まない二本は、ツインテールの low twintails です。',
+      },
+      {
+        q: '三つ編みと編み込み（french braid）はどう違いますか？',
+        a: '三つ編みの総称は braid で、一本なら single braid、二本なら twin braids です。french braid は後頭部から地肌に沿って編み込む形です。同じ強さに並べると、後ろの一本と編み込みが混ざります。',
+      },
+      {
+        q: '三つ編みが途中でほどけたり消えたりするときの対策は？',
+        a: 'from side か from behind で編み目を見せ、long hair を残します。single braid と twin braids の二重指定をやめ、手や持ち物を一旦外してください。リボンは hair ribbon を一つまでです。',
       },
     ],
   },

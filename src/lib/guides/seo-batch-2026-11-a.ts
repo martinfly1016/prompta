@@ -21,6 +21,8 @@ export const SEO_BATCH_9_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 目線の語は、顔の向きが決まってから足します。手を振りながらこちらを見る日は、手の動作を [手のポーズのプロンプト](/guides/hand-pose-prompt-guide) で一つにします。
 
+目を閉じる・ウィンクの英語と作例は → [目を閉じるプロンプト一覧](/guides/closed-eyes-prompt-guide)
+
 **顔の向きと目線の違い**
 
 顔の向きは、正面、斜め、横顔、後ろ姿です。目線は、その顔の上で黒目がどこを見ているかです。向きの一覧は [構図・アングル・顔の向きプロンプト](/guides/composition-angle-prompt-guide) の、顔の向きの節です。カメラの高さは、向きとも目線とも別です。
