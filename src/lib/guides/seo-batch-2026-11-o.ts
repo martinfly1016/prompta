@@ -790,7 +790,112 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 standing, chair, crossed legs
 \`\`\`
 
-あぐらのファイルに \`seiza\` を残さないでください。足が両方の形を取ろうとして増えます。`,
+あぐらのファイルに \`seiza\` を残さないでください。足が両方の形を取ろうとして増えます。
+
+| あぐらの変形 | 書き方 | メモ |
+|---|---|---|
+| 基本のあぐら | sitting cross-legged | 自然な英語。床とセット |
+| 古い呼び方 | indian style | 新しく書くときは使わない。sitting cross-legged を優先 |
+| 片膝を立てる | one knee up | 自然な英語。もう片方は組んだまま |
+| 手は膝 | hands on knees | 自然な英語。指を隠す |
+| 頬杖 | chin on hand | 自然な英語。あぐらとセット |
+| あぐらで読む | reading while cross-legged | 自然な英語。本は一つ |
+| 座布団・畳 | floor cushion / tatami | 場所は一つ |
+| ソファ | sitting cross-legged on sofa | 自然な英語。床の語は外す |
+| 屋外 | sitting cross-legged, outdoor | 敷物は一つ |
+
+### あぐら（cross-legged）と椅子で足を組む（crossed legs）の違い
+
+あぐらは、床や座面の上で両脚を前で交差させる形です。英語は sitting cross-legged です。椅子で片脚をもう片方の上に重ねる形は \`crossed legs\` です。\`crossed legs\` だけだと、椅子の脚組みに寄ることがあります。床のあぐらの日は sitting on floor と sitting cross-legged をセットにし、椅子の脚組みの日は sitting on chair と crossed legs をセットにします。両方を同じファイルに残すと、家具の中に脚が溶けます。
+
+**片膝を立てる。成人女性**
+
+\`\`\`
+1 adult woman, adult, sitting on floor, sitting cross-legged, one knee up,
+white blouse, long skirt, hands on lap, full body, eye level,
+simple room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**頬杖のあぐら。成人男性**
+
+\`\`\`
+1 adult man, adult, sitting on floor, sitting cross-legged, chin on hand,
+shirt, trousers, full body, eye level, simple room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**あぐらで本を読む**
+
+\`\`\`
+1 adult woman, adult, sitting on floor, sitting cross-legged,
+reading while cross-legged, holding book, closed book,
+cardigan, long skirt, full body, simple room, indoor light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs, extra fingers
+\`\`\`
+
+**畳の座布団**
+
+\`\`\`
+1 adult man, adult, sitting cross-legged, floor cushion, tatami,
+shirt, long trousers, hands on knees, full body, simple room
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+**ソファのあぐら**
+
+\`\`\`
+1 adult woman, adult, sitting cross-legged on sofa,
+knit sweater, long skirt, hands on lap, full body, eye level,
+living room, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, sitting on floor, extra legs
+\`\`\`
+
+**屋外の敷物**
+
+\`\`\`
+1 adult man, adult, sitting cross-legged, camping mat, outdoor,
+jacket, long trousers, hands on knees, full body, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+standing, chair, extra legs
+\`\`\`
+
+変形を足す日は、基本のあぐらが三枚そろってからです。片膝と頬杖を同じ強さにすると、腕と脚が増えます。今日の変形は一つです。`,
       },
       {
         title: '正座は英語で？— seiza / kneeling',
@@ -834,7 +939,17 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 standing, chair, extra legs
 \`\`\`
 
-正座のファイルに、あぐらや地べたの語を残さないでください。膝が両方の形を取ります。`,
+正座のファイルに、あぐらや地べたの語を残さないでください。膝が両方の形を取ります。
+
+| 正座の変形 | 書き方 | メモ |
+|---|---|---|
+| 正座 | \`seiza\` | 短い語。畳は一つ |
+| 割座 | \`wariza\` | 短い語。足を左右へ崩す |
+| 足を崩した正座 | sitting with legs to the side | 自然な英語。正座のあとで崩す |
+| 正座＋手は膝 | \`seiza, hands on lap\` | 手は一箇所 |
+| 正座＋手は腿 | seiza, hands on thighs | 自然な英語。膝の手と同時にしない |
+
+割座と、足を横へ流す形を同じ強さにすると、足首の向きが平均になります。今日の崩し方は一つです。`,
       },
       {
         title: '椅子、床、正座、あぐら',
@@ -887,7 +1002,17 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 standing, chair, extra legs
 \`\`\`
 
-正座の日は、あぐらの語を消して \`seiza\` を一つにします。両方を残すと、膝の向きが平均になります。`,
+正座の日は、あぐらの語を消して \`seiza\` を一つにします。両方を残すと、膝の向きが平均になります。
+
+| 椅子の座り方 | 書き方 | メモ |
+|---|---|---|
+| 椅子に座る | \`sitting on chair\` | 場所。足の形は次の行 |
+| 足を組む | \`crossed legs\` | 椅子とセット。床のあぐらとは分ける |
+| 脚を揃える | legs together | 自然な英語。長いスカート向き |
+| 背にもたれる | leaning back | 自然な英語。立ちの語は外す |
+| 椅子に後ろ向き | sitting backwards on chair | 自然な英語。背もたれに腕。成人の日常着 |
+
+足を組む日は、あぐらの sitting cross-legged を消します。後ろ向きに座る日は、正面の looking at viewer と同時に強くしないでください。`,
       },
       {
         title: '斜め、ベンチ、手の位置',
@@ -1102,6 +1227,22 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, standing
       {
         q: '正座とあぐらは英語で何と書きますか？',
         a: '正座は seiza です。自然な英語では sitting on one\'s heels、または kneeling と書きます。あぐらは sitting cross-legged と自然な英語で、床とセットにします。両方を同じ強さにすると、膝の向きが平均になります。',
+      },
+      {
+        q: 'あぐらは英語のプロンプトで何と書きますか？',
+        a: 'sitting cross-legged です。床なら sitting on floor とセットにします。椅子で足を組む crossed legs とはファイルを分けてください。',
+      },
+      {
+        q: 'indian style はプロンプトで使ってもいいですか？',
+        a: '古い一覧に残っている呼び方です。国の名前に座り方を結びつけているので、新しく書くときは sitting cross-legged を使います。',
+      },
+      {
+        q: '正座と kneeling の違いは？',
+        a: '正座は seiza です。kneeling だけだと片膝になることがあります。正座の日は seiza を先にし、kneeling は補助にします。',
+      },
+      {
+        q: '椅子に座ると足が崩れるときの対策は？',
+        a: 'sitting on chair を人数の直後へ移し、足の形は crossed legs か legs together の一方にします。床のあぐらの語が残っていないかを見て、ネガティブに extra legs を残します。',
       },
     ],
   },

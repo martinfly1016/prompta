@@ -698,6 +698,8 @@ jewelry, necklace, pendant, choker, text, logo
 
 銀髪・白髪とプラチナの境界の作例は → [銀髪・白髪プロンプト一覧](/guides/silver-hair-prompt-guide)
 
+茶髪の濃淡（明るい茶髪・暗い茶髪）の作例は [茶髪プロンプト一覧](/guides/brown-hair-prompt-guide) ガイドで詳しく解説しています。
+
 **重み。地は blonde hair だけ**
 
 Stable Diffusion では、丸括弧で 1.2 を一つ。NovelAI の強調は \`{blonde hair}\` で、この丸括弧とは同時に書きません。モデルによって効き方が違います。

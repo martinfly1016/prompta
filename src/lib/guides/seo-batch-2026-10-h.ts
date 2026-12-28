@@ -1131,7 +1131,7 @@ ${NEGATIVE_BODY}, fewer digits, extra digits, fused fingers, mutated hands, shor
       },
       {
         title: '物を持つ',
-        content: `持つものは一つです。\`holding cup\`、\`holding phone\`、\`holding book\`、\`holding umbrella\` です。剣は \`holding sword\` で、部品の詳細は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) に渡します。両手で持つは holding with both hands と自然な英語です。公式タグとしては断定しません。モデルによって効きが弱いことがあります。そのときは \`holding cup\` のように、持つ物を一つに戻してください。
+        content: `持つものは一つです。\`holding cup\`、\`holding phone\`、\`holding book\`、\`holding umbrella\` です。剣は \`holding sword\` で、部品の詳細は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide) に渡します。持ち物別の英語と片手・両手の作例は [物を持つ・手に持つプロンプト](/guides/holding-object-prompt-guide) ガイドで詳しく解説しています。両手で持つは holding with both hands と自然な英語です。公式タグとしては断定しません。モデルによって効きが弱いことがあります。そのときは \`holding cup\` のように、持つ物を一つに戻してください。
 
 電話と本を同時に書かないでください。手が二つ必要になり、指が融合します。傘は、持っている手と、もう片方の手を下ろすことを書いてください。
 

@@ -149,7 +149,7 @@ revealing clothes
       },
       {
         title: 'ボトムス一覧',
-        content: `ボトムスは、パンツかスカートかを一つに決めます。両方を同じ強さにすると、裾が融合します。スカートは \`long skirt\`、\`pleated long skirt\`、\`knee-length skirt\`、\`midi skirt\` のように、膝から下へ布がある呼び方を使います。
+        content: `ボトムスは、パンツかスカートかを一つに決めます。両方を同じ強さにすると、裾が融合します。スカートは \`long skirt\`、\`pleated long skirt\`、\`knee-length skirt\`、\`midi skirt\` のように、膝から下へ布がある呼び方を使います。スカートの形・丈・柄の作例は [スカートプロンプト一覧](/guides/skirt-prompt-guide) ガイドで詳しく解説しています。
 
 | 英語タグ | 日本語 | メモ |
 |---|---|---|
