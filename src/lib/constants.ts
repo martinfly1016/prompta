@@ -1122,8 +1122,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hand-pose-prompt-guide',
-    title: '手を振る・手を合わせるの英語｜手のポーズのプロンプト【コピペ】',
-    description: '手を振るは英語で waving。手を合わせる、手を伸ばす、手を差し伸べる、拍手など手のポーズの英語とプロンプトをコピペ。片手・両手の書き分けと崩れにくい書き方を成人の例で解説します。',
+    title: '手を合わせる・手のポーズの英語｜合掌・拍手・手を組む【コピペ】',
+    description: '手を合わせるは英語で own hands together / palms together。合掌、拍手（clapping）、手を組む、手を上げるなど手のポーズの英語とプロンプトをコピペ。手を振る・手を伸ばすは専用ガイドへ。成人の例で解説します。',
     targetKeyword: '手のポーズ プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1501,8 +1501,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'shoes-prompt-guide',
-    title: '靴のプロンプト｜ローファー・ブーツ・パンプスの英語【コピペ】',
-    description: '靴のプロンプトを英語でコピペ。ローファーの英語は loafers。ブーツ、パンプス、スニーカーの書き方と、靴が切れる・左右が違うときの直し方を成人向けに解説します。',
+    title: '靴プロンプト一覧｜ローファー・ブーツ・パンプスの英語【コピペ】',
+    description: '靴のプロンプトを種類別の英語一覧でコピペ。ローファー（loafers）、ブーツ・ロングブーツ・厚底ブーツ、パンプス・ハイヒール、スニーカー、革靴、サンダルの書き分け、靴が切れる・左右が違うときの直し方を成人の作例で解説。',
     targetKeyword: '靴 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1641,9 +1641,9 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'sitting-pose-prompt-guide',
-    title: '座り方のプロンプト｜あぐら・正座・椅子・並んで座る【コピペ】',
-    description: '座り方のプロンプトを英語でコピペ。あぐらは cross-legged、正座は seiza。椅子に座る、床・地べたに座る、横座り、二人で並んで座る書き方と、足が折れるときの直し方を解説します。',
-    targetKeyword: '座り方 プロンプト',
+    title: 'あぐら・座り方プロンプト｜cross-legged・正座・椅子【コピペ】',
+    description: 'あぐらのプロンプトは英語で sitting cross-legged。あぐらをかく・胡坐、正座（seiza）、椅子に座る、床に座る、並んで座る座り方の英語と、足が崩れる・脚が増えるときの直し方を成人の作例でコピペ解説。',
+    targetKeyword: 'あぐら プロンプト',
     monthlySearchVolume: 0,
   },
   {
@@ -1779,6 +1779,30 @@ export const GUIDES: Guide[] = [
     title: 'ファッション系統のプロンプト｜ストリート・Y2K・量産型【コピペ】',
     description: 'ストリート、Y2K、パンク、ゴシック、ガーリー、量産型、韓国風などファッション系統の英語プロンプトを全身コーデでコピペ。系統が出ないときの直し方も解説します。',
     targetKeyword: 'ファッション プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'brown-hair-prompt-guide',
+    title: '茶髪プロンプト一覧｜英語 brown hair・明るい茶髪【コピペ】',
+    headline: '茶髪のプロンプト一覧｜英語 brown hair・明るい茶髪・暗い茶髪【コピペ】',
+    description: '茶髪のプロンプトを英語でコピペ。茶髪は brown hair。明るい茶髪（light brown hair）、暗い茶髪（dark brown hair）、栗色・チョコブラウン、ミルクティー・アッシュブラウンの違い、茶髪が金髪や黒髪になるときの直し方を成人の作例で解説。',
+    targetKeyword: '茶髪 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'skirt-prompt-guide',
+    title: 'スカートプロンプト一覧｜プリーツ・フレア・丈の英語【コピペ】',
+    headline: 'スカートのプロンプト一覧｜プリーツ・フレア・ロング丈の英語【コピペ】',
+    description: 'スカートのプロンプトを英語でコピペ。プリーツスカート（pleated skirt）、フレア・Aライン・タイト・マーメイド・ロング・膝丈の種類、素材と柄、スカートをつまむ・風になびく作例、丈が変わるときの直し方を成人女性の作例で解説。',
+    targetKeyword: 'プリーツスカート プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'holding-object-prompt-guide',
+    title: '物を持つ・手に持つプロンプト｜英語 holding・スマホ・本【コピペ】',
+    headline: '物を持つ・手に持つプロンプト一覧｜英語 holding・スマホ・本・傘【コピペ】',
+    description: '手に持つ・物を持つプロンプトを英語でコピペ。holding の基本構文から、スマホ・本・マグカップ・傘・花束・バッグなど持ち物別の英語一覧、片手・両手の指定、物が消える・指と溶ける崩れの直し方まで成人の作例で解説。',
+    targetKeyword: '手に持つ プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2432,6 +2456,18 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'fashion-style-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['clothing', 'costume'],
+  },
+  'brown-hair-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['hairstyle', 'anime', 'color'],
+  },
+  'skirt-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['clothing', 'costume'],
+  },
+  'holding-object-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['anime', 'camera'],
   },
 }
 

@@ -914,7 +914,34 @@ person, people, text, buildings
 
 重みは目安です。\`(loafers:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(loafers:1.2\\)\` と書きます。NovelAI の強調は \`{loafers}\` と \`[loafers]\` です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。縦長を文末の \`--ar\` で足せるツールがあります。使えるかは公式ドキュメントを確認してください。
 
-一枚につき、靴の種類を一つ、色を一つ、見せ方を一つです。ローファーとスニーカーとブーツを同じ強さにすると、左右で違う靴になります。比較は、服と立ち位置を固定して、靴の名詞だけを差し替えます。`,
+一枚につき、靴の種類を一つ、色を一つ、見せ方を一つです。ローファーとスニーカーとブーツを同じ強さにすると、左右で違う靴になります。比較は、服と立ち位置を固定して、靴の名詞だけを差し替えます。
+
+スカートと合わせる日は [スカートのプロンプト](/guides/skirt-prompt-guide)、全身で靴まで入れる構図は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide) です。`,
+      },
+      {
+        title: '靴の種類と英語一覧',
+        content: `種類の名前を先に一つ決めます。下の表は、検索で先に欲しい英語の早見です。既存の「靴の種類」の表はそのまま残しています。同じ行を削ってはいません。
+
+| 日本語 | 英語 | メモ |
+|---|---|---|
+| ローファー | \`loafers\` | ひもの無い革靴 |
+| スニーカー | \`sneakers\` | 低い履き口 |
+| ブーツ | \`boots\` | 総称。丈は次の行 |
+| アンクルブーツ | \`ankle boots\` | 足首まで |
+| ロングブーツ | knee boots / knee-high boots | 自然な英語。膝まで |
+| サイハイブーツ | thigh boots | 自然な英語。作例では膝までの筒を使う |
+| 厚底ブーツ | \`platform boots\` | 底は横から |
+| パンプス | \`pumps\` | かかとは低めか中くらい |
+| ハイヒール | high heels | 自然な英語。作例では低めのかかと |
+| 革靴 | dress shoes / leather shoes | 自然な英語。スーツと合わせる |
+| サンダル | \`sandals\` | 街の歩行。帯は一つ |
+| ミュール | mules | 自然な英語。かかとが無い |
+| 下駄 | \`geta\` | 和装 |
+| 草履 | \`zori\` | 和装の礼装寄り |
+| スリッパ | \`slippers\` | 室内 |
+| 長靴 | \`rain boots\` | 雨の街 |
+
+今日の種類は一つです。表の二行を同じ強さにすると、左右で違う靴になります。`,
       },
       {
         title: 'ローファーは英語で？— loafers',
@@ -1006,7 +1033,72 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 extra people, cropped feet, short skirt, text, logo
 \`\`\`
 
-ハイカットが普通のスニーカーに戻るときは、high-top が文の後ろに落ちています。靴の語を服の直後へ移し、低い履き口の語が残っていれば消します。ニーブーツが足首で止まるときは、スカートやコートが靴を隠しています。裾を膝上で止めず、靴の筒が横から見える立ち位置に戻してください。`,
+ハイカットが普通のスニーカーに戻るときは、high-top が文の後ろに落ちています。靴の語を服の直後へ移し、低い履き口の語が残っていれば消します。ニーブーツが足首で止まるときは、スカートやコートが靴を隠しています。裾を膝上で止めず、靴の筒が横から見える立ち位置に戻してください。
+
+### 革靴（dress shoes / leather shoes）
+
+仕事の革靴は、dress shoes か leather shoes と自然な英語で一つです。ローファーはひもの無い革靴なので、ひもがある日は dress shoes を先にします。スーツの全体は [スーツのプロンプト](/guides/suit-prompt-guide) です。
+
+\`\`\`
+1 adult man, adult, suit jacket, white shirt, necktie, trousers,
+dress shoes, leather shoes, standing, full body, shoes visible, from the side,
+office lobby, soft daylight, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, sneakers, mismatched shoes, text, logo
+\`\`\`
+
+### スニーカー・運動靴（sneakers / running shoes）
+
+普段の運動靴は \`sneakers\` です。走る靴に寄せたい日は running shoes と自然な英語を一つ足します。印とメーカー名は書きません。
+
+\`\`\`
+1 adult woman, adult, jacket, long pants, sneakers, running shoes,
+standing, full body, shoes visible, from the side,
+park path, daytime, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, loafers, logo, text
+\`\`\`
+
+### サンダル・ミュール（sandals / mules）
+
+街のサンダルは \`sandals\`、かかとの無いミュールは mules と自然な英語です。帯は一つ。靴下やタイツを合わせる日は、服の組み合わせとして短く書くだけです。
+
+\`\`\`
+1 adult woman, adult, blouse, long skirt, sandals,
+standing, full body, shoes visible, from the side,
+city sidewalk, daytime, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, sneakers, text, logo
+\`\`\`
+
+\`\`\`
+1 adult woman, adult, knit, midi skirt, mules,
+standing, full body, shoes visible, from the side,
+simple background, soft daylight, no text, no logo
+\`\`\`
+
+ネガティブ:
+
+\`\`\`
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra people, cropped feet, sandals, text, logo
+\`\`\`
+`,
       },
       {
         title: 'ブーツのプロンプト（ロングブーツ・ショートブーツ・厚底ブーツ・冬のブーツ）',
@@ -1368,6 +1460,22 @@ ChatGPT や Gemini や、FLUX のように文章で書くときは、誰が成�
       {
         q: 'ローファーは英語で何と言いますか？',
         a: 'loafers です。ひもが無い革靴の総称です。penny loafers、tassel loafers、bit loafers は自然な英語で、飾りで分けます。ブランド名は書きません。画面は全身にして、足を切らないでください。',
+      },
+      {
+        q: '靴は英語のプロンプトで何と書きますか？',
+        a: '総称は shoes です。種類まで決めるときは loafers、sneakers、boots、pumps のように名詞を一つ置きます。shoes だけだと、形が平均になります。',
+      },
+      {
+        q: '革靴を指定する英語タグは？',
+        a: 'dress shoes か leather shoes と自然な英語で一つです。ひもの無い革靴は loafers です。スニーカーの語が残っていると、礼装の日でも足元が私服に戻ります。',
+      },
+      {
+        q: '厚底ブーツ・ロングブーツの英語プロンプトは？',
+        a: '厚底ブーツは platform boots、ロングブーツは knee-high boots か knee boots です。筒は膝までで止め、底の厚みは横から見える立ち位置にします。',
+      },
+      {
+        q: '全身で靴まで切れないように描くコツは？',
+        a: 'full body、standing、shoes visible、from the side をセットで書きます。胸から上の指定を消し、裾を短くして靴を出そうとしないでください。',
       },
     ],
   },
