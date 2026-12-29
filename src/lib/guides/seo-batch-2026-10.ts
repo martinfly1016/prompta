@@ -44,6 +44,8 @@ export const SEO_BATCH_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 同じ顔の三面図は [キャラクターシートのプロンプト](/guides/character-sheet-prompt-guide)、黒目の向きは [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide)、目の色と虹彩は [目・瞳のプロンプト一覧](/guides/eye-prompt-guide) です。役割は一行で分けます。目線のページは黒目の方向、目のページは色と形の作り、このページは表情です。泣きぼくろや口元の点は表情ではなく特徴です。位置の英語は [ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。
 
+眉の形・太さ・角度の英語と作例は → [眉毛プロンプト一覧](/guides/eyebrow-prompt-guide)
+
 語は、よく使われる書き方です。公式タグとしては断定しません。モデルによって効き方が違います。2026年11月時点の書き方です。仕様は変わることがあります。`,
       },
       {
@@ -708,7 +710,9 @@ long neck, twisted neck, extra knees
 
 人物のうしろに背景を付ける場合と、背景だけを描く場合ではネガティブが違います。写真から背景を消す・置き換える作業は生成とは別で、[背景削除](/prompt/background-removal-transparent-png) と [スタジオ背景への置き換え](/prompt/background-replace-studio-neutral) が写真加工側の実例です。
 
-色の指定そのものは [色プロンプト](/guides/color-prompt-guide)、タグの一覧は [背景](/tag/背景) です。室内を暗くする光源と、黒く潰さない書き方は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) に分けてあります。うしろの通行人や観客は [モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide) です。`,
+色の指定そのものは [色プロンプト](/guides/color-prompt-guide)、タグの一覧は [背景](/tag/背景) です。室内を暗くする光源と、黒く潰さない書き方は [暗い部屋プロンプト](/guides/dark-room-prompt-guide) に分けてあります。うしろの通行人や観客は [モブ・群衆のプロンプト](/guides/mob-crowd-prompt-guide) です。
+
+電車内の座席・吊り革・車窓の英語と作例は → [電車内プロンプト一覧](/guides/train-interior-prompt-guide)`,
       },
       {
         title: '単色・スタジオ・ぼかし',

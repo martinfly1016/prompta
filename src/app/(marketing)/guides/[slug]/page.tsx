@@ -45,6 +45,7 @@ import { SEO_BATCH_42_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-k'
 import { SEO_BATCH_43_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-l'
 import { SEO_BATCH_44_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-m'
 import { SEO_BATCH_45_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-n'
+import { SEO_BATCH_46_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-o'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { getPromptsByTool, type NormalizedPrompt } from '@/lib/data'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
@@ -132,6 +133,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_43_GUIDE_CONTENT,
   ...SEO_BATCH_44_GUIDE_CONTENT,
   ...SEO_BATCH_45_GUIDE_CONTENT,
+  ...SEO_BATCH_46_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {

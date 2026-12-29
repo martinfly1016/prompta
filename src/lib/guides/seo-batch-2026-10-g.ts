@@ -1662,6 +1662,8 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, short dress
 
 目を閉じる・ウィンクの英語と作例は → [目を閉じるプロンプト一覧](/guides/closed-eyes-prompt-guide)
 
+眉の形・太さ・角度の英語と作例は → [眉毛プロンプト一覧](/guides/eyebrow-prompt-guide)
+
 登場人物は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。顔が小さいと目の指定は全部負けます。確認するときは \`portrait\` か \`close-up\` にします。構図の軸は [構図・アングルのプロンプト一覧](/guides/composition-angle-prompt-guide)、眉と口と表情差分は [表情プロンプト](/guides/stable-diffusion-expression-prompt) です。目の下の点は目の色ではなく、[ほくろ・そばかすのプロンプト](/guides/mole-freckles-prompt-guide) です。
 
 **色から視線まで**
