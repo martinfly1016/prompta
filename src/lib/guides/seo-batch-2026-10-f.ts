@@ -1181,6 +1181,8 @@ Avoid: ${NEGATIVE_AGE}
 
 長さのページは [ロングヘアプロンプト](/guides/long-hair-prompt-guide)、髪型の全体は [髪型プロンプト](/guides/hairstyle-prompt-guide)、左右の上だけを結ぶ形は [ツーサイドアップのプロンプト](/guides/two-side-up-prompt-guide)、成人男性の前髪は [男性の髪型プロンプト](/guides/male-hairstyle-prompt-guide) です。前髪だけに筋を入れる書き方は [メッシュ・インナーカラーのプロンプト](/guides/mesh-inner-color-hair-prompt-guide) です。目の形と一緒に調整するときは [表情プロンプト](/guides/stable-diffusion-expression-prompt) を見て、前髪のタグと目を隠すタグを同時に強くしないでください。
 
+一本に結ぶ高さ・長さ・動きの英語と作例は → [ポニーテールプロンプト](/guides/ponytail-prompt-guide)
+
 登場人物は大人です。\`1 adult woman\` から書き、\`adult\` を残します。
 
 **ぱっつんの土台**

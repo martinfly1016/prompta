@@ -1424,8 +1424,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hat-prompt-guide',
-    title: '帽子のプロンプト｜種類別の英語一覧・キャップ・ベレー帽【コピペ】',
-    description: '帽子のプロンプトを種類別の英語一覧でコピペ。キャップ、ベレー帽、ニット帽、麦わら帽子、つば広、魔女帽子、サンタ帽まで、かぶり方と髪との境目の直し方も解説します。',
+    title: '帽子プロンプト一覧｜ニット帽・ベレー帽とポーズ【コピペ】',
+    description: '帽子の英語は hat。ニット帽（beanie）、ベレー帽、キャップ、キャスケット、麦わら帽子の種類別英語と、帽子を押さえる・脱ぐ・手に持つポーズ、帽子が透けるときの直し方を成人の作例でコピペ解説。',
     targetKeyword: '帽子 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1466,8 +1466,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hoodie-prompt-guide',
-    title: 'パーカーのプロンプト｜フード・ジップ・オーバーサイズ',
-    description: 'パーカーのプロンプトを、プルオーバー、ジップ、オーバーサイズ、マウンテンパーカーとの違い、無地と文字なしの柄、フードの上げ下げ、長い袖、ジャケットの下の重ね着、色と素材まで解説。大人の着こなしと、フードや紐が崩れるときの直し方つき。',
+    title: 'パーカープロンプト｜英語 hoodie・フードありなし【コピペ】',
+    description: 'パーカーの英語は hoodie、フードをかぶるのは hood up。プルオーバー、ジップパーカー、オーバーサイズ、色と重ね着、フードや紐が崩れるときの直し方を成人の作例でコピペ解説。',
     targetKeyword: 'パーカー プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1585,8 +1585,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'miko-prompt-guide',
-    title: '巫女服のプロンプト｜巫女の英語・白衣と緋袴【コピペ】',
-    description: '巫女服のプロンプトと巫女の英語（miko・shrine maiden）を、白衣と緋袴、千早、足袋と草履、架空の境内までコピペで解説。袴がスカートになるときの直し方つき。',
+    title: '巫女・巫女服プロンプト｜英語 miko・巫女装束一覧【コピペ】',
+    description: '巫女服のプロンプトを英語でコピペ。巫女は miko、白衣（hakui）と緋袴（red hakama）、リボン、巫女装束の組み合わせ、正月や初詣の境内の作例、装束が崩れるときの直し方を成人の例で解説。',
     targetKeyword: '巫女 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1627,8 +1627,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'ponytail-prompt-guide',
-    title: 'ポニーテールプロンプト｜英語 ponytail・高い・低い結び【コピペ】',
-    description: 'ポニーテールの英語は ponytail。高い結び（high ponytail）、低い結び（low ponytail）、横（side ponytail）、編んだ一本の英語と、正面で束が消える・二つになるときの直し方をコピペで解説します。',
+    title: 'ポニーテールプロンプト｜英語一覧・高さ・動き別【コピペ】',
+    description: 'ポニーテールの英語は ponytail。高い位置（high ponytail）、ローポニー（low ponytail）、サイドポニー、カール、後れ毛、風でなびく動きの英語を一覧で解説。成人の作例つきでコピペできます。',
     targetKeyword: 'ポニーテール プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1803,6 +1803,27 @@ export const GUIDES: Guide[] = [
     headline: '物を持つ・手に持つプロンプト一覧｜英語 holding・スマホ・本・傘【コピペ】',
     description: '手に持つ・物を持つプロンプトを英語でコピペ。holding の基本構文から、スマホ・本・マグカップ・傘・花束・バッグなど持ち物別の英語一覧、片手・両手の指定、物が消える・指と溶ける崩れの直し方まで成人の作例で解説。',
     targetKeyword: '手に持つ プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'eyebrow-prompt-guide',
+    title: '眉毛プロンプト一覧｜困り眉・つり眉・角度の英語【コピペ】',
+    description: '眉毛のプロンプトを英語でコピペ。細い眉、太い眉、つり眉、下がり眉、困り眉（八の字眉）、眉をひそめる・眉を上げる表情の英語と、眉が前髪で隠れるときの直し方を成人の作例で解説。',
+    targetKeyword: '眉毛 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'bouquet-prompt-guide',
+    title: '花束プロンプト一覧｜持つ・渡す・薔薇・ブーケの英語【コピペ】',
+    description: '花束のプロンプトは英語で bouquet、持つは holding bouquet。薔薇・チューリップ・ひまわりの花束、ラッピングと色合わせ、両手で抱える・渡す・受け取る場面、手が花と溶けるときの直し方を成人の作例で解説。',
+    targetKeyword: '花束 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'train-interior-prompt-guide',
+    title: '電車内プロンプト一覧｜車内・座席・車窓の英語【コピペ】',
+    description: '電車内のプロンプトは英語で train interior。ロングシートやボックス席、吊り革、車窓の景色、新幹線やレトロな車両、夜の車内まで、成人の旅行動作と背景だけの作例をコピペで解説。',
+    targetKeyword: '電車内 プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2468,6 +2489,18 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'holding-object-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['anime', 'camera'],
+  },
+  'eyebrow-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['anime', 'camera'],
+  },
+  'bouquet-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera'],
+  },
+  'train-interior-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['camera'],
   },
 }
 

@@ -958,6 +958,10 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, logo, letters, text
         q: "ジップが描かれません",
         a: "zip-up hoodie と、閉じる語を人数の直後へ移し、プルオーバーの語は消します。形を二つ残すと、前が無地の布に戻ります。",
       },
+      {
+        q: "hoodie と sweatshirt と parka はどう違いますか",
+        a: "hoodie はフード付きのスウェットです。sweatshirt はフードの無いトレーナーです。parka は外で着るフード付きの上着で、マウンテンパーカーに近い殻です。三つを同じ強さにすると、前の布とフードが平均になります。今日の形は一つです。",
+      },
     ],
   },
   "coat-prompt-guide": {

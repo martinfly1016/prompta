@@ -26,7 +26,9 @@ export const SEO_BATCH_17_GUIDE_CONTENT: Record<string, GuideArticle> = {
 
 重みは目安です。\`(rose:1.2)\` のように、1.1 から 1.3 のあいだで一つだけ上げます。括弧を文字として残すモデルでは \`\\(rose:1.2\\)\` と書きます。NovelAI の強調は \`{rose}\` と \`[rose]\` で、この丸括弧とは別です。記号の意味は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA を足すときは、プロンプト末尾の \`<lora:名前:0.6>\` だけにし、説明の文の途中には混ぜません。横長の花畑は、文末の \`--ar\` を置けるツールに限って使います。
 
-一枚につき、花の種類を一つ、置き場所を一つ、画風を一つです。桜と藤と蓮を同じ強さにすると、花びらの形が平均になります。比較は、光と背景を固定して、花の名詞だけを差し替えます。`,
+一枚につき、花の種類を一つ、置き場所を一つ、画風を一つです。桜と藤と蓮を同じ強さにすると、花びらの形が平均になります。比較は、光と背景を固定して、花の名詞だけを差し替えます。
+
+花束の種類・包み・持つ動作の英語と作例は → [花束プロンプト一覧](/guides/bouquet-prompt-guide)`,
       },
       {
         title: '花の名前',
@@ -341,7 +343,7 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, person, people, extra flowers, text
         title: '帽子は種類を一つ、かぶり方を一つ',
         content: `「帽子 プロンプト」「帽子 プロンプト 種類」で探しているのは、形の名前と、かぶり方と、髪との境目です。検索では、種類、サンタ帽、魔法使いの帽子、三角帽子、小さい帽子、海賊の帽子、つばの広い帽子、AI で帽子を描く、が一緒に出ます。ベレー、キャップ、ニット、手に持つ、後ろ向き、目深、も同じ依頼の中に入ります。
 
-このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ティアラと花冠は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、フード付きの布は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
+このページは、頭に乗る帽子だけを担当します。ネックレスや指輪は [アクセサリープロンプト](/guides/accessory-prompt-guide)、ティアラと花冠は [髪飾りのプロンプト](/guides/hair-accessory-prompt-guide)、ローブと杖の全体は [ファンタジー衣装プロンプト](/guides/fantasy-outfit-prompt-guide)、フード付きの布は [マント・ローブのプロンプト](/guides/robe-cape-prompt-guide)、赤い季節の衣装は [クリスマスプロンプト](/guides/christmas-prompt-guide)、コートやマフラーは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、長い外着の形は [コートのプロンプト](/guides/coat-prompt-guide)、服の種類は [服装プロンプト一覧](/guides/clothing-prompt-guide)、フレームの形は [眼鏡・メガネのプロンプト](/guides/glasses-prompt-guide) です。
 
 人は大人だけです。\`1 adult woman\` か \`1 adult man\` から書き、\`adult\` を残します。服はブラウス、カーディガン、シャツ、コート、ロングスカートのように閉じた日常着です。園や学びの場のかぶりもの、記章の付いた制式の帽は書きません。実在の組織の印、作品名、作者名も書きません。
 
@@ -350,6 +352,23 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, person, people, extra flowers, text
 重みは目安です。\`(beret:1.2)\` のように 1.1 から 1.3 で一つだけ上げます。文字として残すときは \`\\(beret:1.2\\)\` です。NovelAI は \`{beret}\` と \`[beret]\` です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけにします。横長は文末の \`--ar\` を置けるツールだけです。
 
 一枚につき、帽子を一つ、かぶり方を一つ、色を一つです。魔女帽とキャップを同じ強さにすると、つばの形が平均になります。比較は、顔と服と背景を固定して、帽子の名詞だけを差し替えます。`,
+      },
+      {
+        title: '欲しい帽子から探す：よく使われる帽子と動き',
+        content: `種類の長い表の前に、よく使う帽子と動きだけを置きます。下の節の意味は変えません。今日の帽子は一つ、動きも一つです。
+
+| 欲しい帽子や動き | まず書く英語 | メモ |
+|---|---|---|
+| ニット帽 | \`beanie\` | 冬の編み帽。knit hat は自然な英語 |
+| ベレー帽 | \`beret\` | つばの無い柔らかい円 |
+| キャップ | \`baseball cap\` | 前にだけつば |
+| キャスケット | \`newsboy cap\` | 丸い山。キャップと同時に強くしない |
+| 麦わら帽子 | \`straw hat\` | 夏の屋外 |
+| 帽子を押さえる | adjusting hat | 自然な英語。風の日 |
+| 帽子を脱ぐ | removing hat | 自然な英語。頭の上の語は弱める |
+| 手に持つ | \`holding hat\` | かぶる語は消す |
+
+動きの細目と作例は、うしろの「帽子を使ったポーズ」です。ニットとベレーの追加の作例も、その前後の節に置きます。`,
       },
       {
         title: '帽子の種類と英語の一覧',
@@ -981,6 +1000,186 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, extra hats, text
 
 次の日の最初の一枚は、昨日の最後のファイルではなく、種類の名前が付いた起点です。起点には、かぶり方の枝の語が無いことを確認してから、今日の差を一つ足します。確認を省くと、昨日の後ろ向きが今日のベレーに残ります。`,
       },
+      {
+        title: 'ニット帽と冬の帽子',
+        content: `ニット帽は \`beanie\` です。頂の玉は \`pom pom beanie\` です。編み目を見せたい日は ribbed knit beanie と自然な英語を足します。公式タグとしては断定しません。三つ編みとニット帽を同じ枚にする日は、髪のページで三つ編みを決めてから、このページの \`beanie\` を一つ残します。コートの丈は [コートのプロンプト](/guides/coat-prompt-guide)、雪の降り方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。
+
+**ボンボン付き。成人の女性**
+
+\`\`\`text
+1 adult woman, adult, pom pom beanie, winter coat, scarf,
+upper body, snowy street, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+santa hat, extra hats, straw hat
+\`\`\`
+
+**畝のある編み。成人の男性**
+
+\`\`\`prompt
+1 adult man, adult, beanie, ribbed knit beanie, wool coat, scarf,
+upper body, winter street, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+baseball cap, extra hats
+\`\`\`
+
+**三つ編みとニット帽**
+
+\`\`\`text
+1 adult woman, adult, beanie, twin braids, winter coat,
+upper body, snowy park, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, pom pom beanie
+\`\`\`
+
+ニット帽と麦わらを同じ強さにしません。冬の枚では \`straw hat\` を消します。`,
+      },
+      {
+        title: 'ベレー帽の傾きと髪型',
+        content: `ベレーは \`beret\` です。傾ける日は tilted beret と自然な英語を一つ足します。角度を二つ書くと、円が折れます。短い髪と、長い波の髪は、別のファイルです。長さの名前は髪型のページです。ここでは、ベレーとの上下だけを見ます。
+
+**傾けたベレー。短い髪**
+
+\`\`\`text
+1 adult woman, adult, beret, tilted beret, short hair,
+white blouse, cardigan, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, baseball cap
+\`\`\`
+
+**ベレー。長い波の髪**
+
+\`\`\`prompt
+1 adult woman, adult, beret, long wavy hair,
+cream knit, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, short hair
+\`\`\`
+
+傾けと、後ろ向きのキャップを同じ枚にしません。ベレーに backwards cap を足すと、つばの位置が平均になります。`,
+      },
+      {
+        title: '帽子を使ったポーズ',
+        content: `ポーズは一つです。押さえる、風でつばを持つ、脱ぐ、手に持つ、軽く持ち上げる、を同じ強さにすると、帽子が二個になります。手に持つ日は、頭の上の wearing を消します。
+
+| ポーズ | 書き方 | 注意 |
+|---|---|---|
+| 帽子を直す | adjusting hat | 自然な英語。手は一つ |
+| 風でつばを押さえる | holding hat brim in wind | 自然な英語。風は一つ |
+| 帽子を脱ぐ | removing hat | 自然な英語。頭の帽子は残るか外すかを一つ |
+| 手に持つ | \`holding hat\` | かぶる語は消す |
+| つばを軽く上げる | tipping hat | 自然な英語。挨拶の仕草 |
+| 帽子を押さえる | hand on headwear | よく使われる短い語。adjusting と同時に強くしない |
+
+**風でつばを押さえる**
+
+\`\`\`text
+1 adult woman, adult, straw hat, holding hat brim in wind,
+white blouse, long skirt, upper body,
+outdoor, wind, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, extra hands
+\`\`\`
+
+**帽子を脱ぐ。成人の男性**
+
+\`\`\`prompt
+1 adult man, adult, removing hat, fedora,
+wool coat, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, holding two hats
+\`\`\`
+
+**つばを軽く上げる**
+
+\`\`\`text
+1 adult man, adult, tipping hat, fedora,
+suit, necktie, upper body,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+extra hats, extra hands
+\`\`\`
+
+押さえる手と、持つ手を同じ枚にしません。今日の手の仕事は一つです。`,
+      },
+      {
+        title: 'つばの影と季節の光',
+        content: `つばの影は、帽子の形が三枚そろってから足します。夏の強い光と、冬の低い光を同じ強さにすると、影の向きが平均になります。目を残す日は、目深の語を使いません。
+
+**夏。つばの下に薄い影**
+
+\`\`\`text
+1 adult woman, adult, straw hat, white blouse, long skirt,
+upper body, summer sunlight, soft shadow under the brim,
+looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hat over eyes, beanie
+\`\`\`
+
+**冬。低い光とニット帽**
+
+\`\`\`prompt
+1 adult man, adult, beanie, winter coat, scarf,
+upper body, winter afternoon light, soft daylight,
+looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+straw hat, extra hats
+\`\`\`
+
+影を強くしすぎると、目が消えます。目が要る枚では、影の語を弱め、\`looking at viewer\` を残します。`,
+      },
     ],
     faq: [
       {
@@ -1018,6 +1217,14 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, extra hats, text
       {
         q: '帽子が二つ出ます',
         a: '近い種類が二つ残っています。キャップとベレー、魔女帽と円錐の祝い帽、帽子とフード、の片方を消します。ネガティブに extra hats を残し、かぶり方は一つにしてください。',
+      },
+      {
+        q: 'ニット帽とベレー帽はどう書き分けますか？',
+        a: 'ニット帽は beanie、ベレー帽は beret です。knit hat は自然な英語で、beanie と同時に強くしなくて足ります。ボンボンは pom pom beanie です。二つを同じ強さにすると、頭の形が平均になります。',
+      },
+      {
+        q: '帽子を押さえる・脱ぐポーズの英語は？',
+        a: '押さえるは adjusting hat か hand on headwear、脱ぐは removing hat、手に持つは holding hat です。長い句は自然な英語で、公式タグとしては断定しません。持つ日は、かぶる語を消してください。頭と手に同じ帽子が出ます。',
       },
     ],
   },

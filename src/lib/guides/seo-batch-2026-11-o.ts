@@ -29,6 +29,25 @@ export const SEO_BATCH_23_GUIDE_CONTENT: Record<string, GuideArticle> = {
 \`hair\` を書かずに ponytail だけを置くと、結びの位置が後頭部から肩へ揺れます。長さの語の直後に、結びの高さを一つ置いてください。高い結びと低い結びを同じ強さで残すと、後頭部に結びが二つできます。`,
       },
       {
+        title: 'ポニーテールの種類と英語の早見表',
+        content: `種類の細かい節の前に、よく使う名前だけを置きます。下の節の意味は変えません。今日の高さは一つです。
+
+| 日本語 | まず書く英語 | メモ |
+|---|---|---|
+| ポニーテール | \`ponytail\` | 総称。高さは次の行 |
+| 高い位置 | \`high ponytail\` | 頭頂に近い |
+| 低い位置 | \`low ponytail\` | うなじのあたり |
+| 横 | \`side ponytail\` | 左右は一つ |
+| 短い束 | \`short ponytail\` | 長い髪の語は消す |
+| 長い束 | long ponytail | 自然な英語。\`long hair, ponytail\` でも近い |
+| 折り返した束 | folded ponytail | 自然な英語。毛先を折り返す |
+| 編んだ一本 | \`braided ponytail\` | 編み方は編み込みのページ |
+| 波・カールの束 | wavy ponytail / curly ponytail | 自然な英語。今日は一方 |
+| 髪を結ぶ途中 | tying hair | 自然な英語。完成した束とは別の枚 |
+
+高い位置と低い位置を同じ強さにしません。早見のあとに、うしろの節で高さ、長さ、留め具を一つずつ足します。`,
+      },
+      {
         title: '種類と、結ぶ位置',
         content: `### ポニーテールは英語で？— ponytail
 
@@ -305,6 +324,161 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, twintails, hair bun
 
 束の行が人数の直後に残っているかを、形を変えるたびに見ます。後ろへ押し出されると、服の色が先に決まって、結びが弱くなります。`,
       },
+      {
+        title: '前髪・横髪・後れ毛のあるポニーテール',
+        content: `前髪、横の毛、後れ毛は、結びが三枚そろってから一つです。三つを同じ強さにすると、顔のまわりの毛が増えて、束が二つに見えます。前髪の形の全体は [前髪プロンプト](/guides/bangs-prompt-guide) です。
+
+後れ毛は loose strands、顔の横の毛は sidelocks、と自然な英語です。公式タグとしては断定しません。
+
+**ぱっつんと、高い結び。後れ毛は無し**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, high ponytail, blunt bangs,
+white blouse, upper body, from side,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, hair bun, loose strands
+\`\`\`
+
+**横の毛を残す。低い結び**
+
+\`\`\`prompt
+1 adult woman, adult, brown hair, long hair, low ponytail, sidelocks,
+cream knit, upper body, from side,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, high ponytail
+\`\`\`
+
+**後れ毛を少し。高い結び**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, high ponytail, loose strands,
+white blouse, cardigan, upper body, from side,
+simple background, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, messy hair
+\`\`\`
+
+後れ毛と、ほどけた束を同じ強さにしません。今日は、結んだまま顔の横に細い毛が残る、までです。`,
+      },
+      {
+        title: '動くポニーテール',
+        content: `動きは一つです。走る、風、振り返る、運動、を同じ強さにすると、束の向きが平均になります。動きの語は、結びの高さが決まってから足します。
+
+**走る。高い結び**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, high ponytail,
+running, floating hair, tracksuit, long trousers,
+full body, park, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, standing still
+\`\`\`
+
+**風でなびく。横から**
+
+\`\`\`prompt
+1 adult woman, adult, brown hair, long hair, ponytail,
+floating hair, wind, coat,
+upper body, from side, outdoor, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, hair bun
+\`\`\`
+
+**振り返る。束が横へ流れる**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, high ponytail,
+looking back, floating hair, white blouse, long skirt,
+upper body, from side, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, facing viewer
+\`\`\`
+
+運動の枚でも、服は閉じた長袖と長いズボンです。集団の練習の場面は書きません。`,
+      },
+      {
+        title: '場面別のポニーテール',
+        content: `場面が変わっても、結びの高さは一つです。オフィス、運動、カフェを同じ枚に混ぜません。
+
+**オフィス。低い結び**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, low ponytail,
+white blouse, navy skirt, knee-length skirt,
+upper body, office, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, high ponytail
+\`\`\`
+
+**運動のあと。高い結び**
+
+\`\`\`prompt
+1 adult woman, adult, brown hair, long hair, high ponytail,
+tracksuit, long trousers, upper body,
+gym interior, soft daylight, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, low ponytail
+\`\`\`
+
+**カフェ。横の結び**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, side ponytail,
+cream cardigan, upper body, cafe, soft daylight,
+looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twintails, high ponytail
+\`\`\`
+
+場面の小物は一つまでです。束の確認が終わるまで、カップや本は足しません。`,
+      },
     ],
     faq: [
       {
@@ -326,6 +500,14 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, twintails, hair bun
       {
         q: '成人の男性の束と、髷はどう分けますか',
         a: '現代の一本は ponytail、髷は topknot と自然な英語で一つにします。両方を残すと結びが二つできます。人数は 1 adult man と adult から書いてください。',
+      },
+      {
+        q: '後れ毛や横髪があるポニーテールはどう書きますか？',
+        a: '結びが決まってから、loose strands か sidelocks を自然な英語で一つ足します。公式タグとしては断定しません。後れ毛と、ほどけた束を同じ強さにすると、結び目までほどけて見えます。',
+      },
+      {
+        q: '風でなびくポニーテールの英語は？',
+        a: 'floating hair と wind を足します。結びの高さは残します。走る、振り返る、風、を同じ強さにすると、束の向きが平均になります。今日の動きは一つです。',
       },
     ],
   },
