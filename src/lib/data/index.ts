@@ -219,6 +219,10 @@ const GUIDE_COPY_WINS = [
   'eyebrow-prompt-guide',
   'bouquet-prompt-guide',
   'train-interior-prompt-guide',
+  'animal-pet-prompt-guide',
+  'hair-accessory-prompt-guide',
+  'room-prompt-guide',
+  'magic-wand-prompt-guide',
 ] as const
 
 function mergeGuides(
