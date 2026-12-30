@@ -685,8 +685,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'color-prompt-guide',
-    title: '色のプロンプト一覧｜色名・配色・色合いの英語【コピペOK】',
-    description: '色のプロンプトを系統別の色名、配色、色合いまで英語でコピペ。ピンク、紫、青、補色やくすみ、背景色と光の色の分け方、カラーコードは目安になることまで解説します。',
+    title: '色のプロンプト一覧｜紫・クリーム色・ベージュの英語',
+    description: '色のプロンプトを英語で一覧に。紫（purple）、クリーム色（cream）、ベージュ（beige）、薄紫、ピンク、青などの色名と濃淡、補色などの配色、背景色と光の色を分ける書き方、色がにじむときの直し方をコピペで解説。',
     targetKeyword: '色 プロンプト 色指定',
     monthlySearchVolume: 320,
   },
@@ -1011,8 +1011,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'kimono-prompt-guide',
-    title: '着物・浴衣のプロンプト｜振袖・袴・白無垢の英語【コピペOK】',
-    description: '着物の英語は kimono、浴衣は yukata。振袖、袴、帯の書き方と、帯が消えるときの直し方を成人向けにまとめます。',
+    title: '着物プロンプト｜正月の振袖・初詣・浴衣の英語【コピペ】',
+    description: '着物は kimono、振袖は furisode。正月の初詣や成人式の振袖、男性の羽織袴、色や柄、冬のショールと草履、扇子や羽子板を持つ作例を、きちんと着た成人の例でコピペ解説。',
     targetKeyword: '着物 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1431,8 +1431,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'animal-pet-prompt-guide',
-    title: '動物・ペットのプロンプト集｜猫・犬・ChatGPT例',
-    description: '動物とペットのプロンプトを、猫の毛色や犬種、ポーズ、写真とイラストとちび、毛並み、大人の飼い主、自分のペット写真をChatGPTやGeminiで描く文、成人の擬人化まで解説。足が増えるときの直し方つき。',
+    title: '動物プロンプト一覧｜猫・犬・野生動物の英語【コピペ】',
+    description: '動物プロンプトを英語で一覧に。猫・犬・うさぎなどのペットから、ライオン・鹿・フクロウ・ペンギンまで、走る・寝る動作、森や雪の背景、ChatGPTでの作り方を解説。',
     targetKeyword: '動物 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1452,8 +1452,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'room-prompt-guide',
-    title: '部屋のプロンプト一覧｜明るい・豪華・配信部屋【英語】',
-    description: '部屋のプロンプトを、明るい部屋や豪華な部屋、和室、ワンルーム、配信部屋、窓のない部屋まで種類別に解説。家具と窓、広さ、室内のカメラ、部屋にいる大人、部屋だけの背景、家具が歪むときの直し方と、コピペできる英語タグと自然文つき。暗い室内は別ページです。',
+    title: '部屋のプロンプト一覧｜広い部屋・明るい部屋の英語',
+    description: '部屋の背景プロンプトを英語でコピペ。明るい部屋、広い部屋、豪華な部屋、窓のない部屋、配信部屋など、家具や窓の光、人物なしの背景の書き方と、家具が歪むときの直し方を解説。',
     targetKeyword: '部屋 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1720,8 +1720,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'hair-accessory-prompt-guide',
-    title: '髪飾りのプロンプト｜リボン・花・かんざし【コピペOK】',
-    description: '髪飾りのプロンプトを、リボン・カチューシャ・花・かんざし・ティアラまで種類別にコピペ。髪型との合わせ方、色と位置、消したいときのネガティブを解説します。',
+    title: '髪飾り・カチューシャプロンプト｜リボンの英語一覧',
+    description: 'カチューシャは英語で hairband、headband。リボン・パール・幅広カチューシャ、花の髪飾り、バンスクリップ、ヘアピンの位置と髪型別の組み合わせを成人の作例でコピペ解説。',
     targetKeyword: '髪飾り プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1824,6 +1824,13 @@ export const GUIDES: Guide[] = [
     title: '電車内プロンプト一覧｜車内・座席・車窓の英語【コピペ】',
     description: '電車内のプロンプトは英語で train interior。ロングシートやボックス席、吊り革、車窓の景色、新幹線やレトロな車両、夜の車内まで、成人の旅行動作と背景だけの作例をコピペで解説。',
     targetKeyword: '電車内 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'magic-wand-prompt-guide',
+    title: '魔法の杖プロンプト一覧｜wand・長い杖の英語【コピペ】',
+    description: '魔法の杖は英語で、短い杖が wand、長い杖が staff。木・水晶・宝石の杖、振る・掲げるポーズ、杖だけのデザイン画、杖と手が溶けるときの直し方を成人の作例でコピペ解説。',
+    targetKeyword: '魔法の杖 プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2501,6 +2508,10 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'train-interior-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['camera'],
+  },
+  'magic-wand-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['costume', 'anime'],
   },
 }
 

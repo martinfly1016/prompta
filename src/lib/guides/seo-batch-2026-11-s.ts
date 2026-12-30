@@ -691,7 +691,48 @@ dress, gown, coat
 
 失敗は三つに分かれます。出ない、増える、色が移る、です。出ないときは、飾りを一つにして胸から上にします。増えるときは、似た名前を片方消します。色が移るときは、色を飾りの直前に戻し、髪の色の単語とは離します。三つを同じ追記で直すと、また混ざります。直したあとの文は、髪の長さ、結び、飾り一つ、服一つ、が見える短さに戻して保存します。
 
-位置を「左の耳の上」と書く前に、正面の顔が画面に足りているかを見ます。横顔の枚で左右を指定しても、見えない側は描かれません。正面で位置が決まってから、横顔のファイルへその飾りを持っていきます。横顔のファイルでは、見える側の飾りだけを残します。`,
+位置を「左の耳の上」と書く前に、正面の顔が画面に足りているかを見ます。横顔の枚で左右を指定しても、見えない側は描かれません。正面で位置が決まってから、横顔のファイルへその飾りを持っていきます。横顔のファイルでは、見える側の飾りだけを残します。
+
+カチューシャの英語を先に知りたいときは、次の早見表です。着物の日の簪は [着物プロンプト](/guides/kimono-prompt-guide)、仕事着のカチューシャは [メイド服プロンプト](/guides/maid-outfit-prompt-guide) です。`,
+      },
+      {
+        title: '髪飾りの種類と英語の早見表',
+        content: `「カチューシャ プロンプト」「髪飾り プロンプト」「カチューシャ 英語」で先に欲しいのは、カチューシャの英語と、ほかの髪飾りとの違いです。日常の英語では、アメリカ英語で \`headband\`、イギリス英語で \`hairband\` がよく使われます。画像生成のタグでは \`hairband\` が広く使われます。このページは \`hairband\` を残し、同義として \`headband\` も説明します。スポーツの汗止めは \`sweatband\`、耳あて・イヤーマフは earmuffs で、カチューシャとは別です。
+
+| 日本語 | まず書く英語 | メモ |
+|---|---|---|
+| カチューシャ | \`hairband\` | よく使われる短い語。このページの基準 |
+| カチューシャ（英語の別言い方） | \`headband\` | 日常英語。タグでは hairband に寄ることがある |
+| 細いカチューシャ | thin hairband | 自然な英語 |
+| 幅広カチューシャ | wide hairband | 自然な英語 |
+| パールのカチューシャ | pearl hairband | 自然な英語 |
+| ベルベットのカチューシャ | velvet hairband | 自然な英語 |
+| リボン | \`hair ribbon\` | 結び目の帯 |
+| 蝶結び | \`hair bow\` | ribbon と両方強くしない |
+| ヘアピン・クリップ | \`hairclip\` | 髪を挟む小さな金具 |
+| バレッタ | barrette | 自然な英語。平たい留め |
+| バンスクリップ | claw clip | 自然な英語。髪をつかむ留め |
+| シュシュ | \`scrunchie\` | 布を寄せた輪 |
+| 花の髪飾り | \`hair flower\` | flower だけだと背景に出ることがある |
+| かんざし | \`kanzashi\` | 和装の差し込み |
+| 汗止めのバンド | \`sweatband\` | スポーツ用。カチューシャとは別 |
+| イヤーマフ | earmuffs | 耳あて。髪飾りではない |
+
+**早見から借りる。細いカチューシャ**
+
+\`\`\`text
+1 adult woman, adult, brown hair, long hair, blunt bangs, thin hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+sweatband, earmuffs, extra hairband
+\`\`\`
+
+\`headband\` だけを書くと、モデルによってスポーツの汗止めに寄ることがあります。そのときは \`hairband\` に戻し、ネガティブに sweatband を残します。イヤーマフが欲しい日は、このページではなく、冬の装いのページへ移ります。`,
       },
       {
         title: 'リボン、カチューシャ、ヘアピン、シュシュ',
@@ -954,6 +995,199 @@ hair ornament, hair ribbon, hair bow, hairclip, hair flower, kanzashi, tiara
 
 和風を文で頼むときは、成人、黒髪のお団子、かんざしを一本、着物、胸から上、無地、です。花を足すなら桜か薔薇かを一つにします。ティアラを文で頼むときは、長い袖のドレスと一緒に、金属は額の上に一つ、と書きます。花冠とティアラは文を分けてください。分けた文を一つの会話に貼り戻すと、頭の上で金属と花が同時に出ます。`,
       },
+      {
+        title: 'カチューシャの種類と英語',
+        content: `カチューシャは \`hairband\` です。種類は一つです。細い、幅広、パール、ベルベット、リボン付きを同じ強さにすると、帯の幅が平均になります。髪の長さは、種類が三枚そろってから一つ替えます。前髪の形は [前髪プロンプト](/guides/bangs-prompt-guide) です。
+
+**細いカチューシャ。ロング**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, long hair, blunt bangs, thin hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+wide hairband, tiara, extra hairband
+\`\`\`
+
+**幅広カチューシャ。ショート**
+
+\`\`\`text
+1 adult woman, adult, brown hair, short hair, wide hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+thin hairband, sweatband, extra hairband
+\`\`\`
+
+**パールのカチューシャ**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, medium hair, pearl hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+tiara, extra pearls covering face, extra hairband
+\`\`\`
+
+**ベルベットのカチューシャ**
+
+\`\`\`text
+1 adult woman, adult, brown hair, long hair, velvet hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hair ribbon, extra hairband
+\`\`\`
+
+**リボン付きのカチューシャ。結びは一つ**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, long hair, bow hairband,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hair ribbon, extra bows, extra hairband
+\`\`\`
+
+bow hairband は自然な英語です。公式タグとしては断定しません。リボン付きの日は \`hair ribbon\` を外します。両方を残すと、頭の上と結び目にリボンが二つ出ます。ショートヘアで帯が見えないときは、胸から上に戻し、前髪を短くします。`,
+      },
+      {
+        title: 'リボン・ヘアピン・クリップ',
+        content: `留めるものと結ぶものは、ファイルを分けます。リボン、ヘアピン、バレッタ、バンスクリップ、シュシュを同じ強さにすると、頭の横で金具と布が平均になります。バンスクリップは claw clip、バレッタは barrette と自然な英語です。公式タグとしては断定しません。
+
+**ヘアピンを一つ**
+
+\`\`\`text
+1 adult woman, adult, black hair, long hair, hairclip,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hair ribbon, extra hairclips
+\`\`\`
+
+**バンスクリップ。ハーフアップ**
+
+\`\`\`prompt
+1 adult woman, adult, brown hair, half updo, claw clip,
+white blouse, upper body, simple background, looking at viewer
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hairband, extra clips
+\`\`\`
+
+**シュシュ。ポニーテール**
+
+\`\`\`text
+1 adult woman, adult, black hair, ponytail, scrunchie,
+white blouse, long skirt, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hair ribbon, hairband
+\`\`\`
+
+バレッタを試す日は、hairclip を消して barrette を一つ置きます。近い留め具を二つ残すと、金具が二つ出ます。バンスクリップが見えないときは、from side か from behind に移してから、留めの語を髪型の直後へ置きます。`,
+      },
+      {
+        title: '和装・正月の髪飾り',
+        content: `和装の髪飾りは、かんざしか、つまみ細工か、一つです。服は着物か振袖を一つ。袖と帯の細目は [着物プロンプト](/guides/kimono-prompt-guide) です。正月の振袖に洋装のカチューシャを残すと、頭の上が平均になります。コピー元の洋装の飾りは消してから、簪を足してください。つまみ細工は tsumami zaiku か tsumami kanzashi と自然な英語です。公式タグとしては断定しません。
+
+**振袖にかんざし。正月**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi,
+furisode, long sleeves, wide sleeves, obi,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hairband, hair ribbon, tiara
+\`\`\`
+
+**つまみ細工の髪飾り**
+
+\`\`\`text
+1 adult woman, adult, black hair, hair bun, tsumami kanzashi,
+kimono, obi, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+hairband, metal tiara, extra kanzashi
+\`\`\`
+
+つまみ細工が金属のかんざしに戻るときは、布の花であることを文でもう一度書きます。効かなければ \`kanzashi, hair flower\` に戻します。正月の枚に hairband が残っていると、振袖の上に洋装の帯が出ます。消してから再生成します。`,
+      },
+      {
+        title: '後ろ姿・横顔で髪飾りを見せる構図',
+        content: `後ろ姿と横顔は、飾りが見える側を一つにします。正面で位置が決まってから、構図だけを替えます。後ろ姿の向きそのものは、構図のページへ渡します。この節では、髪飾りが見えるかどうかだけを見ます。
+
+**後ろ姿。かんざしを見せる**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi,
+kimono, from behind, upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, extra kanzashi
+\`\`\`
+
+**横顔。カチューシャの帯を見せる**
+
+\`\`\`text
+1 adult woman, adult, brown hair, long hair, wide hairband,
+white blouse, from side, upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, extra hairband, tiara
+\`\`\`
+
+後ろ姿で顔が見えないのに looking at viewer が残っていると、首がねじれます。その語を消します。横顔で見えない側の飾りを指定しても描かれません。見える側の飾りだけを残してください。`,
+      },
     ],
     faq: [
       { q: '髪飾りが出ません', a: '髪型を先に書き、飾りを一つだけその直後に置いてください。全身のままだと顔の横が小さいので、胸から上にします。それでも無いときは、重みを 1.2 前後で一つだけ上げます。' },
@@ -961,6 +1195,8 @@ hair ornament, hair ribbon, hair bow, hairclip, hair flower, kanzashi, tiara
       { q: '花が背景に出ます', a: 'flower だけを書かず、hair flower にします。背景の花の語は外し、背景は無地に戻してください。花冠の日は hair flower を外します。' },
       { q: '髪飾りを消したいです', a: '正向から飾りの名詞を消し、ネガティブに hair ornament, hair ribbon, hairclip, hair flower, kanzashi, tiara を入れます。正向に残した語は消えません。' },
       { q: 'かんざしとリボンを同時に付けてよいですか', a: '最初の一枚では付けません。かんざしが三枚そろってから、次のファイルでリボンを一つ足します。同じ強さにすると、頭の上で形が混ざります。' },
+      { q: 'カチューシャは英語で何と言いますか？', a: '日常の英語では headband（米）や hairband（英）がよく使われます。画像生成のタグでは hairband が広く使われます。スポーツの汗止めは sweatband、耳あては earmuffs で、別の物です。' },
+      { q: 'バンスクリップはどう書きますか？', a: 'claw clip と自然な英語で書きます。公式タグとしては断定しません。効かなければ hairclip に戻し、髪型を half updo にして留めの位置を見せます。' },
     ],
   },
 }

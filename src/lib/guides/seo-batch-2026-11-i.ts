@@ -1243,7 +1243,51 @@ straw hat, extra hats
 
 重みは目安です。\`(cat:1.2)\` のように 1.1 から 1.3 で一つです。文字として残すときは \`\\(cat:1.2\\)\`、NovelAI は \`{cat}\` と \`[cat]\` です。記号は [プロンプトの記号の意味](/guides/prompt-symbols-guide) です。LoRA は末尾の \`<lora:名前:0.6>\` だけです。横長は文末の \`--ar\` を置けるツールだけです。
 
-一枚につき、種類を一つ、ポーズを一つ、画風を一つです。猫と犬を同じ強さにすると、耳と足が混ざります。`,
+一枚につき、種類を一つ、ポーズを一つ、画風を一つです。猫と犬を同じ強さにすると、耳と足が混ざります。
+
+種類の英語を先に引きたいときは、次の早見表です。森の背景は [森のプロンプト](/guides/forest-prompt-guide)、雪の景色は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。水彩の媒体は [水彩のプロンプト](/guides/watercolor-prompt-guide)、正月の絵柄は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。`,
+      },
+      {
+        title: '動物の英語の早見表',
+        content: `「動物 プロンプト」「可愛い 動物 プロンプト」で先に欲しいのは、種類の英語を一覧で引くことです。猫と犬の毛色や犬種の細目は、次の「名前と毛色」の表です。この表は、ペットに加えて、野生、鳥、海の動物までを足します。住む場所は、種類が三枚そろってから一つ足します。場所を先に強くすると、動物より背景が勝ちます。
+
+| 日本語 | まず書く英語 | 住む場所の手がかり |
+|---|---|---|
+| 猫 | \`cat\` | 室内か、短い庭。毛色は次の表 |
+| 犬 | \`dog\` | 道か、短い芝生。犬種は一つ |
+| うさぎ | \`rabbit\` | 草の上。耳は二本まで |
+| ハムスター | \`hamster\` | 接写。小物は足さない |
+| ライオン | \`lion\` | 草原。たてがみはオスだけ |
+| 鹿 | \`deer\` | 森の縁。角は種類による |
+| 狐 | \`fox\` | 林の縁。人の耳と混ぜない |
+| 狼 | \`wolf\` | 雪か、針葉樹。犬と同時に強くしない |
+| 熊 | \`bear\` | 森。ぬいぐるみの語は入れない |
+| フクロウ | \`owl\` | 枝の上。夜か、夕方 |
+| ペンギン | \`penguin\` | 氷か、雪の岸 |
+| イルカ | \`dolphin\` | 海面。跳ねるなら一つ |
+| 錦鯉 | \`koi\` | 水面。人は書かない |
+| 羊 | \`sheep\` | 牧草地。2027年の干支でも使う |
+| 馬 | \`horse\` | 草原か、短い柵。たてがみは一つ |
+| 小鳥 | \`small bird\` | 枝。種類の固有名は一つまで |
+| 象 | \`elephant\` | 草原。鼻は一本 |
+
+住む場所は、動物の名詞のうしろに一つです。lion, savanna のように、種類の直後へ置きます。森と海を同じ強さにすると、足元が平均になります。今日の場所は一つです。表の英語は、よく使われる短い語です。公式タグとしては断定しません。モデルによって効き方が違います。
+
+**早見から借りる。鹿と森の縁**
+
+\`\`\`text
+deer, standing, forest edge,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, extra deer, text
+\`\`\`
+
+場所を二つ書いた枚は、種類の確認に使いません。場所を一つに戻してから、次の野生の節へ進みます。`,
       },
       {
         title: '名前と毛色',
@@ -1530,6 +1574,247 @@ person, people, extra legs, extra cats, dog, text
 
 布の語が混ざった枚は、ぬいぐるみのフォルダへ移すか、捨てます。毛の語を足して布を消したつもりでも、縫い目が残ることがあります。残ったら、そのファイルは生きた動物の起点に戻しません。起点は、布の語を一度も書いていない枚です。`,
       },
+      {
+        title: '野生動物・鳥・海の動物',
+        content: `野生の枚は、種類を一つ、住む場所を一つです。ライオンと鹿を同じ強さにすると、たてがみと角が平均になります。森の樹種そのものは [森のプロンプト](/guides/forest-prompt-guide) です。この節では、動物のうしろに場所を短く置くところまでです。人は置きません。
+
+**ライオン。草原**
+
+\`\`\`prompt
+lion, standing, savanna,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, extra lions, text
+\`\`\`
+
+**鹿。森の縁**
+
+\`\`\`text
+deer, standing, forest edge,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, extra deer, text
+\`\`\`
+
+**フクロウ。枝の上**
+
+\`\`\`prompt
+owl, perched on a branch, dusk,
+soft light, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra wings, extra owls, text
+\`\`\`
+
+**ペンギン。雪の岸**
+
+\`\`\`text
+penguin, standing, snowy shore,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra penguins, text
+\`\`\`
+
+**イルカ。海面**
+
+\`\`\`prompt
+dolphin, leaping above the sea surface,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra dolphins, fish, text
+\`\`\`
+
+ライオンのたてがみが消えるときは、種類の語が lioness になっていないかを見ます。たてがみが要る日は \`lion\` を残します。鹿の角が増えすぎるときは、角の数を書かず、横からの一枚に戻します。フクロウの翼の枚数は書きません。ペンギンが鳥の平均に戻るときは、雪の岸を残し、\`small bird\` を消します。イルカが魚になるときは、\`fish\` をネガティブに残し、海面を一つにします。`,
+      },
+      {
+        title: '動物の動き・しぐさ',
+        content: `動きは一つです。既存のポーズ表にある寝る、丸まる、伸び、走る、跳ぶに加えて、あくび、転がる、飛ぶ、泳ぐを足します。二つを同じ強さにすると、足が二組になります。猫のポーズの細目は、前の「ポーズ」の節のままです。
+
+| 動き | まず書く英語 | メモ |
+|---|---|---|
+| 走る | \`running\` | 横から。正面と同時に強くしない |
+| 跳ぶ | mid leap | 自然な英語。翼は書かない |
+| 寝る | \`sleeping\` | 体の下に足が隠れる |
+| 丸まる | curled up | 自然な英語。尻尾と混ぜない |
+| 伸び | \`stretching\` | 前足だけ |
+| あくび | yawning | 自然な英語。口は一つ |
+| 転がる | rolling over | 自然な英語。仰向けは短く |
+| 飛ぶ | flying | 鳥だけ。猫や犬には足さない |
+| 泳ぐ | swimming | 水面か、水中を一つ |
+
+**あくびをする猫**
+
+\`\`\`text
+cat, yawning, sitting,
+soft daylight, simple background, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra mouths, extra legs, text
+\`\`\`
+
+**転がる犬。短い毛**
+
+\`\`\`prompt
+dog, rolling over, short fur,
+soft daylight, simple background, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, running, text
+\`\`\`
+
+**飛ぶ小鳥。翼の数は書かない**
+
+\`\`\`text
+small bird, flying, sky background,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra wings, extra birds, text
+\`\`\`
+
+あくびの枚で口が二つになるときは、looking at camera を外し、横顔に戻します。転がる枚で足が増えるときは、走る語が残っています。消して、rolling over だけにします。飛ぶ枚に猫の語が残っていると、翼のある猫になります。飛ぶのは鳥のファイルだけです。泳ぐ枚では、水面と水中を同時に強くしません。`,
+      },
+      {
+        title: 'かわいい動物イラストを素材にする',
+        content: `素材にする枚は、動物を一つ、背景を白か無地、媒体を一つです。写真と水彩とフラットを同じ強さにすると、輪郭が平均になります。水彩の紙とにじみは [水彩のプロンプト](/guides/watercolor-prompt-guide) です。この節では、動物を素材として切り出しやすいところまでです。文字は入れません。
+
+**水彩のうさぎ。白背景**
+
+\`\`\`prompt
+rabbit, watercolor illustration, sitting,
+white background, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra ears, photorealistic, text
+\`\`\`
+
+**フラットなステッカー風の猫**
+
+\`\`\`text
+cat, flat sticker illustration, sitting,
+simple white background, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, photorealistic, text
+\`\`\`
+
+**白い背景の小鳥。素材用**
+
+\`\`\`prompt
+small bird, illustration, perched,
+white background, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra wings, photorealistic, text
+\`\`\`
+
+背景に模様が残るときは、景色の語を消して white background だけに戻します。ステッカーの縁が厚いときは、sticker の語を弱め、flat illustration に言い換えます。切り出し用の枚に影を強く足すと、背景が灰色になります。影は、輪郭が三枚そろってから弱く足します。`,
+      },
+      {
+        title: '冬とお正月の動物',
+        content: `季節は一つです。雪と正月を同じ強さにすると、地面の色が平均になります。雪の降り方そのものは [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。年賀状の余白と、文字を入れない書き方は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。2027年は未年なので、羊を主題にする枚を置きます。文字の「未」や賀詞は、画像の中に書かせません。
+
+**雪の中の猫**
+
+\`\`\`text
+cat, sitting, light snow,
+soft daylight, no people, no text
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra legs, text
+\`\`\`
+
+**2027年の未年。羊。文字は無い**
+
+\`\`\`prompt
+sheep, standing, grassy field,
+soft daylight, no people, no text, no letters
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+person, people, extra sheep, text, letters
+\`\`\`
+
+雪の枚で猫が白く溶けるときは、毛色を一つ残し、雪は light snow までにします。羊の枚に goat が混ざるときは、goat をネガティブに残し、\`sheep\` だけにします。正月の飾りを足す日は、動物の種類が三枚そろってからです。飾りと文字を同じ日に足すと、賀詞の崩れた字が先に出ます。`,
+      },
+      {
+        title: 'ペットの証明写真・ポートレートをChatGPT・Geminiで作る',
+        content: `「ペット 証明写真 プロンプト」「chatgpt 動物 プロンプト」「gemini 犬 プロンプト」で欲しいのは、自分のペットの模様を残したまま、無地の背景で顔を整える文です。使う写真は、自分のペットだけです。他人のペットは使いません。公的な書類の代わりにはなりません。人の証明写真は [証明写真プロンプト](/guides/id-photo-ai-prompt-guide) です。模様を残す一般の頼み方は、前の「自分の写真を文で頼む」の節です。
+
+**自然文。模様を残して証明写真風**
+
+\`\`\`text
+添付した、自分のペットの写真だけを使ってください。
+毛色と模様と耳の形は、写真のまま残します。
+無地の薄い灰色の背景で、正面を向いたポートレートを作成して。
+人は描かない。文字は入れない。首輪の文字も消す。
+\`\`\`
+
+**自然文。犬の顔を残して背景だけ替える**
+
+\`\`\`prompt
+同じ自分の犬の写真です。顔の模様と耳の形は変えない。
+背景だけを無地の白にして、胸から上のポートレートを作成して。
+ほかの犬や人は足さない。文字は入れない。
+\`\`\`
+
+模様が平均の色に戻ったときは、変えるものを背景だけに減らします。画風と背景を同じ文に書くと、模様が先に動きます。通った文は、証明写真風、白背景、と名前を分けて保存し、次の依頼は最初の写真からやり直してください。`,
+      },
     ],
     faq: [
       {
@@ -1555,6 +1840,14 @@ person, people, extra legs, extra cats, dog, text
       {
         q: 'ぬいぐるみと生きた動物はどう分けますか',
         a: '布と縫い目はぬいぐるみのページ、毛のある動物と自分のペットの写真はこのページです。plush が残った生きた動物のファイルは、布の語を消してから再生成します。',
+      },
+      {
+        q: 'ライオンやフクロウの英語は何と書きますか',
+        a: 'ライオンは lion、鹿は deer、フクロウは owl、ペンギンは penguin、イルカは dolphin です。種類の直後に、草原や森の縁や枝の上など、住む場所を一つ足します。場所を二つ書くと、足元が平均になります。',
+      },
+      {
+        q: 'ペットの証明写真風はどう頼みますか',
+        a: '自分のペットの写真だけを使い、毛色と模様と耳の形は写真のまま残す、と文で繰り返します。変えるのは背景を無地にすることだけです。公的な書類の代わりにはなりません。',
       },
     ],
   },

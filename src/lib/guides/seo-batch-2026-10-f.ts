@@ -1446,7 +1446,45 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, dress
 \`\`\`
 
-\`zouri\` と \`tabi\` は履物のタグです。帯が要るので \`obi\` を種類の直後に残します。`,
+\`zouri\` と \`tabi\` は履物のタグです。帯が要るので \`obi\` を種類の直後に残します。
+
+正月の振袖と初詣の作例は、下の「振袖・正月・初詣」のあとに足しています。境内の部品は [神社のプロンプト](/guides/shrine-prompt-guide)、雪の景色は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide)、年賀状の絵柄は [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide)、巫女装束は [巫女のプロンプト](/guides/miko-prompt-guide) です。`,
+      },
+      {
+        title: '着物プロンプトの早見表',
+        content: `「着物 プロンプト」「振袖 プロンプト」「正月 着物 プロンプト」で先に欲しいのは、種類の英語を一覧で引くことです。種類の細目は、次の「種類の一覧」です。この表は、正月までに必要な名前だけを先に置きます。
+
+| 日本語 | まず書く英語 | メモ |
+|---|---|---|
+| 着物 | \`kimono\` | 英語でも kimono |
+| 振袖 | \`furisode\` | 長い袖。\`long sleeves\` と一緒に |
+| 浴衣 | \`yukata\` | 夏の一枚。振袖と混ぜない |
+| 訪問着 | houmongi | 自然な英語。公式タグとしては断定しない |
+| 袴 | \`hakama\` | 上の着物かブラウスと組む |
+| 羽織 | \`haori\` | 着物の上。男性の礼装でも使う |
+| 帯 | \`obi\` | 着物の直後に置く |
+| かんざし | \`kanzashi\` | 髪飾りは一つ |
+| 草履 | \`zouri\` | 礼装の履物 |
+| 足袋 | \`tabi\` | 草履と一緒にすることが多い |
+
+\`furisode\` と \`yukata\` を同じ強さにすると、袖の長さが中間になります。今日の種類は一つです。表の長い句は自然な英語で、公式タグとしては断定しません。
+
+**早見から借りる。振袖と帯**
+
+\`\`\`text
+1 adult woman, adult, black hair, hair bun, kanzashi, furisode,
+long sleeves, wide sleeves, obi,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, short sleeves
+\`\`\`
+
+衿の合わせは、着る人から見て左の衿を上に重ね、右の衿を下にします。いわゆる右前です。着崩した状態や、前を開けた状態では書きません。生成したあとに左右を見て、違う枚は保存しません。`,
       },
       {
         title: '着物は英語で？— kimono',
@@ -1593,7 +1631,277 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 school uniform, short skirt, dress, yukata
 \`\`\`
 
-髪を長く下ろしてから簪を足すときは [ロングヘアプロンプト](/guides/long-hair-prompt-guide)、編み込みと一緒にするときは [編み込みプロンプト](/guides/braid-prompt-guide) です。\`hair bun\` と \`single braid\` を同じ強さにすると、頭の上で両方が出ます。`,
+髪を長く下ろしてから簪を足すときは [ロングヘアプロンプト](/guides/long-hair-prompt-guide)、編み込みと一緒にするときは [編み込みプロンプト](/guides/braid-prompt-guide) です。\`hair bun\` と \`single braid\` を同じ強さにすると、頭の上で両方が出ます。
+
+正月の作例は、この節の直後に足します。雪の境内は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。`,
+      },
+      {
+        title: '振袖の色と柄',
+        content: `振袖は \`furisode\`、着物全般は \`kimono\`、夏の一枚は \`yukata\` です。振袖は袖が長く、礼装です。浴衣は袖が短めで、夏祭りや縁側の普段に近い着方です。年齢で分ける書き方はしません。季節と袖の長さで分けます。\`furisode\` と \`yukata\` を同じ強さにすると、袖が中間になります。
+
+色と柄は一つずつです。赤と青を同じ強さにすると、布が紫の平均になります。柄の名前を足した日は、\`floral print\` を外します。
+
+**赤い振袖。花柄**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi,
+red furisode, long sleeves, wide sleeves, obi, floral pattern,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, blue kimono
+\`\`\`
+
+**白と桃の振袖。梅の柄**
+
+\`\`\`text
+1 adult woman, adult, black hair, hair bun, kanzashi,
+white and pink furisode, long sleeves, wide sleeves, obi, plum blossom pattern,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, red furisode
+\`\`\`
+
+**青い振袖**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi,
+blue furisode, long sleeves, wide sleeves, obi,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, red furisode
+\`\`\`
+
+**大正ロマン風の振袖**
+
+\`\`\`text
+1 adult woman, adult, black hair, hair bun, kanzashi,
+furisode, long sleeves, wide sleeves, obi,
+Taisho-era inspired outfit, standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, school uniform
+\`\`\`
+
+大正ロマン風は Taisho-era inspired outfit と自然な英語です。公式タグとしては断定しません。袴の大正ロマンは、後の袴の節です。この節は振袖のままです。色が背景へ移るときは、背景を無地に戻し、色は furisode の直前だけに残します。`,
+      },
+      {
+        title: '正月の初詣',
+        content: `初詣は、場所を一つ、動作を一つです。鳥居をくぐる、手を合わせる、おみくじを持つ、を同じ強さにすると、腕が増えます。境内の部品そのものは [神社のプロンプト](/guides/shrine-prompt-guide) です。雪の降り方は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。人は成人だけです。振袖は閉じたままにします。
+
+**鳥居をくぐる**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi, furisode,
+long sleeves, wide sleeves, obi,
+walking through a torii gate, shrine approach, full body, winter morning
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, extra people
+\`\`\`
+
+**手を合わせて参拝**
+
+\`\`\`text
+1 adult woman, adult, black hair, hair bun, kanzashi, furisode,
+long sleeves, wide sleeves, obi,
+praying at a shrine, hands together, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, extra arms
+\`\`\`
+
+**おみくじを持つ**
+
+\`\`\`prompt
+1 adult woman, adult, black hair, hair bun, kanzashi, furisode,
+long sleeves, wide sleeves, obi,
+holding an omikuji fortune slip, shrine grounds, upper body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, text, letters
+\`\`\`
+
+**雪の神社**
+
+\`\`\`text
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+standing, snowy shrine grounds, full body, soft winter light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, heavy snow covering face
+\`\`\`
+
+**朝の光。初日の出のころ**
+
+\`\`\`prompt
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+standing, shrine, first sunrise light, full body, clear winter morning
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, night
+\`\`\`
+
+**成人の友人二人**
+
+\`\`\`text
+2 adults, two adult women, both wearing furisode, obi,
+standing side by side, shrine approach, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, extra people
+\`\`\`
+
+おみくじの文字は崩れやすいので、紙を持つことだけを残し、読める字は求めません。ネガティブの text を残します。二人の枚で袖が溶けるときは、人数を一人に戻してから、並びだけを新しいファイルにします。雪が顔を隠すときは、雪を light snow までにします。`,
+      },
+      {
+        title: '正月の室内と小物',
+        content: `室内は畳の部屋を一つ、小物は一つです。鏡餅と羽子板と扇子を同じ強さにすると、手元の道具が平均になります。年賀状として余白を取るときは [AI年賀状プロンプト](/guides/new-year-card-ai-prompt-guide) です。
+
+| 日本語 | まず書く英語 | メモ |
+|---|---|---|
+| 畳の部屋 | tatami room | 自然な英語。障子は一つ |
+| 鏡餅 | kagami mochi | 自然な英語。文字は書かない |
+| 羽根つき | hanetsuki | 自然な英語。羽子板とセット |
+| 羽子板 | hagoita | 自然な英語。持つなら holding |
+| 扇子 | folding fan | 自然な英語。一つ |
+| 手提げ | handbag | 自然な英語。着物の手元 |
+| 座布団 | zabuton | 自然な英語。座る位置 |
+
+**畳の部屋と鏡餅**
+
+\`\`\`prompt
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+sitting on zabuton, tatami room, kagami mochi nearby,
+full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, text
+\`\`\`
+
+**羽子板を持つ**
+
+\`\`\`text
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+holding a hagoita paddle, standing, tatami room, full body, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, extra paddles
+\`\`\`
+
+**扇子と手提げ。小物は一つずつ確認**
+
+\`\`\`prompt
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+holding a folding fan, small handbag, standing, full body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, extra fans
+\`\`\`
+
+小物が二つに見えるときは、手提げを外し、扇子だけに戻します。鏡餅に文字が乗るときは、飾りの細部を減らし、ネガティブの text を残します。畳の目が歪むときは、カメラを正面に戻し、俯瞰を外します。`,
+      },
+      {
+        title: '男性の正月の着物と冬の防寒',
+        content: `男性の正月は \`1 adult man\` から書き、\`haori\` と \`hakama\` を残します。女性の振袖の語は混ぜません。冬の防寒は、ショールか、着物の上のコートか、一つです。雪のコートの全体は [雪・冬のプロンプト](/guides/snow-winter-prompt-guide) です。衿は閉じたままにします。
+
+**男性の羽織袴。正月**
+
+\`\`\`prompt
+1 adult man, adult, haori, kimono, hakama, obi,
+zouri, tabi, standing, shrine approach, full body, winter daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+furisode, yukata, dress
+\`\`\`
+
+**振袖に毛皮のショール**
+
+\`\`\`text
+1 adult woman, adult, furisode, long sleeves, wide sleeves, obi,
+fur shawl, standing, shrine, full body, winter daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, open kimono
+\`\`\`
+
+**着物の上に冬のコート**
+
+\`\`\`prompt
+1 adult woman, adult, kimono, obi, winter coat over kimono,
+standing, shrine approach, full body, soft winter light
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+yukata, dress, open coat covering the kimono completely
+\`\`\`
+
+ショールとコートを同じ強さにすると、肩の布が平均になります。今日の防寒は一つです。コートが着物を全部隠すときは、コートを開けずに、裾から着物の柄が見える、と一文足すか、コートを外してショールに戻します。男性の枚に furisode が残っていると、袖が長くなります。消してから再生成します。`,
       },
       {
         title: '白無垢・神前式',
@@ -1779,6 +2087,14 @@ Stable Diffusion や NovelAI では、上のタグ例に戻してください。
       {
         q: '着物は英語で何と言いますか？',
         a: 'kimono です。英語でもそのまま kimono と書き、Oxford Advanced Learner\'s Dictionary の複数形は kimonos です。浴衣は yukata、振袖は furisode、袴は hakama、帯は obi です。和服を説明の文にするときは traditional Japanese clothing と自然な英語で書きます。',
+      },
+      {
+        q: '振袖と着物はどう違いますか？',
+        a: '振袖は furisode で、袖が長い礼装です。着物は kimono で、種類をまだ決めないときの広い名前です。振袖の日は furisode と long sleeves を残し、普通の着物の日は kimono に戻します。',
+      },
+      {
+        q: '振袖と浴衣は季節でどう分けますか？',
+        a: '年齢では分けません。振袖は正月や式の礼装で袖が長く、浴衣は夏の一枚で袖が短めです。furisode と yukata を同じ強さにすると、袖の長さが中間になります。今日の季節の種類を一つだけ残します。',
       },
     ],
   },
