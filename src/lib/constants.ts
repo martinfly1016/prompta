@@ -807,8 +807,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'low-angle-prompt-guide',
-    title: '下からのアングルプロンプト【コピペOK】',
-    description: '下からのアングルとカメラアングルの英語プロンプト。from below、俯瞰、正面、横、後ろをコピペ表で整理。服の写り込みを避けるネガティブ例つき。',
+    title: '下からのアングル プロンプト｜英語 from below【コピペ】',
+    description: '下からのアングルは英語で from below。正面・斜め下・小さな見上げ、視線の違い、全身や上半身の成人、建物や木を見上げる構図、効かないときの直し方をコピペで解説。',
     targetKeyword: '下からのアングル プロンプト',
     monthlySearchVolume: 1900,
   },
@@ -1214,7 +1214,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'clothing-prompt-guide',
     title: '服装・衣装プロンプト一覧｜女性・男性の服の英語【コピペ】',
-    description: 'トップス・ボトムス・アウター・ワンピース・袖と襟・和服・仕事着まで服装と衣装の英語を一覧でコピペ。女性・男性の服、服だけ変える方法も解説します。',
+    description: '服装は英語で clothes・outfit。カジュアル、冬服、フォーマルなど全身の服装プロンプトを男女別にコピペ。トップス・ボトムス・素材の英語一覧と、同じ服を固定する方法を解説。',
     targetKeyword: 'stable diffusion 服装',
     monthlySearchVolume: 1900,
   },
@@ -1480,8 +1480,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'city-town-prompt-guide',
-    title: '街のプロンプト一覧｜住宅街・商店街・ファンタジー背景',
-    description: '街のプロンプトを、住宅街、商店街、繁華街、オフィス街、高層の建物、中華街風、古い町、ヨーロッパ風、ファンタジー、近未来の夜まで解説。時間と天候、路上や俯瞰や屋上、歩く大人、背景だけ、看板の文字と建物の歪みの直し方つき。',
+    title: '街中・住宅街のプロンプト｜繁華街・商店街の英語',
+    description: '街中、住宅街、繁華街、商店街の背景プロンプトを英語でコピペ。昼と夜、雨の通り、屋上や俯瞰、人物なしの街並み、看板の文字や建物が歪むときの直し方を成人の作例つきで解説。',
     targetKeyword: '街 プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1564,8 +1564,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'necklace-prompt-guide',
-    title: 'ネックレスのプロンプト一覧｜種類・素材・モチーフ',
-    description: 'ネックレスのプロンプトを、チェーンや真珠、十字架、金や銀、細い鎖と豪華な一本、成人の男性、二本までの重ね、胸から上の寄り、人のいない商品写真まで解説。鎖が服に溶けるときの直し方つき。',
+    title: 'ネックレスプロンプト一覧｜真珠・チェーンの英語',
+    description: 'ネックレスは英語で necklace。真珠、ゴールドやシルバーのチェーン、十字のモチーフ、長さの違う重ね付け、成人男性のネックレス、鎖が服に溶けるときの直し方を解説。',
     targetKeyword: 'ネックレス プロンプト',
     monthlySearchVolume: 0,
   },
@@ -1762,8 +1762,8 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'back-view-prompt-guide',
-    title: '後ろ姿・振り返るのプロンプト｜英語 looking back【コピペ】',
-    description: '後ろ姿の英語は from behind、振り返るは looking back。振り向きの途中、肩越し、顔を見せない後ろ姿（facing away）の書き分けと、前を向いてしまうときの直し方をコピペで解説します。',
+    title: '振り返る・後ろ姿のプロンプト｜英語 looking back【コピペ】',
+    description: '振り返るは looking back、肩越しは looking over shoulder。少しだけ・しっかり振り返る角度、歩きながらや座っての振り向き、表情と後ろ姿、首が不自然なときの直し方を解説。',
     targetKeyword: '後ろ姿 英語',
     monthlySearchVolume: 0,
   },
@@ -1831,6 +1831,20 @@ export const GUIDES: Guide[] = [
     title: '魔法の杖プロンプト一覧｜wand・長い杖の英語【コピペ】',
     description: '魔法の杖は英語で、短い杖が wand、長い杖が staff。木・水晶・宝石の杖、振る・掲げるポーズ、杖だけのデザイン画、杖と手が溶けるときの直し方を成人の作例でコピペ解説。',
     targetKeyword: '魔法の杖 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'novelai-emphasis-prompt-guide',
+    title: 'NovelAIの強調プロンプト｜{}・[]・数値の書き方',
+    description: 'NovelAIの強調は{ }、弱めるのは[ ]、数値指定は1.5::タグ::の形。重ね書き、複数タグ、マイナス指定、V4・V4.5以降の違い、Stable Diffusionとの変換を成人の作例で解説。',
+    targetKeyword: 'novelai 強調 プロンプト',
+    monthlySearchVolume: 0,
+  },
+  {
+    slug: 'gradient-hair-prompt-guide',
+    title: 'グラデーションヘアのプロンプト｜英語・配色一覧',
+    description: 'グラデーションヘアは英語で gradient hair。根元と毛先の色の指定、2色・3色の配色、ロングやショート、男性の髪色、ツートンとの違いと色が混ざるときの直し方を解説。',
+    targetKeyword: 'グラデーションヘア プロンプト',
     monthlySearchVolume: 0,
   },
 ]
@@ -2512,6 +2526,14 @@ export const GUIDE_RELATIONS: Record<string, { tools: string[]; categories: stri
   'magic-wand-prompt-guide': {
     tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
     categories: ['costume', 'anime'],
+  },
+  'novelai-emphasis-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney'],
+    categories: ['anime', 'hairstyle', 'clothing'],
+  },
+  'gradient-hair-prompt-guide': {
+    tools: ['stable-diffusion', 'midjourney', 'chatgpt', 'gemini'],
+    categories: ['hairstyle', 'color', 'anime'],
   },
 }
 

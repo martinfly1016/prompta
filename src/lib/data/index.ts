@@ -41,6 +41,7 @@ import * as dbCategories from './categories'
 import * as dbPrompts from './prompts'
 import * as dbTags from './tags'
 import * as dbGuides from './guides'
+import { mergeGuideDates } from './guide-merge'
 
 interface CacheOpts {
   key: string[]
@@ -223,6 +224,11 @@ const GUIDE_COPY_WINS = [
   'hair-accessory-prompt-guide',
   'room-prompt-guide',
   'magic-wand-prompt-guide',
+  'low-angle-prompt-guide',
+  'back-view-prompt-guide',
+  'clothing-prompt-guide',
+  'city-town-prompt-guide',
+  'necklace-prompt-guide',
 ] as const
 
 function mergeGuides(
@@ -258,19 +264,6 @@ function mergeGuideSlugs(dbSlugs: string[], mockGuides: typeof MOCK_GUIDES = MOC
   return Array.from(new Set([...dbSlugs, ...mockGuides.map(g => g.slug)]))
 }
 
-function mergeGuideDates(
-  dbGuides: { slug: string; updatedAt: Date }[],
-  mockGuides: typeof MOCK_GUIDES = MOCK_GUIDES,
-): { slug: string; updatedAt: Date }[] {
-  const merged = new Map<string, Date>()
-  for (const guide of mockGuides) {
-    merged.set(guide.slug, new Date())
-  }
-  for (const guide of dbGuides) {
-    merged.set(guide.slug, guide.updatedAt)
-  }
-  return Array.from(merged.entries()).map(([slug, updatedAt]) => ({ slug, updatedAt }))
-}
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 function normalizeDbPrompt(p: any): NormalizedPrompt {
@@ -740,12 +733,14 @@ export async function getLatestPromptDate(): Promise<Date> {
 }
 
 export async function getGuideSlugsWithDates(): Promise<{ slug: string; updatedAt: Date }[]> {
-  const rows = await tryDb(
-    async () => mergeGuideDates(await dbGuides.getGuideSlugsWithDates()),
-    () => MOCK_GUIDES.map(g => ({ slug: g.slug, updatedAt: new Date() })),
-    { key: ['guide-slugs-dates'], ...LIST_CACHE },
+  // Cache only the DB rows. Static MOCK_GUIDES must be merged after the cache
+  // read so a new deployment is not stuck with the previous build's slug list.
+  const dbRows = await tryDb(
+    () => dbGuides.getGuideSlugsWithDates(),
+    () => [] as { slug: string; updatedAt: Date }[],
+    { key: ['guide-slugs-dates-db'], ...LIST_CACHE },
   )
-  return rows.map(row => ({ slug: row.slug, updatedAt: new Date(row.updatedAt) }))
+  return mergeGuideDates(dbRows, MOCK_GUIDES).map(row => ({ slug: row.slug, updatedAt: new Date(row.updatedAt) }))
 }
 
 export async function getApprovedTagSlugsWithDates(): Promise<{ slug: string; updatedAt: Date }[]> {

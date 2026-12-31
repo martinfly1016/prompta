@@ -62,6 +62,99 @@ Negative: ${NEGATIVE_BODY}, ${NEGATIVE_AGE}, revealing clothes
 \`\`\``,
       },
       {
+        title: '服装プロンプトの作り方と全身コーデ早見表',
+        content: `「服装 プロンプト」「プロンプト 服装」「服装指定 プロンプト」で先に欲しいのは、全身の服を一度にコピーできる形です。作り方は、トップス、ボトムス、アウター、靴、小物、の順です。一語の \`clothes\` や \`outfit\` だけだと、袖も丈も平均に戻ります。英語の違いは、この節の表のあとで一文にします。
+
+再利用する型です。人数、\`adult\`、トップス、ボトムス、アウター、靴、小物、構図、場所、の順です。五点目から袖が平均になる、という既存の注意はそのままです。最初は四部位までにして、小物は形が決まってから一つ足します。
+
+\`\`\`text
+1 adult woman, adult, トップス, ボトムス, アウター, 靴,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+| 場面 | 成人女性の全身 | 成人男性の全身 |
+|---|---|---|
+| カジュアル | knit sweater, jeans, sneakers | oxford shirt, chinos, sneakers |
+| オフィス | blouse, trousers, blazer, loafers | dress shirt, trousers, suit jacket, leather shoes |
+| 冬 | turtleneck, wool coat, long skirt, boots | turtleneck, wool coat, trousers, boots |
+| フォーマル | long dress, closed coat, pumps | dark suit, dress shirt, necktie, leather shoes |
+| スポーツ | zip jacket, track pants, sneakers | jersey, track pants, sneakers |
+| 旅行 | shirt, wide pants, light coat, sneakers | shirt, trousers, light jacket, sneakers |
+| 和の装い | kimono, closed collar, long hem | kimono, hakama, closed collar |
+| 男性の普段着 | blouse, long skirt, loafers | flannel shirt, jeans, boots |
+
+表の英語は、服の名前の組み合わせです。公式タグとしては断定しません。着物の部品は [着物プロンプト](/guides/kimono-prompt-guide)、コートの形は [コートのプロンプト](/guides/coat-prompt-guide)、パーカーは [パーカーのプロンプト](/guides/hoodie-prompt-guide)、スーツは [スーツのプロンプト](/guides/suit-prompt-guide)、系統は [ファッション系統のプロンプト](/guides/fashion-style-prompt-guide) です。
+
+**冬。成人女性**
+
+\`\`\`prompt
+1 adult woman, adult, cream turtleneck, camel wool coat,
+long skirt, brown boots, standing, full body,
+quiet street, winter daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+冬の全身です。コートの下にタートルネックを残し、スカートは長くします。既存の雨の日の例とは、天候と上着が違います。
+
+**カジュアル。成人女性**
+
+\`\`\`prompt
+1 adult woman, adult, striped shirt, wide pants, loafers,
+light cardigan, standing, full body,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+休日の普段着です。ワイドパンツで脚を覆います。柄はシャツの縞一つです。
+
+**冬。成人男性**
+
+\`\`\`prompt
+1 adult man, adult, gray turtleneck, charcoal wool coat,
+trousers, black boots, standing, full body,
+quiet street, winter daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+男性の冬です。コートとズボンとブーツを揃えます。ネクタイは冬の外出では外します。
+
+**カジュアル。成人男性**
+
+\`\`\`prompt
+1 adult man, adult, navy oxford shirt, beige chinos, sneakers,
+standing, full body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+revealing clothes
+\`\`\`
+
+男性の普段着です。シャツ、チノ、スニーカーの三点です。オフィスの語は入れません。
+
+\`clothes\` は服全般、\`clothing\` も服全般、\`outfit\` は一式のコーデ、\`costume\` は役割や仮装の衣装、として使い分けることが多いです。どれも公式の唯一の正解ではありません。全身を指定する日は、名前のあとに部品を書いてください。`,
+      },
+      {
         title: 'トップス・アウター一覧',
         content: `トップスは上半身の一枚、アウターはその上に羽織る一枚です。両方を同じ強さで三種類書くと、袖が平均になります。最初はトップスを一つ、アウターを一つまでです。
 
@@ -920,6 +1013,14 @@ revealing clothes, extra people
       {
         q: '男性の服装一覧はどこですか',
         a: '男性の服装プロンプト一覧の節です。人数は 1 adult man です。シャツ、スラックス、ジャケットから始め、髪と体型は男性キャラのページで一つずつ足してください。',
+      },
+      {
+        q: 'clothes と clothing と outfit と costume はどう違いますか',
+        a: 'clothes と clothing は服全般、outfit は一式のコーデ、costume は役割や仮装の衣装、として使い分けることが多いです。全身を指定する日は、どれか一語のあとにトップス、ボトムス、靴を書いてください。',
+      },
+      {
+        q: '同じ服装を別の画像でも保つにはどうしますか',
+        a: '人数、adult、髪、服の行、靴を固定し、ポーズか背景だけを変えます。服の語を一つでも言い換えると、別の服に寄ります。通った全身の文は別名で保存してください。',
       },
     ],
   },
