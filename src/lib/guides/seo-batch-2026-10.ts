@@ -441,6 +441,38 @@ ${NEGATIVE_FACE}, ${NEGATIVE_AGE}, extra face, multiple heads
 カメラカテゴリの作例は [カメラ・アングル一覧](/prompts/camera)、タグでは [ローアングル](/tag/ローアングル)、[カメラアングル](/tag/カメラアングル)、[俯瞰](/tag/俯瞰) があります。`,
       },
       {
+        title: '下からのアングルは英語で from below',
+        content: `「下から プロンプト」「下からのアングル プロンプト」「下からのアングル 英語」で先に欲しいのは、見上げるカメラを一つの英語にすることです。下からのアングルは英語で \`from below\` です。少しだけ低い日は \`slightly low angle\`、地面近くまで下げる日は \`worm's-eye view\` です。正面、斜め、横、極端な見上げを同じ強さにすると、カメラの位置が平均になります。今日の一枚では、強さを一つにしてください。
+
+人物は成人だけです。\`1 adult woman\` か \`1 adult man\` から書き、服は長いコート、ズボン、ロングスカートのように閉じた服です。建物や木を見上げる枚には人数を書きません。顔の向きは [顔の向きプロンプト](/guides/face-direction-prompt-guide)、目線は [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。通りの背景は [街のプロンプト](/guides/city-town-prompt-guide)、木を見上げる景色は [森のプロンプト](/guides/forest-prompt-guide) です。振り返って見上げる後ろ姿は [後ろ姿のプロンプト](/guides/back-view-prompt-guide) です。
+
+\`\`\`text
+1 adult woman, adult, long coat, trousers, boots,
+standing, full body, from below, looking at viewer,
+city street, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_AGE}, bad anatomy, extra legs, distorted face, long neck
+\`\`\`
+
+この一枚が基準です。コートとズボンで脚を覆い、全身でカメラの低さが見えるようにします。顔のアップのまま下からにすると、あごだけが伸びます。
+
+| 強さと向き | まず書く英語 | 見える効果 |
+|---|---|---|
+| 少し低い | \`slightly low angle\` | あごの伸びを抑え、軽い見上げ |
+| 標準の正面下から | \`from below\` | 立姿が大きく、空や天井が入りやすい |
+| 正面と下から | \`from below, from front\` | 真正面から見上げる |
+| 斜め左下 | from below, from left | 自然な英語。顔の片側が見える |
+| 斜め右下 | from below, from right | 自然な英語。反対側の輪郭 |
+| 横からの下 | \`from below, from side\` | 横顔と、低いカメラ |
+| 極端な見上げ | \`worm's-eye view\` | 地面近く。手足が前景で大きくなる |
+
+表の「自然な英語」は、公式タグとしては断定しません。モデルによって効き方が違います。比較するときは、服と場所を固定して、強さの語だけを差し替えます。`,
+      },
+      {
         title: '下からのアングル',
         content: `低い位置から見上げるとき、安定して効きやすいのは \`from below\` です。\`low angle\` は広さのある言い方で、モデルによってはほぼ正面のままになることがあります。地面すれすれまで下げるなら \`worm's-eye view\` を足します。目線の向きは [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。
 
@@ -557,6 +589,190 @@ bad anatomy, extra legs, distorted face, long neck, huge chin
 
 ポーズの単語は [ポーズプロンプト](/guides/stable-diffusion-pose-prompt)、場所は [背景プロンプト](/guides/background-prompt-guide) です。`,
       },
+      {
+        title: '正面・斜め下からの構図',
+        content: `向きは一つです。正面の下からと、斜め下と、横からの下を同じ強さにすると、顔が斜めの平均で止まります。今日足す向きは一つです。人物は成人で、服はコート、ズボン、ロングスカートのように閉じたものです。
+
+**正面。少し低い**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, trousers,
+standing, full body, from front, slightly low angle,
+looking at viewer, city street, daytime
+\`\`\`
+
+少し低い正面です。あごの伸びを抑えたい日の最初の一手です。\`worm's-eye view\` は入れません。
+
+**斜め左下**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, wide pants,
+standing, full body, from below, from left,
+looking at viewer, quiet street, overcast
+\`\`\`
+
+\`from left\` は自然な英語です。公式タグとしては断定しません。顔の左側が見える斜めです。\`from right\` と同時に書きません。
+
+**斜め右下。上半身**
+
+\`\`\`prompt
+1 adult woman, adult, navy coat, white blouse,
+upper body, from below, from right,
+looking at viewer, simple background, soft daylight
+\`\`\`
+
+上半身の肖像です。全身より顔が大きくなります。あごが伸びたら、\`slightly low angle\` に弱めるか、全身へ戻します。
+
+**成人男性。正面の下から**
+
+\`\`\`prompt
+1 adult man, adult, charcoal coat, trousers, boots,
+standing, full body, from below, from front,
+looking at viewer, city street, daytime
+\`\`\`
+
+男性も同じ型です。コートとズボンで脚を覆います。人数は \`1 adult man\` です。`,
+      },
+      {
+        title: '下から見上げるカメラと人物の視線',
+        content: `カメラの位置と、人物の視線は別です。カメラが下でも、本人はこちらを見る、上を見る、こちらを見下ろす、視線を外す、のどれかです。二つを一つの語で済ませると、目だけが動いて首が残ります。顔の向きの細目は [顔の向きプロンプト](/guides/face-direction-prompt-guide)、黒目の向きは [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。
+
+| 欲しい絵 | カメラ | 視線 | メモ |
+|---|---|---|---|
+| 見上げられながら目が合う | \`from below\` | \`looking at viewer\` | カメラ目線。本人は下を向かなくてよい |
+| 本人も空を見る | \`from below\` | \`looking up\` | 視線が上。カメラ位置ではない |
+| 低い位置から見下ろされる | \`from below\` | \`gazing down at viewer\` | 既存の節と同じ組み合わせ |
+| 視線を外す | \`from below\` | \`looking away\` | 目がカメラを見ない |
+| 顔だけ横 | \`from below\` | \`looking to the side\` | 自然な英語。横顔は \`profile\` |
+
+**こちらを見る。カメラは下**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, trousers,
+standing, full body, from below, looking at viewer,
+city street, daytime
+\`\`\`
+
+カメラは下、目はこちらです。\`looking up\` は入れません。入れると、本人が空を見る絵に寄ります。
+
+**本人は空を見る。カメラは下**
+
+\`\`\`prompt
+1 adult man, adult, long coat, trousers,
+standing, full body, from below, looking up,
+sky background, daytime
+\`\`\`
+
+\`looking up\` は視線です。カメラを下げる語は \`from below\` のまま残します。二つを役割別に書いてください。`,
+      },
+      {
+        title: '力強く見せるポーズと場面',
+        content: `ポーズは一つです。階段、空へ手を伸ばす、物を持つ、歩く、を同じ文に置くと、手足が増えます。服はズボン、長いコート、ワイドパンツのように、脚を覆うものです。手に持つ物は無地の本や閉じた傘のように、文字の無いものです。
+
+**階段の上に立つ**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, trousers, boots,
+standing on stairs, full body, from below,
+looking at viewer, outdoor stairs, daytime
+\`\`\`
+
+高さの差が絵に出やすい場面です。\`on stairs\` と \`from below\` を一緒にします。スカートの短い語は足しません。
+
+**舞台の上。空へ手を伸ばす**
+
+\`\`\`prompt
+1 adult man, adult, long coat, trousers,
+standing on a stage, reaching toward the sky,
+full body, from below, looking up, evening light
+\`\`\`
+
+手を伸ばす形です。指の本数は正向に書きません。ネガティブに \`bad hands, extra fingers\` を残します。
+
+**無地の本を持って歩く**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, wide pants, boots,
+walking, holding a plain closed book,
+full body, from below, slightly low angle,
+city street, daytime
+\`\`\`
+
+歩く全身です。本は無地で、文字を書きません。ワイドパンツで脚を覆います。物の持ち方の全体は [物を持つ・手に持つプロンプト](/guides/holding-object-prompt-guide) です。`,
+      },
+      {
+        title: '建築・自然を下から見上げる',
+        content: `人物なしの枚には人数を書きません。建物、木、階段と天井を同じ強さにすると、屋内なのに空が混ざります。今日の主題は一つです。通りの種類は [街のプロンプト](/guides/city-town-prompt-guide)、高い木は [森のプロンプト](/guides/forest-prompt-guide) です。実在の建物名は書きません。
+
+**高層の建物を見上げる**
+
+\`\`\`text
+looking up at skyscrapers, from below, worm's-eye view,
+blue sky, sharp architectural lines, no people, no text
+\`\`\`
+
+人物なしです。看板の文字は書きません。ネガティブに \`text, letters\` を足せます。
+
+**高い木を見上げる**
+
+\`\`\`text
+looking up at tall trees, from below, forest canopy,
+sunlight through leaves, no people, no text
+\`\`\`
+
+森の木です。人物の語は入れません。空が葉のすき間から見える程度にします。
+
+**階段と天井を見上げる**
+
+\`\`\`text
+looking up a staircase, from below, ceiling visible,
+indoor, soft daylight, no people, no text
+\`\`\`
+
+室内の見上げです。天井が見えることを書きます。人物を足す日は、この枚を保存してから人数を入れます。`,
+      },
+      {
+        title: '下からのアングルが効かない・歪むときの直し方',
+        content: `上の失敗リストはそのまま使います。ここでは、地平線、背景の遠近、広角の歪み、矛盾するタグを足します。直しは一つです。
+
+地平線が高いまま下からにすると、カメラが下がったように見えません。背景の建物の線が上へ集まるかを見てください。集まらない日は、\`from below\` を人数の直後へ移し、\`eye level\` が残っていないかを消します。
+
+背景の遠近が弱い日は、通りや階段のように、奥へ続く線を一つ足します。場所を二つ書くと、線が平均になります。
+
+広角の歪みは、\`fisheye\` や強い \`worm's-eye view\` で端が曲がることです。顔が伸びる日は、極端な語を外し、\`slightly low angle\` に戻します。
+
+矛盾するタグは、\`from above\` と \`from below\`、\`looking up\` と \`looking down\`、\`close-up\` と \`full body\` です。今日残すのは一方だけです。
+
+**地平線を下げて、全身に戻す**
+
+\`\`\`prompt
+1 adult woman, adult, long coat, trousers,
+standing, full body, from below, slightly low angle,
+city street, daytime, horizon low in the frame
+\`\`\`
+
+\`horizon low in the frame\` は自然な英語です。公式タグとしては断定しません。顔のアップが残っている日は、先に \`full body\` を戻してください。`,
+      },
+      {
+        title: 'ChatGPT・Gemini・Midjourney の自然文',
+        content: `文章で頼むときは、カメラが低いこと、人物が成人であること、服が閉じていること、を文で残します。タグの列をそのまま貼ると、説明のモデルは括弧を文字として描くことがあります。
+
+**ChatGPT・Gemini。成人の全身を少し下から**
+
+\`\`\`prompt
+成人の女性が一人、長いコートとズボンを着て、街路に立っています。カメラは少し低い位置から見上げ、全身が入ります。服は閉じて脚まで覆ってください。adult。年齢を下げる表現は入れないでください。文字は入れないでください。
+\`\`\`
+
+カメラの高さと、服の丈を先に書きます。見上げる、だけだと、本人の視線だけが動くことがあります。
+
+**Midjourney。人物なしの建物**
+
+\`\`\`text
+Looking up at tall concrete buildings from near the ground, blue sky, sharp lines, no people, no readable signs --ar 2:3
+\`\`\`
+
+Midjourney では、同じ英語のうしろに縦横を足せます。人物を入れない日は no people を残します。`,
+      },
     ],
     faq: [
       { q: '下からのアングルで一番効くタグはどれですか？', a: '人物にも風景にも、まず `from below` です。物足りなければ `low angle` か `worm\'s-eye view` を一つ足します。三つを全部強くすると顔と足が同時に歪みやすくなります。' },
@@ -564,6 +780,8 @@ bad anatomy, extra legs, distorted face, long neck, huge chin
       { q: 'ローアングルなのに正面のままです', a: '顔のアップになっているか、`low angle` だけを使っていることが多いです。`full body, from below` に変え、可能なら `on stairs` や `sky background` で「下から見ている状況」を足してください。' },
       { q: '俯瞰とハイアングルは同じですか？', a: '近いですが、`high angle` は斜め上、`bird\'s-eye view` と `top-down view` は真上に近いです。部屋の見取り図のようにしたいなら top-down、人物を少し見下ろすなら high angle です。' },
       { q: 'Midjourney でも同じ単語でよいですか？', a: 'from below、low angle、bird\'s-eye view、dutch angle はそのまま使えます。Midjourney は文としても理解するので、"shot from near the ground, looking up" のように一文にしても構いません。' },
+      { q: '下からのアングルは英語で何と書きますか？', a: 'まず `from below` です。少しだけ低い日は `slightly low angle`、地面近くは `worm\'s-eye view` です。`looking up` は人物の視線なので、カメラを下げる語とは分けてください。' },
+      { q: '斜め下からと正面の下からはどう書き分けますか？', a: '正面は `from below, from front` です。斜めは `from left` か `from right` を自然な英語で一つ足します。両方を同じ強さにすると、向きが平均になります。' },
     ],
   },
 

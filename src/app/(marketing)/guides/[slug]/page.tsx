@@ -47,6 +47,7 @@ import { SEO_BATCH_44_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-m'
 import { SEO_BATCH_45_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-n'
 import { SEO_BATCH_46_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-o'
 import { SEO_BATCH_47_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-p'
+import { SEO_BATCH_48_GUIDE_CONTENT } from '@/lib/guides/seo-batch-2026-12-q'
 import { NEGATIVE_AGE } from '@/lib/guides/seo-batch-2026-10'
 import { getPromptsByTool, type NormalizedPrompt } from '@/lib/data'
 import { PromptGrid } from '@/components/prompt/PromptGrid'
@@ -136,6 +137,7 @@ const GUIDE_CONTENT: Record<string, { sections: Array<{ title: string; content: 
   ...SEO_BATCH_45_GUIDE_CONTENT,
   ...SEO_BATCH_46_GUIDE_CONTENT,
   ...SEO_BATCH_47_GUIDE_CONTENT,
+  ...SEO_BATCH_48_GUIDE_CONTENT,
   'what-is-prompt': {
     sections: [
       {
@@ -418,7 +420,7 @@ AUTOMATIC1111 系の WebUI には PNG Info タブがあり、生成した PNG �
 
 順序が重要な理由は、SDが**プロンプト前方のキーワードに強い重みを置く**ため。最も伝えたい要素（主題・スタイル）を先頭に、修飾要素（背景・照明）を後方に配置します。
 
-ChatGPT や Claude のような文章生成AIとは違い、SDは「自然な日本語」では機能しません。**英単語＋カンマ＋重み付け** が共通言語です。本ガイドでは、髪型・服装・体型・構図・照明など実際のユースケースごとに、コピペできるサンプルプロンプトを提示します。カテゴリ別の入口は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。画像生成全般の順番と、風景や商品の例は [画像生成AIのプロンプトの書き方](/guides/image-generation-prompt-guide) です。LoRA の書き方は [LoRAの使い方](/guides/stable-diffusion-lora-guide)、参照画像で姿勢を固定する手順は [ControlNetの使い方](/guides/controlnet-guide)、モデルの系統は [Stable Diffusionモデル一覧](/guides/stable-diffusion-model-list)、NovelAI の強調は [NovelAIの呪文の書き方](/guides/novelai-prompt-guide) です。括弧と BREAK は [プロンプトの記号の意味](/guides/prompt-symbols-guide)、サンプラーと CFG は [Stable Diffusionのサンプラー](/guides/stable-diffusion-sampler-guide)、元画像から直す手順は [img2imgの使い方](/guides/img2img-guide)、ライセンスの確認順は [Stable Diffusionの商用利用](/guides/stable-diffusion-commercial-use-guide) です。初めて一枚を作る手順は [AIイラストの作り方](/guides/ai-illustration-how-to-guide)、ノードで組むときは [ComfyUIの使い方](/guides/comfyui-guide)、欄のある画面は [Stable Diffusion Forgeの使い方](/guides/stable-diffusion-forge-guide)、拡大は [Hires. fix の使い方](/guides/hires-fix-upscale-guide)、顔の崩れは [ADetailerの使い方](/guides/adetailer-face-fix-guide) です。どの画面を入れるかから決めたいときは [Stable Diffusionの使い方](/guides/stable-diffusion-getting-started-guide) が、ブラウザとローカルの選び方をまとめています。`,
+ChatGPT や Claude のような文章生成AIとは違い、SDは「自然な日本語」では機能しません。**英単語＋カンマ＋重み付け** が共通言語です。本ガイドでは、髪型・服装・体型・構図・照明など実際のユースケースごとに、コピペできるサンプルプロンプトを提示します。カテゴリ別の入口は [AIイラストの呪文一覧](/guides/ai-illustration-prompt-list) です。画像生成全般の順番と、風景や商品の例は [画像生成AIのプロンプトの書き方](/guides/image-generation-prompt-guide) です。LoRA の書き方は [LoRAの使い方](/guides/stable-diffusion-lora-guide)、参照画像で姿勢を固定する手順は [ControlNetの使い方](/guides/controlnet-guide)、モデルの系統は [Stable Diffusionモデル一覧](/guides/stable-diffusion-model-list)、NovelAI の強調は [NovelAIの呪文の書き方](/guides/novelai-prompt-guide) です。括弧と BREAK は [プロンプトの記号の意味](/guides/prompt-symbols-guide)、サンプラーと CFG は [Stable Diffusionのサンプラー](/guides/stable-diffusion-sampler-guide)、元画像から直す手順は [img2imgの使い方](/guides/img2img-guide)、ライセンスの確認順は [Stable Diffusionの商用利用](/guides/stable-diffusion-commercial-use-guide) です。NovelAI へ括弧を移すときの記号は [NovelAIの強調プロンプト](/guides/novelai-emphasis-prompt-guide) です。初めて一枚を作る手順は [AIイラストの作り方](/guides/ai-illustration-how-to-guide)、ノードで組むときは [ComfyUIの使い方](/guides/comfyui-guide)、欄のある画面は [Stable Diffusion Forgeの使い方](/guides/stable-diffusion-forge-guide)、拡大は [Hires. fix の使い方](/guides/hires-fix-upscale-guide)、顔の崩れは [ADetailerの使い方](/guides/adetailer-face-fix-guide) です。どの画面を入れるかから決めたいときは [Stable Diffusionの使い方](/guides/stable-diffusion-getting-started-guide) が、ブラウザとローカルの選び方をまとめています。`,
       },
       {
         title: '基本構文 — プロンプトを構成する 8 つの要素',
@@ -1172,7 +1174,9 @@ AIの進化は「前期（論理）」から「後期（言語ゲーム）」へ
 
 ツインテールの種類と書き方は<a href="/guides/twintail-prompt-guide">ツインテールのプロンプト</a>で詳しく解説
 
-詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)`,
+詳しいガイド: [前髪](/guides/bangs-prompt-guide) / [ロングヘア・ストレート](/guides/long-hair-prompt-guide) / [三つ編み・編み込みプロンプト｜英語 braid・おさげの一覧【コピペ】](/guides/braid-prompt-guide) / [ツインテール](/guides/twintail-prompt-guide) / [髪色](/guides/hair-color-prompt-guide) / [ハーフアップ](/guides/half-up-hair-prompt-guide) / [ストレートヘア](/guides/straight-hair-prompt-guide) / [黒髪](/guides/black-hair-prompt-guide) / [ショートヘア](/guides/short-hair-prompt-guide)
+
+根元から毛先へ色が移る髪は [グラデーションヘアのプロンプト](/guides/gradient-hair-prompt-guide) です。`,
       },
       {
         title: '女性キャラ定番ヘアスタイル 20 選とコピペ呪文',

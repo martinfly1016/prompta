@@ -922,7 +922,7 @@ ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 extra fingers, missing fingers, text, watermark
 \`\`\`
 
-強調は、公式の Strengthening & Weakening が、\`{ }\` で注意を 1.05 倍、\`[ ]\` で 1.05 で割る、と説明しています。重ねると、その倍率が掛かった回数だけ強くなります。除外したい要素の欄では、\`{ }\` の中ほど避けられ、\`[ ]\` の中は避け方が弱くなります。数値の強調は V4 以降で、\`1.5::rain ::\` のように書き、弱める数値は 0.0 から 1.0 です。負の数値は V4.5 以降で、\`-1::hat ::\` のように、特定のものを外す書き方としてドキュメントが説明しています。これは WebUI の \`(tag:1.2)\` とは記号が違います。詳細は <a href="https://docs.novelai.net/ja/image/strengthening-weakening/" rel="nofollow noopener" target="_blank">公式の強調</a> と [NovelAIの呪文の書き方](/guides/novelai-prompt-guide) です。2026年11月時点の説明で、画面と違うときは画面を優先してください。
+強調は、公式の Strengthening & Weakening が、\`{ }\` で注意を 1.05 倍、\`[ ]\` で 1.05 で割る、と説明しています。重ねると、その倍率が掛かった回数だけ強くなります。除外したい要素の欄では、\`{ }\` の中ほど避けられ、\`[ ]\` の中は避け方が弱くなります。数値の強調は V4 以降で、\`1.5::rain ::\` のように書き、弱める数値は 0.0 から 1.0 です。負の数値は V4.5 以降で、\`-1::hat ::\` のように、特定のものを外す書き方としてドキュメントが説明しています。これは WebUI の \`(tag:1.2)\` とは記号が違います。詳細は <a href="https://docs.novelai.net/ja/image/strengthening-weakening/" rel="nofollow noopener" target="_blank">公式の強調</a> と [NovelAIの呪文の書き方](/guides/novelai-prompt-guide) です。2026年11月時点の説明で、画面と違うときは画面を優先してください。マイナス指定と Undesired Content の分け方は [NovelAIの強調プロンプト](/guides/novelai-emphasis-prompt-guide) です。
 
 人の作例では、正向に \`adult\` を残し、除外欄にも年齢の語を残します。プリセットの行に年齢の語が無くても、このサイトの作例では足します。`,
       },

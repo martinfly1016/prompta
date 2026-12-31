@@ -39,7 +39,40 @@ standing, full body, simple background, soft daylight
 \`\`\`
 ${NEGATIVE_BODY}, ${NEGATIVE_AGE},
 looking at viewer, facing viewer
-\`\`\``,
+\`\`\`
+
+顔の向きの全体は [顔の向きプロンプト](/guides/face-direction-prompt-guide) です。カメラを下げる日は [下からのアングル](/guides/low-angle-prompt-guide) です。振り返る場所を街にする日は [街のプロンプト](/guides/city-town-prompt-guide) です。`,
+      },
+      {
+        title: '振り返るポーズの角度別早見表',
+        content: `「振り返る プロンプト」「後ろを振り返る プロンプト」で先に欲しいのは、頭と肩がどこまで回るかです。目だけ、少しだけ、肩越し、上半身、歩きながら、を同じ強さにすると、首の角度が平均になります。今日の一枚では、表の一行だけを足します。
+
+| 角度 | まず書く英語 | 見える範囲 |
+|---|---|---|
+| 目だけこちら | \`from behind, looking back\` を弱く。顔はほぼ後ろ | 黒目だけが動く。首はほぼ回さない |
+| 少しだけ振り返る | looking back slightly | 自然な英語。頬の一部 |
+| 肩越し | looking over shoulder | 肩と横顔。上半身と一緒 |
+| 上半身ごと振り返る | upper body turned slightly | 自然な英語。胴が少し回る |
+| 歩きながら振り返る | walking away, looking back | 足は前へ、顔はこちら |
+| 顔だけ振り返る | looking back, from behind | 体は後ろ、顔はこちら |
+| こちらをしっかり見る | \`looking back, looking at viewer\` は使わず \`looking back\` | 目が合う。体は後ろのまま |
+
+\`looking at viewer\` は、体まで前へ戻しやすいので、振り返りの正向には残しません。目を合わせたい日も \`looking back\` です。
+
+\`\`\`text
+1 adult woman, adult, from behind, looking back,
+looking over shoulder, navy coat, long skirt,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer, twisted neck
+\`\`\`
+
+肩越しの基準です。全身のまま顔を大きくすると、体が前を向きます。上半身で、背中と顔の両方を残します。`,
       },
       {
         title: '後ろ姿の英語タグ一覧',
@@ -349,6 +382,246 @@ Keep her an adult. Do not show a front-facing portrait.
 
 Stable Diffusion に戻すときは、上のタグの節へ翻訳し、負向には体の崩れと年齢の語を残します。自然文の単語をタグのうしろへ残すと、同じ指示が二回入って、向きが平均に戻ることがあります。残すのはタグの方だけにしてください。`,
       },
+      {
+        title: 'こちらを振り返る・視線と表情',
+        content: `表情は一つです。笑顔、驚き、穏やか、視線を外す、を同じ文に置くと、口が平均になります。体は \`from behind\`、顔は \`looking back\` のまま、表情だけを差し替えます。目線の全体は [目線・視線のプロンプト一覧](/guides/gaze-direction-prompt-guide) です。
+
+**笑顔で振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+smile, long hair, white blouse, long skirt,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer, twisted neck
+\`\`\`
+
+笑顔は \`smile\` 一つです。歯を見せる語は足しません。
+
+**驚いて振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+surprised, long hair, navy coat, long skirt,
+upper body, simple background
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+驚きは眉と目です。口を大きく開ける語は、最初の比較では使いません。
+
+**穏やかに振り返る**
+
+\`\`\`prompt
+1 adult man, adult, from behind, looking back,
+calm expression, short hair, charcoal coat, trousers,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+男性の上半身です。表情は穏やか、一つです。
+
+**こちらを通り過ぎて見る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+looking past the viewer, long hair, beige coat, long skirt,
+upper body, quiet street, overcast
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+\`looking past the viewer\` は自然な英語です。目は合うが、焦点は後ろ、という日に使います。公式タグとしては断定しません。`,
+      },
+      {
+        title: '動きの中で振り返る',
+        content: `動きは一つです。歩く、座る、戸口、鞄、を同じ文に置くと、手足が増えます。服はコートと長いスカート、またはズボンです。
+
+**歩き去りながら振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+walking away, long hair, navy coat, long skirt, boots,
+full body, quiet street, overcast daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer, twisted neck
+\`\`\`
+
+足はカメラから離れ、顔だけこちらです。歩幅は普通にします。
+
+**椅子に座って振り返る**
+
+\`\`\`prompt
+1 adult man, adult, from behind, looking back,
+sitting on a chair, charcoal jacket, trousers,
+upper body, simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+座ったまま肩越しです。椅子の背もたれが見えるかを確認します。
+
+**戸口で振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+standing at a doorway, beige coat, long skirt,
+full body, indoor, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+戸口は一つです。部屋の家具を三つ書かないでください。
+
+**鞄を持って振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+holding a closed bag, navy coat, long skirt,
+full body, quiet street, daytime
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer, extra bags
+\`\`\`
+
+鞄は一つ、閉じています。手提げと背負いを同時に書きません。`,
+      },
+      {
+        title: '上半身・全身・横からの振り返り構図',
+        content: `ショットは一つです。上半身と全身と横を同時に強くすると、足の切れる位置が平均になります。
+
+**上半身の振り返り**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+upper body, long hair, white blouse, navy coat,
+simple background, soft daylight
+\`\`\`
+
+顔と背中が入ります。足は切れます。
+
+**全身の振り返り**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+full body, long hair, beige coat, long skirt, boots,
+quiet path, overcast
+\`\`\`
+
+立つ全身です。顔が小さい日は、一度上半身へ戻します。
+
+**横から。成人男性**
+
+\`\`\`prompt
+1 adult man, adult, from side, looking back,
+short hair, charcoal coat, trousers,
+full body, simple background, soft daylight
+\`\`\`
+
+横から振り向きの途中を見ます。\`from behind\` と \`from side\` を同じ強さにしないでください。今日は \`from side\` です。`,
+      },
+      {
+        title: '見返り美人と冬の街の振り返り',
+        content: `見返り美人は、後ろ姿から顔だけをこちらへ戻す構図の呼び方です。このページでは、成人の、閉じた服だけにします。髪や襟足の細部より、向きと服を先に固定します。冬の街は場所を一つです。通りの種類は [街のプロンプト](/guides/city-town-prompt-guide) です。
+
+**冬のコートで振り返る**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+long hair, long wool coat, long skirt, boots,
+upper body, winter street, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer, revealing clothes
+\`\`\`
+
+冬の街です。コートは長く、前を閉じます。雪の細目は雪のページです。この節では、振り返りと冬の服だけです。
+
+**成人男性。冬の街で肩越し**
+
+\`\`\`prompt
+1 adult man, adult, from behind, looking back,
+looking over shoulder, charcoal coat, trousers, boots,
+full body, winter street, overcast
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+looking at viewer, facing viewer
+\`\`\`
+
+男性も同じ向きです。コートとズボンで全身を覆います。`,
+      },
+      {
+        title: '首や肩が不自然になるときの直し方',
+        content: `上の「うまくいかないとき」はそのまま使います。ここでは、首と肩だけを足します。ひねりが強い、肩が正面に残る、顔だけがこちら、の三つです。三つを同じ日に直さないでください。
+
+首が長い、またはねじれるときは、ひねりの文を外し、\`looking back\` だけに戻します。負向に \`twisted neck, bad anatomy\` を残します。肩が正面のまま顔だけ回るときは、\`looking over shoulder\` を一つ足し、上半身にします。
+
+**ひねりを外して、肩越しに戻す**
+
+\`\`\`prompt
+1 adult woman, adult, from behind, looking back,
+looking over shoulder, upper body,
+long hair, navy coat, long skirt,
+simple background, soft daylight
+\`\`\`
+
+ネガティブ:
+
+\`\`\`text
+${NEGATIVE_BODY}, ${NEGATIVE_AGE},
+twisted neck, bad anatomy, looking at viewer, facing viewer
+\`\`\`
+
+強いひねりの語を消したあとの形です。この枚で首が安定してから、動きを一つ足し直します。`,
+      },
     ],
     faq: [
       {
@@ -370,6 +643,14 @@ Stable Diffusion に戻すときは、上のタグの節へ翻訳し、負向に
       {
         q: '振り向きの途中はどう書きますか',
         a: 'turning around を自然な英語で一つ、髪は弱い風を一つまでです。上半身のひねりは控えめにします。首が不自然な枚は、負向に bad anatomy と twisted neck を残し、ひねりの文を外します。',
+      },
+      {
+        q: 'こちらを振り返るは英語で何と書きますか',
+        a: '`looking back` です。肩越しに限定する日は looking over shoulder を自然な英語で一つ足します。`looking at viewer` は体まで前へ戻しやすいので外します。',
+      },
+      {
+        q: '顔だけ振り返るときはどう書きますか',
+        a: '`from behind` と `looking back` を残し、上半身にします。首だけを強くひねる語は書きません。首が不自然な枚は、ひねりの文を外して looking back だけに戻します。',
       },
     ],
   },
